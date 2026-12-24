@@ -98,7 +98,8 @@ def load_ticks(paths):
 class IntrabarEngine:
     def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002,session_end=dtime(22,59),
                  be_activation_pct=.0030,be_stop_level_pct=.0014,
-                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040):
+                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040,
+                 confirm_seconds=0.0):
         self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,3.0)
         self.macd=MACD(12,26,9); self.warmup_bars=warmup_bars
         self.commission_rate,self.slippage_rate=commission_rate,slippage_rate
@@ -106,10 +107,12 @@ class IntrabarEngine:
         self.be_activation_pct=be_activation_pct; self.be_stop_level_pct=be_stop_level_pct
         self.trail_activation_pct=trail_activation_pct; self.trail_step_pct=trail_step_pct
         self.trail_offset_pct=trail_offset_pct
+        self.confirm_seconds=float(confirm_seconds)
+        if self.confirm_seconds < 0: raise ValueError('confirm_seconds must be >= 0')
         self.bar_count=0; self.current=None
         self.mst_event=self.bst_event=None; self.macd_event=None
         self.mst_ready=self.macd_ready=False; self.pending_entry=False
-        self.pending_signal_time=None; self.position=None
+        self.pending_signal_time=None; self.pending_since=None; self.position=None
         self.trades=[]; self.events=[]; self.ambiguous_batches=0
 
     def _commit_bar(self):
@@ -142,7 +145,7 @@ class IntrabarEngine:
             "session_end_time":cutoff.isoformat(),"session_end_status":reason})
         self.events.append({"time":cutoff.isoformat(),"event":"SESSION_END_UNFILLED","reason":reason})
         self.position=None
-        self.pending_entry=False; self.pending_signal_time=None
+        self.pending_entry=False; self.pending_signal_time=None; self.pending_since=None
         self.mst_ready=self.macd_ready=False
 
     def _close_at_session_end(self, ts, price):
@@ -163,7 +166,7 @@ class IntrabarEngine:
             self.events.append({"time":ts.isoformat(),"event":"EXIT_SESSION_END","price":fill,
                 "reference_trade_price":price})
             self.position=None
-            self.pending_entry=False; self.pending_signal_time=None
+            self.pending_entry=False; self.pending_signal_time=None; self.pending_since=None
             self.mst_ready=self.macd_ready=False
 
     def _one_price(self,ts,price):
@@ -187,7 +190,7 @@ class IntrabarEngine:
         warmed=self.bar_count>=self.warmup_bars
         invalidated = self.position is None and (mst_down or macd_down)
         if invalidated:
-            self.mst_ready=self.macd_ready=False; self.pending_entry=False; self.pending_signal_time=None
+            self.mst_ready=self.macd_ready=False; self.pending_entry=False; self.pending_signal_time=None; self.pending_since=None
             self.events.append({"time":ts.isoformat(),"event":"PERMISSION_RESET","mst_down":mst_down,"macd_down":macd_down})
         elif self.position is None and warmed and before_session_end:
             if mst_up:
@@ -195,29 +198,44 @@ class IntrabarEngine:
             if macd_up:
                 self.macd_ready=True; self.events.append({"time":ts.isoformat(),"event":"MACD_CROSS_UP"})
         if self.position is None and warmed and before_session_end and bst_up:
-            if self.mst_ready and self.macd_ready:
-                self.pending_entry=True; self.pending_signal_time=ts.isoformat()
-                self.events.append({"time":ts.isoformat(),"event":"BST_UP_ARMED","bst_line":bs["line"]})
+            if self.mst_ready and self.macd_ready and not self.pending_entry:
+                self.pending_entry=True; self.pending_signal_time=ts.isoformat(); self.pending_since=ts
+                self.events.append({"time":ts.isoformat(),"event":"BST_UP_ARMED","bst_line":bs["line"],"confirm_seconds":self.confirm_seconds})
             else:self.events.append({"time":ts.isoformat(),"event":"BST_UP_IGNORED"})
-        # Trigger is filled only on a later unambiguous timestamp.
-        if self.pending_entry and self.position is None and (bs["direction"] != 1 or not before_session_end):
-            self.pending_entry=False; self.pending_signal_time=None
-            self.events.append({"time":ts.isoformat(),"event":"PENDING_ENTRY_CANCELLED_BST_DOWN"})
+        # A provisional BST signal must remain valid for the configured wall-clock
+        # duration. No candle-close wait is used: confirmation is checked on each
+        # next unambiguous trade tick, and the fill is made on that tick.
+        if self.pending_entry and self.position is None:
+            still_valid = (before_session_end and warmed and bs["direction"] == 1
+                           and ms["direction"] == 1 and mc["macd"] > mc["signal"]
+                           and self.mst_ready and self.macd_ready)
+            if not still_valid:
+                self.pending_entry=False; self.pending_signal_time=None; self.pending_since=None
+                self.events.append({"time":ts.isoformat(),"event":"PENDING_ENTRY_CANCELLED_CONFIRMATION",
+                    "bst_direction":bs["direction"],"mst_direction":ms["direction"],
+                    "macd_bullish":mc["macd"] > mc["signal"]})
         entered_this_tick=False
-        if self.pending_entry and self.position is None and not bst_up and warmed and before_session_end:
-            fill=price*(1+self.slippage_rate); stop=bs["line"]
-            if stop is not None and stop<fill:
-                self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
-                    "entry_price":fill,"initial_stop_bst":stop,"stop_price":stop,
-                    "entry_commission":fill*self.commission_rate,"stop_type":"INITIAL_BST_SL",
-                    "be_active":False,"be_stop_price":None,
-                    "ts_active":False,"trail_peak_price":None,
-                    "trail_step_anchor":None,"trail_next_step_price":None}
-                self.trades.append(self.position.copy())
-                entered_this_tick=True
-                self.events.append({"time":ts.isoformat(),"event":"ENTRY","price":fill,"initial_stop_bst":stop})
-            else:self.events.append({"time":ts.isoformat(),"event":"ENTRY_REJECTED_INVALID_BST_STOP","price":fill,"bst_line":stop})
-            self.pending_entry=False; self.pending_signal_time=None
+        if self.pending_entry and self.position is None and warmed and before_session_end:
+            elapsed=(ts-self.pending_since).total_seconds() if self.pending_since is not None else 0.0
+            still_valid = (bs["direction"] == 1 and ms["direction"] == 1
+                           and mc["macd"] > mc["signal"] and self.mst_ready and self.macd_ready)
+            if elapsed >= self.confirm_seconds and still_valid:
+                fill=price*(1+self.slippage_rate); stop=bs["line"]
+                self.events.append({"time":ts.isoformat(),"event":"BST_CONFIRMATION_PASSED",
+                    "elapsed_seconds":elapsed,"required_seconds":self.confirm_seconds})
+                if stop is not None and stop<fill:
+                    self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
+                        "entry_price":fill,"initial_stop_bst":stop,"stop_price":stop,
+                        "entry_commission":fill*self.commission_rate,"stop_type":"INITIAL_BST_SL",
+                        "be_active":False,"be_stop_price":None,
+                        "ts_active":False,"trail_peak_price":None,
+                        "trail_step_anchor":None,"trail_next_step_price":None}
+                    self.trades.append(self.position.copy())
+                    entered_this_tick=True
+                    self.events.append({"time":ts.isoformat(),"event":"ENTRY","price":fill,
+                        "initial_stop_bst":stop,"confirm_seconds":self.confirm_seconds})
+                else:self.events.append({"time":ts.isoformat(),"event":"ENTRY_REJECTED_INVALID_BST_STOP","price":fill,"bst_line":stop})
+                self.pending_entry=False; self.pending_signal_time=None; self.pending_since=None
         # Position protection is evaluated only on this unique trade timestamp.
         # First test the stop that was already active before this tick. Any stop
         # raised from this tick's price becomes active only on a later unique tick.
@@ -244,7 +262,7 @@ class IntrabarEngine:
             self.events.append({"time":ts.isoformat(),"event":"EXIT_"+reason,
                 "price":exit_price,"reference_trade_price":price,"active_stop":active_stop})
             self.position=None
-            self.pending_entry=False; self.pending_signal_time=None
+            self.pending_entry=False; self.pending_signal_time=None; self.pending_since=None
             self.mst_ready=self.macd_ready=False
             return
 
@@ -334,6 +352,7 @@ class IntrabarEngine:
             "unexecuted_session_closes":len(unfilled),
             "ambiguous_timestamp_batches":self.ambiguous_batches,
             "net_pnl_per_share_sum":round(sum(t["net_pnl_per_share"] for t in closed),6),
+            "confirm_seconds":self.confirm_seconds,
             "status":"RESEARCH_TRADE_TAPE_REPLAY_NOT_BID_ASK_EXECUTION"}
 
 def run_from_files(root:Path,output:Path):
