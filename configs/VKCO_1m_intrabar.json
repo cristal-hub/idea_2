@@ -1,0 +1,22 @@
+{
+  "instrument": "VKCO_TQBR",
+  "period": ["2026-12-21", "2026-12-23"],
+  "timezone": "Europe/Moscow",
+  "indicators": {
+    "mst": {"type": "SuperTrend", "atr_length": 20, "factor": 4.0},
+    "bst": {"type": "SuperTrend", "atr_length": 10, "factor": 3.0},
+    "macd": {"fast": 12, "slow": 26, "source": "close", "signal": 9}
+  },
+  "execution": {
+    "mode": "TRADE_TAPE_NEXT_UNAMBIGUOUS_TICK",
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_buy": 0.0002,
+    "slippage_sell": 0.0002,
+    "initial_stop": "BST_LINE_AT_ENTRY",
+    "one_open_position": true
+  },
+  "warmup_bars": 150,
+  "same_timestamp_policy": "PRESERVE_ALL_ROWS_AND_SKIP_AMBIGUOUS_BATCH_DECISIONS",
+  "safety": {"virtual_only": true, "live_orders": false}
+}
