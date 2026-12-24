@@ -98,8 +98,10 @@ def load_ticks(paths):
 class IntrabarEngine:
     def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002,session_end=dtime(22,59),
                  be_activation_pct=.0030,be_stop_level_pct=.0014,
-                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040):
-        self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,3.0)
+                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040,
+                 bst_factor=3.0):
+        self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,float(bst_factor))
+        self.bst_factor=float(bst_factor)
         self.macd=MACD(12,26,9); self.warmup_bars=warmup_bars
         self.commission_rate,self.slippage_rate=commission_rate,slippage_rate
         self.session_end=session_end
