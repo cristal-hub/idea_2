@@ -336,6 +336,7 @@ class IntrabarEngine:
             "unexecuted_session_closes":len(unfilled),
             "ambiguous_timestamp_batches":self.ambiguous_batches,
             "net_pnl_per_share_sum":round(sum(t["net_pnl_per_share"] for t in closed),6),
+            "bst_atr_length":self.bst.period,"bst_factor":self.bst.factor,
             "status":"RESEARCH_TRADE_TAPE_REPLAY_NOT_BID_ASK_EXECUTION"}
 
 def run_from_files(root:Path,output:Path):
