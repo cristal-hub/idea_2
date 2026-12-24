@@ -1,7 +1,7 @@
 from __future__ import annotations
 import csv, json
 from dataclasses import dataclass
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone, timedelta, time as dtime
 from pathlib import Path
 from typing import Optional
 
@@ -96,10 +96,11 @@ def load_ticks(paths):
     return rows
 
 class IntrabarEngine:
-    def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002):
+    def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002,session_end=dtime(22,59)):
         self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,3.0)
         self.macd=MACD(12,26,9); self.warmup_bars=warmup_bars
         self.commission_rate,self.slippage_rate=commission_rate,slippage_rate
+        self.session_end=session_end
         self.bar_count=0; self.current=None
         self.mst_event=self.bst_event=None; self.macd_event=None
         self.mst_ready=self.macd_ready=False; self.pending_entry=False
@@ -127,7 +128,42 @@ class IntrabarEngine:
         self.mst_event=self.mst.direction; self.bst_event=self.bst.direction
         self.macd_event=None if self.macd.signal_ema is None else (self.macd.ema_fast-self.macd.ema_slow,self.macd.signal_ema)
 
+    def _mark_session_unfilled(self, session_date, reason="NO_UNAMBIGUOUS_TICK_AFTER_CUTOFF"):
+        if self.position is None:
+            return
+        trade=self.trades[-1]
+        cutoff=datetime.combine(session_date,self.session_end,tzinfo=MSK)
+        trade.update({"exit_time":None,"exit_price":None,"exit_reason":"SESSION_END_UNFILLED",
+            "session_end_time":cutoff.isoformat(),"session_end_status":reason})
+        self.events.append({"time":cutoff.isoformat(),"event":"SESSION_END_UNFILLED","reason":reason})
+        self.position=None
+        self.pending_entry=False; self.pending_signal_time=None
+        self.mst_ready=self.macd_ready=False
+
+    def _close_at_session_end(self, ts, price):
+        if self.position is None:
+            return
+        local=ts.astimezone(MSK)
+        entry_local=datetime.fromisoformat(self.position["entry_time"]).astimezone(MSK)
+        if local.date()>entry_local.date():
+            self._mark_session_unfilled(entry_local.date())
+            return
+        if local.date()==entry_local.date() and local.time().replace(tzinfo=None)>=self.session_end:
+            fill=price*(1-self.slippage_rate)
+            gross=fill-self.position["entry_price"]
+            trade=self.trades[-1]
+            trade.update({"exit_time":ts.isoformat(),"exit_price":fill,"exit_reason":"SESSION_END",
+                "gross_pnl_per_share":gross,"exit_commission":fill*self.commission_rate,
+                "net_pnl_per_share":gross-self.position["entry_commission"]-fill*self.commission_rate})
+            self.events.append({"time":ts.isoformat(),"event":"EXIT_SESSION_END","price":fill,
+                "reference_trade_price":price})
+            self.position=None
+            self.pending_entry=False; self.pending_signal_time=None
+            self.mst_ready=self.macd_ready=False
+
     def _one_price(self,ts,price):
+        self._close_at_session_end(ts,price)
+        before_session_end=ts.astimezone(MSK).timetz().replace(tzinfo=None)<self.session_end
         minute=ts.astimezone(MSK).replace(second=0,microsecond=0,tzinfo=None)
         if self.current is None:self._start_bar(minute,price)
         elif minute!=self.current.minute:
@@ -148,21 +184,21 @@ class IntrabarEngine:
         if invalidated:
             self.mst_ready=self.macd_ready=False; self.pending_entry=False; self.pending_signal_time=None
             self.events.append({"time":ts.isoformat(),"event":"PERMISSION_RESET","mst_down":mst_down,"macd_down":macd_down})
-        elif self.position is None and warmed:
+        elif self.position is None and warmed and before_session_end:
             if mst_up:
                 self.mst_ready=True; self.events.append({"time":ts.isoformat(),"event":"MST_UP"})
             if macd_up:
                 self.macd_ready=True; self.events.append({"time":ts.isoformat(),"event":"MACD_CROSS_UP"})
-        if self.position is None and warmed and bst_up:
+        if self.position is None and warmed and before_session_end and bst_up:
             if self.mst_ready and self.macd_ready:
                 self.pending_entry=True; self.pending_signal_time=ts.isoformat()
                 self.events.append({"time":ts.isoformat(),"event":"BST_UP_ARMED","bst_line":bs["line"]})
             else:self.events.append({"time":ts.isoformat(),"event":"BST_UP_IGNORED"})
         # Trigger is filled only on a later unambiguous timestamp.
-        if self.pending_entry and self.position is None and bs["direction"] != 1:
+        if self.pending_entry and self.position is None and (bs["direction"] != 1 or not before_session_end):
             self.pending_entry=False; self.pending_signal_time=None
             self.events.append({"time":ts.isoformat(),"event":"PENDING_ENTRY_CANCELLED_BST_DOWN"})
-        if self.pending_entry and self.position is None and not bst_up and warmed:
+        if self.pending_entry and self.position is None and not bst_up and warmed and before_session_end:
             fill=price*(1+self.slippage_rate); stop=bs["line"]
             if stop is not None and stop<fill:
                 self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
@@ -210,13 +246,20 @@ class IntrabarEngine:
             else:self._one_price(batch[0].ts,prices[0])
             i=j
         self._commit_bar()
+        if self.position is not None and ticks:
+            last_local=ticks[-1].ts.astimezone(MSK)
+            entry_local=datetime.fromisoformat(self.position["entry_time"]).astimezone(MSK)
+            if last_local.date()>entry_local.date() or (last_local.date()==entry_local.date() and last_local.timetz().replace(tzinfo=None)>=self.session_end):
+                self._mark_session_unfilled(entry_local.date(),"NO_UNAMBIGUOUS_TICK_BEFORE_DATA_END")
         return self
 
     def summary(self,tick_count):
-        closed=[t for t in self.trades if "exit_time" in t]
+        closed=[t for t in self.trades if t.get("exit_price") is not None]
+        unfilled=[t for t in self.trades if t.get("exit_reason")=="SESSION_END_UNFILLED"]
         return {"ticks_processed":tick_count,"bars_committed":self.bar_count,
             "trades_entered":len(self.trades),"trades_closed":len(closed),
-            "open_positions":len(self.trades)-len(closed),
+            "open_positions":1 if self.position is not None else 0,
+            "unexecuted_session_closes":len(unfilled),
             "ambiguous_timestamp_batches":self.ambiguous_batches,
             "net_pnl_per_share_sum":round(sum(t["net_pnl_per_share"] for t in closed),6),
             "status":"RESEARCH_TRADE_TAPE_REPLAY_NOT_BID_ASK_EXECUTION"}
