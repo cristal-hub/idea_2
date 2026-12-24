@@ -226,6 +226,7 @@ class IntrabarEngine:
                 if stop is not None and stop<fill:
                     self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
                         "entry_price":fill,"initial_stop_bst":stop,"stop_price":stop,
+                        "confirm_seconds":self.confirm_seconds,
                         "entry_commission":fill*self.commission_rate,"stop_type":"INITIAL_BST_SL",
                         "be_active":False,"be_stop_price":None,
                         "ts_active":False,"trail_peak_price":None,
