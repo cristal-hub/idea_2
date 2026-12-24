@@ -15,6 +15,11 @@ class FixedIndicator:
 
 
 class FixedMacd:
+    def __init__(self):
+        self.signal_ema = 1.0
+        self.ema_fast = 3.0
+        self.ema_slow = 1.0
+
     def preview(self, close):
         return {"macd": 2.0, "signal": 1.0, "hist": 1.0}
 
