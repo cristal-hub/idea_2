@@ -219,7 +219,7 @@ class IntrabarEngine:
             elapsed=(ts-self.pending_since).total_seconds() if self.pending_since is not None else 0.0
             still_valid = (bs["direction"] == 1 and ms["direction"] == 1
                            and mc["macd"] > mc["signal"] and self.mst_ready and self.macd_ready)
-            if elapsed >= self.confirm_seconds and still_valid:
+            if self.pending_since is not None and ts > self.pending_since and elapsed >= self.confirm_seconds and still_valid:
                 fill=price*(1+self.slippage_rate); stop=bs["line"]
                 self.events.append({"time":ts.isoformat(),"event":"BST_CONFIRMATION_PASSED",
                     "elapsed_seconds":elapsed,"required_seconds":self.confirm_seconds})
