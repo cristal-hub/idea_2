@@ -52,6 +52,18 @@ class ConfirmationTests(unittest.TestCase):
         self.assertEqual(engine.trades[0]["confirm_seconds"], 2)
         self.assertEqual(engine.trades[0]["entry_time"], (t0 + timedelta(seconds=2)).isoformat())
 
+    def test_zero_seconds_still_waits_for_next_unique_tick(self):
+        engine = self.make_pending_engine(0)
+        t0 = engine.pending_since
+        engine._one_price(t0, 100.0)
+        self.assertEqual(engine.trades, [])
+        self.assertTrue(engine.pending_entry)
+
+        engine._one_price(t0 + timedelta(milliseconds=1), 100.0)
+        self.assertEqual(len(engine.trades), 1)
+        self.assertEqual(engine.trades[0]["entry_time"],
+                         (t0 + timedelta(milliseconds=1)).isoformat())
+
     def test_pending_entry_is_cancelled_when_bst_turns_down(self):
         engine = self.make_pending_engine(2)
         engine.bst = FixedIndicator(-1, 105.0)
