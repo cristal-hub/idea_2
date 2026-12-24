@@ -19,10 +19,11 @@ class Tick:
 @dataclass
 class Candle:
     minute: datetime
-    open: float
+    open: Optional[float]
     high: float
     low: float
-    close: float
+    close: Optional[float]
+    close_known: bool = True
 
 class SuperTrend:
     """Preview is side-effect-free; commit advances exactly one completed minute."""
@@ -107,6 +108,12 @@ class IntrabarEngine:
 
     def _commit_bar(self):
         if self.current is None:return
+        # A timestamp batch with multiple prices has no known close. Do not
+        # commit an arbitrary row as the minute close or contaminate indicators.
+        if not self.current.close_known:
+            self.current=None
+            self.mst_event=self.bst_event=None; self.macd_event=None
+            return
         ms=self.mst.preview(self.current.high,self.current.low,self.current.close)
         bs=self.bst.preview(self.current.high,self.current.low,self.current.close)
         mc=self.macd.preview(self.current.close)
@@ -116,7 +123,7 @@ class IntrabarEngine:
         self.mst_event=self.bst_event=None; self.macd_event=None
 
     def _start_bar(self,minute,price):
-        self.current=Candle(minute,price,price,price,price)
+        self.current=Candle(minute,price,price,price,price,True)
         self.mst_event=self.mst.direction; self.bst_event=self.bst.direction
         self.macd_event=None if self.macd.signal_ema is None else (self.macd.ema_fast-self.macd.ema_slow,self.macd.signal_ema)
 
@@ -126,7 +133,8 @@ class IntrabarEngine:
         elif minute!=self.current.minute:
             self._commit_bar(); self._start_bar(minute,price)
         else:
-            self.current.high=max(self.current.high,price); self.current.low=min(self.current.low,price); self.current.close=price
+            self.current.high=max(self.current.high,price); self.current.low=min(self.current.low,price)
+            self.current.close=price; self.current.close_known=True
         ms=self.mst.preview(self.current.high,self.current.low,self.current.close)
         bs=self.bst.preview(self.current.high,self.current.low,self.current.close)
         mc=self.macd.preview(self.current.close)
@@ -136,19 +144,24 @@ class IntrabarEngine:
         macd_up=self.macd_event is not None and self.macd_event[0]<=self.macd_event[1] and mc["macd"]>mc["signal"]
         macd_down=self.macd_event is not None and self.macd_event[0]>=self.macd_event[1] and mc["macd"]<mc["signal"]
         warmed=self.bar_count>=self.warmup_bars
-        if self.position is None and (mst_down or macd_down):
+        invalidated = self.position is None and (mst_down or macd_down)
+        if invalidated:
             self.mst_ready=self.macd_ready=False; self.pending_entry=False; self.pending_signal_time=None
             self.events.append({"time":ts.isoformat(),"event":"PERMISSION_RESET","mst_down":mst_down,"macd_down":macd_down})
-        if self.position is None and warmed and mst_up:
-            self.mst_ready=True; self.events.append({"time":ts.isoformat(),"event":"MST_UP"})
-        if self.position is None and warmed and macd_up:
-            self.macd_ready=True; self.events.append({"time":ts.isoformat(),"event":"MACD_CROSS_UP"})
+        elif self.position is None and warmed:
+            if mst_up:
+                self.mst_ready=True; self.events.append({"time":ts.isoformat(),"event":"MST_UP"})
+            if macd_up:
+                self.macd_ready=True; self.events.append({"time":ts.isoformat(),"event":"MACD_CROSS_UP"})
         if self.position is None and warmed and bst_up:
             if self.mst_ready and self.macd_ready:
                 self.pending_entry=True; self.pending_signal_time=ts.isoformat()
                 self.events.append({"time":ts.isoformat(),"event":"BST_UP_ARMED","bst_line":bs["line"]})
             else:self.events.append({"time":ts.isoformat(),"event":"BST_UP_IGNORED"})
         # Trigger is filled only on a later unambiguous timestamp.
+        if self.pending_entry and self.position is None and bs["direction"] != 1:
+            self.pending_entry=False; self.pending_signal_time=None
+            self.events.append({"time":ts.isoformat(),"event":"PENDING_ENTRY_CANCELLED_BST_DOWN"})
         if self.pending_entry and self.position is None and not bst_up and warmed:
             fill=price*(1+self.slippage_rate); stop=bs["line"]
             if stop is not None and stop<fill:
@@ -167,6 +180,7 @@ class IntrabarEngine:
                 "net_pnl_per_share":gross-self.position["entry_commission"]-exit_price*self.commission_rate})
             self.events.append({"time":ts.isoformat(),"event":"EXIT_INITIAL_BST_SL","price":exit_price})
             self.position=None
+            self.mst_ready=self.macd_ready=False
         self.mst_event,self.bst_event=ms["direction"],bs["direction"]
         self.macd_event=(mc["macd"],mc["signal"])
 
@@ -179,9 +193,15 @@ class IntrabarEngine:
             if len(set(prices))>1:
                 self.ambiguous_batches+=1
                 minute=batch[0].ts.astimezone(MSK).replace(second=0,microsecond=0,tzinfo=None)
-                if self.current is None:self._start_bar(minute,prices[0])
+                if self.current is None:
+                    self.current=Candle(minute,None,max(prices),min(prices),None,False)
+                    self.mst_event=self.mst.direction; self.bst_event=self.bst.direction
+                    self.macd_event=None if self.macd.signal_ema is None else (self.macd.ema_fast-self.macd.ema_slow,self.macd.signal_ema)
                 elif minute!=self.current.minute:
-                    self._commit_bar(); self._start_bar(minute,prices[0])
+                    self._commit_bar()
+                    self.current=Candle(minute,None,max(prices),min(prices),None,False)
+                    self.mst_event=self.mst.direction; self.bst_event=self.bst.direction
+                    self.macd_event=None if self.macd.signal_ema is None else (self.macd.ema_fast-self.macd.ema_slow,self.macd.signal_ema)
                 self.current.high=max(self.current.high,max(prices)); self.current.low=min(self.current.low,min(prices))
                 # Do not choose an arbitrary close or infer an intrabatch signal/fill/stop.
             else:self._one_price(batch[0].ts,prices[0])
