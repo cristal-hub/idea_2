@@ -96,11 +96,16 @@ def load_ticks(paths):
     return rows
 
 class IntrabarEngine:
-    def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002,session_end=dtime(22,59)):
+    def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002,session_end=dtime(22,59),
+                 be_activation_pct=.0030,be_stop_level_pct=.0014,
+                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040):
         self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,3.0)
         self.macd=MACD(12,26,9); self.warmup_bars=warmup_bars
         self.commission_rate,self.slippage_rate=commission_rate,slippage_rate
         self.session_end=session_end
+        self.be_activation_pct=be_activation_pct; self.be_stop_level_pct=be_stop_level_pct
+        self.trail_activation_pct=trail_activation_pct; self.trail_step_pct=trail_step_pct
+        self.trail_offset_pct=trail_offset_pct
         self.bar_count=0; self.current=None
         self.mst_event=self.bst_event=None; self.macd_event=None
         self.mst_ready=self.macd_ready=False; self.pending_entry=False
@@ -203,22 +208,81 @@ class IntrabarEngine:
             if stop is not None and stop<fill:
                 self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
                     "entry_price":fill,"initial_stop_bst":stop,"stop_price":stop,
-                    "entry_commission":fill*self.commission_rate}
+                    "entry_commission":fill*self.commission_rate,
+                    "be_active":False,"be_stop_price":None,
+                    "ts_active":False,"trail_peak_price":None,
+                    "trail_step_anchor":None,"trail_next_step_price":None}
                 self.trades.append(self.position.copy())
                 self.events.append({"time":ts.isoformat(),"event":"ENTRY","price":fill,"initial_stop_bst":stop})
             else:self.events.append({"time":ts.isoformat(),"event":"ENTRY_REJECTED_INVALID_BST_STOP","price":fill,"bst_line":stop})
             self.pending_entry=False; self.pending_signal_time=None
-        if self.position is not None and price<=self.position["stop_price"]:
-            exit_price=price*(1-self.slippage_rate); gross=exit_price-self.position["entry_price"]
-            trade=self.trades[-1]
-            trade.update({"exit_time":ts.isoformat(),"exit_price":exit_price,"exit_reason":"INITIAL_BST_SL",
-                "gross_pnl_per_share":gross,"exit_commission":exit_price*self.commission_rate,
-                "net_pnl_per_share":gross-self.position["entry_commission"]-exit_price*self.commission_rate})
-            self.events.append({"time":ts.isoformat(),"event":"EXIT_INITIAL_BST_SL","price":exit_price})
-            self.position=None
-            self.mst_ready=self.macd_ready=False
+        # Position protection is evaluated only on this unique trade timestamp.
+        # First test the stop that was already active before this tick. Any stop
+        # raised from this tick's price becomes active only on a later unique tick.
+        if self.position is not None:
+            self._manage_position_tick(ts,price)
         self.mst_event,self.bst_event=ms["direction"],bs["direction"]
         self.macd_event=(mc["macd"],mc["signal"])
+
+    def _manage_position_tick(self,ts,price):
+        p=self.position
+        if p is None:return
+        entry=p["entry_price"]
+        active_stop=p["stop_price"]
+        if price<=active_stop:
+            exit_price=price*(1-self.slippage_rate); gross=exit_price-entry
+            reason="INITIAL_BST_SL"
+            if p.get("ts_active"): reason="TRAILING_STOP"
+            elif p.get("be_active"): reason="BREAKEVEN_STOP"
+            trade=self.trades[-1]
+            trade.update({"exit_time":ts.isoformat(),"exit_price":exit_price,"exit_reason":reason,
+                "gross_pnl_per_share":gross,"exit_commission":exit_price*self.commission_rate,
+                "net_pnl_per_share":gross-p["entry_commission"]-exit_price*self.commission_rate,
+                "final_stop_price":active_stop})
+            self.events.append({"time":ts.isoformat(),"event":"EXIT_"+reason,
+                "price":exit_price,"reference_trade_price":price,"active_stop":active_stop})
+            self.position=None
+            self.pending_entry=False; self.pending_signal_time=None
+            self.mst_ready=self.macd_ready=False
+            return
+
+        # BE is a one-time ratchet. It is not retroactively tested on this tick.
+        if not p.get("be_active") and price>=entry*(1+self.be_activation_pct):
+            be_stop=entry*(1+self.be_stop_level_pct)
+            old=p["stop_price"]
+            p["be_active"]=True
+            p["be_stop_price"]=be_stop
+            p["stop_price"]=max(old,be_stop)
+            self.events.append({"time":ts.isoformat(),"event":"BE_ACTIVATED",
+                "trigger_price":price,"be_stop":be_stop,"previous_stop":old,"new_stop":p["stop_price"]})
+
+        # TS tracks the highest unique trade price after activation. The first
+        # trail stop is created at activation; later ratchets require another
+        # favourable move of trail_step_pct from the last ratchet anchor.
+        if not p.get("ts_active") and price>=entry*(1+self.trail_activation_pct):
+            p["ts_active"]=True
+            p["trail_peak_price"]=price
+            p["trail_step_anchor"]=price
+            ts_stop=price*(1-self.trail_offset_pct)
+            old=p["stop_price"]
+            p["stop_price"]=max(old,ts_stop)
+            p["trail_next_step_price"]=price*(1+self.trail_step_pct)
+            self.events.append({"time":ts.isoformat(),"event":"TS_ACTIVATED",
+                "trigger_price":price,"trail_peak_price":price,"previous_stop":old,
+                "new_stop":p["stop_price"],"next_step_price":p["trail_next_step_price"]})
+        elif p.get("ts_active"):
+            p["trail_peak_price"]=max(p["trail_peak_price"],price)
+            if price>=p["trail_next_step_price"]:
+                old=p["stop_price"]
+                ts_stop=p["trail_peak_price"]*(1-self.trail_offset_pct)
+                p["stop_price"]=max(old,ts_stop)
+                p["trail_step_anchor"]=p["trail_peak_price"]
+                p["trail_next_step_price"]=p["trail_step_anchor"]*(1+self.trail_step_pct)
+                if p["stop_price"]>old:
+                    self.events.append({"time":ts.isoformat(),"event":"TS_STOP_RAISED",
+                        "trigger_price":price,"trail_peak_price":p["trail_peak_price"],
+                        "previous_stop":old,"new_stop":p["stop_price"],
+                        "next_step_price":p["trail_next_step_price"]})
 
     def run(self,ticks):
         i=0
