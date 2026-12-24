@@ -208,7 +208,7 @@ class IntrabarEngine:
             if stop is not None and stop<fill:
                 self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
                     "entry_price":fill,"initial_stop_bst":stop,"stop_price":stop,
-                    "entry_commission":fill*self.commission_rate,
+                    "entry_commission":fill*self.commission_rate,"stop_type":"INITIAL_BST_SL",
                     "be_active":False,"be_stop_price":None,
                     "ts_active":False,"trail_peak_price":None,
                     "trail_step_anchor":None,"trail_next_step_price":None}
@@ -231,14 +231,14 @@ class IntrabarEngine:
         active_stop=p["stop_price"]
         if price<=active_stop:
             exit_price=price*(1-self.slippage_rate); gross=exit_price-entry
-            reason="INITIAL_BST_SL"
-            if p.get("ts_active"): reason="TRAILING_STOP"
-            elif p.get("be_active"): reason="BREAKEVEN_STOP"
+            reason=p.get("stop_type","INITIAL_BST_SL")
             trade=self.trades[-1]
             trade.update({"exit_time":ts.isoformat(),"exit_price":exit_price,"exit_reason":reason,
                 "gross_pnl_per_share":gross,"exit_commission":exit_price*self.commission_rate,
                 "net_pnl_per_share":gross-p["entry_commission"]-exit_price*self.commission_rate,
-                "final_stop_price":active_stop})
+                "final_stop_price":active_stop,"final_stop_type":reason,
+                "be_active":p.get("be_active",False),"ts_active":p.get("ts_active",False),
+                "trail_peak_price":p.get("trail_peak_price")})
             self.events.append({"time":ts.isoformat(),"event":"EXIT_"+reason,
                 "price":exit_price,"reference_trade_price":price,"active_stop":active_stop})
             self.position=None
@@ -253,6 +253,8 @@ class IntrabarEngine:
             p["be_active"]=True
             p["be_stop_price"]=be_stop
             p["stop_price"]=max(old,be_stop)
+            if p["stop_price"]>old:p["stop_type"]="BREAKEVEN_STOP"
+            self.trades[-1].update({"be_active":True,"be_stop_price":be_stop,"stop_price":p["stop_price"],"stop_type":p.get("stop_type","INITIAL_BST_SL")})
             self.events.append({"time":ts.isoformat(),"event":"BE_ACTIVATED",
                 "trigger_price":price,"be_stop":be_stop,"previous_stop":old,"new_stop":p["stop_price"]})
 
@@ -266,6 +268,8 @@ class IntrabarEngine:
             ts_stop=price*(1-self.trail_offset_pct)
             old=p["stop_price"]
             p["stop_price"]=max(old,ts_stop)
+            if p["stop_price"]>old:p["stop_type"]="TRAILING_STOP"
+            self.trades[-1].update({"ts_active":True,"trail_peak_price":price,"stop_price":p["stop_price"],"stop_type":p.get("stop_type","INITIAL_BST_SL")})
             p["trail_next_step_price"]=price*(1+self.trail_step_pct)
             self.events.append({"time":ts.isoformat(),"event":"TS_ACTIVATED",
                 "trigger_price":price,"trail_peak_price":price,"previous_stop":old,
@@ -276,6 +280,8 @@ class IntrabarEngine:
                 old=p["stop_price"]
                 ts_stop=p["trail_peak_price"]*(1-self.trail_offset_pct)
                 p["stop_price"]=max(old,ts_stop)
+                if p["stop_price"]>old:p["stop_type"]="TRAILING_STOP"
+                self.trades[-1].update({"trail_peak_price":p["trail_peak_price"],"stop_price":p["stop_price"],"stop_type":p.get("stop_type","INITIAL_BST_SL")})
                 p["trail_step_anchor"]=p["trail_peak_price"]
                 p["trail_next_step_price"]=p["trail_step_anchor"]*(1+self.trail_step_pct)
                 if p["stop_price"]>old:
