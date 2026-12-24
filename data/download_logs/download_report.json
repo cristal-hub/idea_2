@@ -1,0 +1,21 @@
+{
+  "security": "VKCO",
+  "board": "TQBR",
+  "dates": {
+    "2026-12-21": {
+      "candles": 1004,
+      "ticks": 0,
+      "errors": []
+    },
+    "2026-12-22": {
+      "candles": 1005,
+      "ticks": 0,
+      "errors": []
+    },
+    "2026-12-23": {
+      "candles": 995,
+      "ticks": 0,
+      "errors": []
+    }
+  }
+}
