@@ -21,6 +21,52 @@ class IndicatorTests(unittest.TestCase):
         e=IntrabarEngine().run(rows)
         self.assertEqual(e.ambiguous_batches,1)
         self.assertEqual(e.trades,[])
+    def _engine_with_open_position(self):
+        e=IntrabarEngine()
+        e.position={"signal_time":"2026-12-21T17:00:00+00:00",
+            "entry_time":"2026-12-21T18:00:00+00:00","entry_price":219.0,
+            "initial_stop_bst":210.0,"stop_price":210.0,"entry_commission":219.0*.0005}
+        e.trades=[e.position.copy()]
+        return e
+
+    def test_session_end_closes_at_first_unique_tick_after_2259_msk(self):
+        e=self._engine_with_open_position()
+        ts=datetime(2026,12,21,19,59,2,tzinfo=timezone.utc)  # 22:59:02 MSK
+        e._one_price(ts,220.0)
+        trade=e.trades[0]
+        self.assertEqual(trade["exit_reason"],"SESSION_END")
+        self.assertEqual(trade["exit_time"],ts.isoformat())
+        self.assertAlmostEqual(trade["exit_price"],220.0*(1-.0002))
+        self.assertIsNone(e.position)
+
+    def test_session_end_does_not_close_before_2259_msk(self):
+        e=self._engine_with_open_position()
+        ts=datetime(2026,12,21,19,58,59,tzinfo=timezone.utc)  # 22:58:59 MSK
+        e._one_price(ts,220.0)
+        self.assertIsNotNone(e.position)
+        self.assertNotIn("exit_reason",e.trades[0])
+
+    def test_missing_session_end_tick_is_marked_unexecuted_on_next_day(self):
+        e=self._engine_with_open_position()
+        ts=datetime(2026,12,22,4,0,0,tzinfo=timezone.utc)
+        e._one_price(ts,220.0)
+        self.assertIsNone(e.position)
+        self.assertEqual(e.trades[0]["exit_reason"],"SESSION_END_UNFILLED")
+        summary=e.summary(1)
+        self.assertEqual(summary["trades_closed"],0)
+        self.assertEqual(summary["unexecuted_session_closes"],1)
+        self.assertEqual(summary["open_positions"],0)
+
+    def test_no_new_entry_is_allowed_at_or_after_session_cutoff(self):
+        e=IntrabarEngine(warmup_bars=0)
+        e.mst_ready=e.macd_ready=True
+        e.pending_entry=True
+        e.pending_signal_time="2026-12-21T19:58:00+00:00"
+        ts=datetime(2026,12,21,19,59,1,tzinfo=timezone.utc)
+        e._one_price(ts,220.0)
+        self.assertEqual(e.trades,[])
+        self.assertFalse(e.pending_entry)
+
     def test_no_live_order_api(self):
         import vkco_engine
         self.assertFalse(hasattr(vkco_engine,"place_order"))
