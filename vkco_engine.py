@@ -203,6 +203,7 @@ class IntrabarEngine:
         if self.pending_entry and self.position is None and (bs["direction"] != 1 or not before_session_end):
             self.pending_entry=False; self.pending_signal_time=None
             self.events.append({"time":ts.isoformat(),"event":"PENDING_ENTRY_CANCELLED_BST_DOWN"})
+        entered_this_tick=False
         if self.pending_entry and self.position is None and not bst_up and warmed and before_session_end:
             fill=price*(1+self.slippage_rate); stop=bs["line"]
             if stop is not None and stop<fill:
@@ -213,13 +214,14 @@ class IntrabarEngine:
                     "ts_active":False,"trail_peak_price":None,
                     "trail_step_anchor":None,"trail_next_step_price":None}
                 self.trades.append(self.position.copy())
+                entered_this_tick=True
                 self.events.append({"time":ts.isoformat(),"event":"ENTRY","price":fill,"initial_stop_bst":stop})
             else:self.events.append({"time":ts.isoformat(),"event":"ENTRY_REJECTED_INVALID_BST_STOP","price":fill,"bst_line":stop})
             self.pending_entry=False; self.pending_signal_time=None
         # Position protection is evaluated only on this unique trade timestamp.
         # First test the stop that was already active before this tick. Any stop
         # raised from this tick's price becomes active only on a later unique tick.
-        if self.position is not None:
+        if self.position is not None and not entered_this_tick:
             self._manage_position_tick(ts,price)
         self.mst_event,self.bst_event=ms["direction"],bs["direction"]
         self.macd_event=(mc["macd"],mc["signal"])
