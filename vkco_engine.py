@@ -203,6 +203,9 @@ class IntrabarEngine:
                     self.mst_event=self.mst.direction; self.bst_event=self.bst.direction
                     self.macd_event=None if self.macd.signal_ema is None else (self.macd.ema_fast-self.macd.ema_slow,self.macd.signal_ema)
                 self.current.high=max(self.current.high,max(prices)); self.current.low=min(self.current.low,min(prices))
+                # Any ambiguous batch makes the current minute close unknown
+                # until a later unique timestamp supplies an unambiguous price.
+                self.current.close_known=False
                 # Do not choose an arbitrary close or infer an intrabatch signal/fill/stop.
             else:self._one_price(batch[0].ts,prices[0])
             i=j
