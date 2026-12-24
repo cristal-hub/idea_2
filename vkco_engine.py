@@ -1,0 +1,214 @@
+from __future__ import annotations
+import csv, json
+from dataclasses import dataclass
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from typing import Optional
+
+MSK = timezone(timedelta(hours=3))
+
+@dataclass
+class Tick:
+    ts: datetime
+    price: float
+    quantity: int
+    direction: str
+    source: str
+    row_number: int
+
+@dataclass
+class Candle:
+    minute: datetime
+    open: float
+    high: float
+    low: float
+    close: float
+
+class SuperTrend:
+    """Preview is side-effect-free; commit advances exactly one completed minute."""
+    def __init__(self, period: int, factor: float):
+        self.period, self.factor = period, factor
+        self.prev_close = self.atr = self.final_upper = self.final_lower = None
+        self.tr_values = []
+        self.direction = None
+
+    def preview(self, high, low, close):
+        tr = high-low if self.prev_close is None else max(high-low, abs(high-self.prev_close), abs(low-self.prev_close))
+        if self.atr is None:
+            trs = self.tr_values + [tr]
+            atr = sum(trs)/len(trs)
+            ready = len(trs) >= self.period
+        else:
+            atr = (self.atr*(self.period-1)+tr)/self.period
+            ready = True
+        mid = (high+low)/2
+        bu, bl = mid+self.factor*atr, mid-self.factor*atr
+        fu = bu if self.final_upper is None or bu < self.final_upper or (self.prev_close is not None and self.prev_close > self.final_upper) else self.final_upper
+        fl = bl if self.final_lower is None or bl > self.final_lower or (self.prev_close is not None and self.prev_close < self.final_lower) else self.final_lower
+        if not ready:
+            direction = None
+        elif self.direction is None:
+            direction = 1 if close >= mid else -1
+        elif self.direction == 1:
+            direction = -1 if close < fl else 1
+        else:
+            direction = 1 if close > fu else -1
+        return {"atr":atr,"upper":fu,"lower":fl,"direction":direction,"line":fl if direction==1 else fu if direction==-1 else None,"tr":tr}
+
+    def commit(self, close, state):
+        if self.atr is None:
+            self.tr_values.append(state["tr"])
+            if len(self.tr_values) >= self.period:
+                self.atr = sum(self.tr_values[-self.period:])/self.period
+        else:
+            self.atr = state["atr"]
+        self.prev_close = close
+        self.final_upper, self.final_lower = state["upper"], state["lower"]
+        self.direction = state["direction"]
+
+class MACD:
+    def __init__(self, fast=12, slow=26, signal=9):
+        self.fast,self.slow,self.signal_period=fast,slow,signal
+        self.ema_fast=self.ema_slow=self.signal_ema=None
+    @staticmethod
+    def ema(previous,value,period):
+        a=2/(period+1)
+        return value if previous is None else previous+a*(value-previous)
+    def preview(self,close):
+        ef=self.ema(self.ema_fast,close,self.fast); es=self.ema(self.ema_slow,close,self.slow)
+        line=ef-es; sig=self.ema(self.signal_ema,line,self.signal_period)
+        return {"macd":line,"signal":sig,"hist":line-sig}
+    def commit(self,state):
+        self.ema_fast=self.ema(self.ema_fast,state["close"],self.fast)
+        self.ema_slow=self.ema(self.ema_slow,state["close"],self.slow)
+        self.signal_ema=self.ema(self.signal_ema,self.ema_fast-self.ema_slow,self.signal_period)
+
+def load_ticks(paths):
+    rows=[]
+    for path in paths:
+        with open(path,newline="",encoding="utf-8-sig") as f:
+            for n,r in enumerate(csv.DictReader(f),2):
+                if r.get("TRADE_SOURCE")!="EXCHANGE": continue
+                ts=datetime.fromisoformat(r["TRADE_TS"].replace("Z","+00:00"))
+                rows.append(Tick(ts,float(r["PRICE"]),int(r["QUANTITY"]),r["DIRECTION"],r["TRADE_SOURCE"],n))
+    rows.sort(key=lambda x:x.ts)  # stable; identical rows are deliberately preserved
+    return rows
+
+class IntrabarEngine:
+    def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002):
+        self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,3.0)
+        self.macd=MACD(12,26,9); self.warmup_bars=warmup_bars
+        self.commission_rate,self.slippage_rate=commission_rate,slippage_rate
+        self.bar_count=0; self.current=None
+        self.mst_event=self.bst_event=None; self.macd_event=None
+        self.mst_ready=self.macd_ready=False; self.pending_entry=False
+        self.pending_signal_time=None; self.position=None
+        self.trades=[]; self.events=[]; self.ambiguous_batches=0
+
+    def _commit_bar(self):
+        if self.current is None:return
+        ms=self.mst.preview(self.current.high,self.current.low,self.current.close)
+        bs=self.bst.preview(self.current.high,self.current.low,self.current.close)
+        mc=self.macd.preview(self.current.close)
+        self.mst.commit(self.current.close,ms); self.bst.commit(self.current.close,bs)
+        self.macd.commit({"close":self.current.close})
+        self.bar_count+=1; self.current=None
+        self.mst_event=self.bst_event=None; self.macd_event=None
+
+    def _start_bar(self,minute,price):
+        self.current=Candle(minute,price,price,price,price)
+        self.mst_event=self.mst.direction; self.bst_event=self.bst.direction
+        self.macd_event=None if self.macd.signal_ema is None else (self.macd.ema_fast-self.macd.ema_slow,self.macd.signal_ema)
+
+    def _one_price(self,ts,price):
+        minute=ts.astimezone(MSK).replace(second=0,microsecond=0,tzinfo=None)
+        if self.current is None:self._start_bar(minute,price)
+        elif minute!=self.current.minute:
+            self._commit_bar(); self._start_bar(minute,price)
+        else:
+            self.current.high=max(self.current.high,price); self.current.low=min(self.current.low,price); self.current.close=price
+        ms=self.mst.preview(self.current.high,self.current.low,self.current.close)
+        bs=self.bst.preview(self.current.high,self.current.low,self.current.close)
+        mc=self.macd.preview(self.current.close)
+        mst_up=self.mst_event!=1 and ms["direction"]==1
+        mst_down=self.mst_event==1 and ms["direction"]==-1
+        bst_up=self.bst_event!=1 and bs["direction"]==1
+        macd_up=self.macd_event is not None and self.macd_event[0]<=self.macd_event[1] and mc["macd"]>mc["signal"]
+        macd_down=self.macd_event is not None and self.macd_event[0]>=self.macd_event[1] and mc["macd"]<mc["signal"]
+        warmed=self.bar_count>=self.warmup_bars
+        if self.position is None and (mst_down or macd_down):
+            self.mst_ready=self.macd_ready=False; self.pending_entry=False; self.pending_signal_time=None
+            self.events.append({"time":ts.isoformat(),"event":"PERMISSION_RESET","mst_down":mst_down,"macd_down":macd_down})
+        if self.position is None and warmed and mst_up:
+            self.mst_ready=True; self.events.append({"time":ts.isoformat(),"event":"MST_UP"})
+        if self.position is None and warmed and macd_up:
+            self.macd_ready=True; self.events.append({"time":ts.isoformat(),"event":"MACD_CROSS_UP"})
+        if self.position is None and warmed and bst_up:
+            if self.mst_ready and self.macd_ready:
+                self.pending_entry=True; self.pending_signal_time=ts.isoformat()
+                self.events.append({"time":ts.isoformat(),"event":"BST_UP_ARMED","bst_line":bs["line"]})
+            else:self.events.append({"time":ts.isoformat(),"event":"BST_UP_IGNORED"})
+        # Trigger is filled only on a later unambiguous timestamp.
+        if self.pending_entry and self.position is None and not bst_up and warmed:
+            fill=price*(1+self.slippage_rate); stop=bs["line"]
+            if stop is not None and stop<fill:
+                self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
+                    "entry_price":fill,"initial_stop_bst":stop,"stop_price":stop,
+                    "entry_commission":fill*self.commission_rate}
+                self.trades.append(self.position.copy())
+                self.events.append({"time":ts.isoformat(),"event":"ENTRY","price":fill,"initial_stop_bst":stop})
+            else:self.events.append({"time":ts.isoformat(),"event":"ENTRY_REJECTED_INVALID_BST_STOP","price":fill,"bst_line":stop})
+            self.pending_entry=False; self.pending_signal_time=None
+        if self.position is not None and price<=self.position["stop_price"]:
+            exit_price=price*(1-self.slippage_rate); gross=exit_price-self.position["entry_price"]
+            trade=self.trades[-1]
+            trade.update({"exit_time":ts.isoformat(),"exit_price":exit_price,"exit_reason":"INITIAL_BST_SL",
+                "gross_pnl_per_share":gross,"exit_commission":exit_price*self.commission_rate,
+                "net_pnl_per_share":gross-self.position["entry_commission"]-exit_price*self.commission_rate})
+            self.events.append({"time":ts.isoformat(),"event":"EXIT_INITIAL_BST_SL","price":exit_price})
+            self.position=None
+        self.mst_event,self.bst_event=ms["direction"],bs["direction"]
+        self.macd_event=(mc["macd"],mc["signal"])
+
+    def run(self,ticks):
+        i=0
+        while i<len(ticks):
+            j=i+1
+            while j<len(ticks) and ticks[j].ts==ticks[i].ts:j+=1
+            batch=ticks[i:j]; prices=[x.price for x in batch]
+            if len(set(prices))>1:
+                self.ambiguous_batches+=1
+                minute=batch[0].ts.astimezone(MSK).replace(second=0,microsecond=0,tzinfo=None)
+                if self.current is None:self._start_bar(minute,prices[0])
+                elif minute!=self.current.minute:
+                    self._commit_bar(); self._start_bar(minute,prices[0])
+                self.current.high=max(self.current.high,max(prices)); self.current.low=min(self.current.low,min(prices))
+                # Do not choose an arbitrary close or infer an intrabatch signal/fill/stop.
+            else:self._one_price(batch[0].ts,prices[0])
+            i=j
+        self._commit_bar()
+        return self
+
+    def summary(self,tick_count):
+        closed=[t for t in self.trades if "exit_time" in t]
+        return {"ticks_processed":tick_count,"bars_committed":self.bar_count,
+            "trades_entered":len(self.trades),"trades_closed":len(closed),
+            "open_positions":len(self.trades)-len(closed),
+            "ambiguous_timestamp_batches":self.ambiguous_batches,
+            "net_pnl_per_share_sum":round(sum(t["net_pnl_per_share"] for t in closed),6),
+            "status":"RESEARCH_TRADE_TAPE_REPLAY_NOT_BID_ASK_EXECUTION"}
+
+def run_from_files(root:Path,output:Path):
+    dates=["2026-12-21","2026-12-22","2026-12-23"]
+    ticks=load_ticks([root/"data"/"ticks_tbank"/f"VKCO_ticks_{d}.csv" for d in dates])
+    engine=IntrabarEngine().run(ticks); output.mkdir(parents=True,exist_ok=True)
+    summary=engine.summary(len(ticks))
+    summary["warmup_bars"]=engine.warmup_bars
+    summary["warmup_note"]="First 150 tick-built minutes are excluded from entries; no pre-period candle history is included."
+    (output/"engine_summary.json").write_text(json.dumps(summary,indent=2),encoding="utf-8")
+    (output/"events.json").write_text(json.dumps(engine.events,indent=2),encoding="utf-8")
+    with (output/"trades.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        fields=sorted({k for t in engine.trades for k in t})
+        if fields:
+            w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(engine.trades)
+    return summary
