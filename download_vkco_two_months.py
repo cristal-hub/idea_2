@@ -93,6 +93,7 @@ def main():
     p.add_argument("--from", dest="start", default="2026-10-24")
     p.add_argument("--to", dest="end", default="2026-12-23")
     p.add_argument("--ticks-only", action="store_true", help="Skip candle downloads")
+    p.add_argument("--candles-only", action="store_true", help="Skip tick downloads")
     p.add_argument("--refresh", action="store_true", help="Replace existing files")
     args = p.parse_args()
     start, end = dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end)
@@ -111,7 +112,7 @@ def main():
         for kind, folder, name, fn in [
             ("ticks","ticks_tbank",f"VKCO_ticks_{d}.csv",ticks),
             ("candles","candles",f"VKCO_1m_{d}.csv",candles)]:
-            if args.ticks_only and kind == "candles":
+            if (args.ticks_only and kind == "candles") or (args.candles_only and kind == "ticks"):
                 continue
             path = ROOT / "data" / folder / name
             print(f"{d} {kind}: start", flush=True)
