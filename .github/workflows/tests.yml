@@ -1,21 +1,20 @@
-name: VKCO emergency BST experiment
+name: VKCO SuperTrend grid
 on:
   push:
-    branches: [experiment/vkco-bst-emergency-exit]
+    branches: [experiment/vkco-supertrend-grid]
 jobs:
-  unit-tests-and-replay:
+  grid:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run unit tests
+      - name: Unit tests
         run: python -m unittest discover -s tests -v
-      - name: Compare baseline and emergency exit
-        run: python run_bst_emergency.py
-      - name: Upload reports
-        uses: actions/upload-artifact@v4
+      - name: Fixed-risk grid
+        run: python run_supertrend_grid.py
+      - uses: actions/upload-artifact@v4
         with:
-          name: vkco-bst-emergency
-          path: reports/bst_emergency/
+          name: vkco-supertrend-grid
+          path: reports/supertrend_grid/
