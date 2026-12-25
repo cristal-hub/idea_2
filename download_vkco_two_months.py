@@ -19,19 +19,19 @@ MOEX = "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securi
 FIELDS = ["TRADE_TS","TICKER_CC","DIRECTION","PRICE","QUANTITY","TRADE_SOURCE","INSTRUMENT_UID"]
 
 def get(url):
-    for attempt in range(5):
+    for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent":"VKCO-research/1.0"})
-            with urllib.request.urlopen(req, timeout=90) as response:
+            with urllib.request.urlopen(req, timeout=20) as response:
                 return response.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
-            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 1:
                 raise
-            time.sleep(60 if e.code == 429 else 2 ** attempt)
+            time.sleep(10 if e.code == 429 else 2 ** attempt)
         except (urllib.error.URLError, TimeoutError):
-            if attempt == 4:
+            if attempt == 1:
                 raise
             time.sleep(2 ** attempt)
 
@@ -77,8 +77,11 @@ def candles(day, path):
         page = [dict(zip(block["columns"], r)) for r in block["data"]]
         if not page:
             break
+        if rows and page[0] == rows[-len(page)]:
+            raise ValueError("Repeated candle page; pagination stopped")
         rows.extend(page)
         start += len(page)
+        print(f"  candles {day}: {start} rows", flush=True)
         time.sleep(0.2)
     if rows:
         fields = ["open","close","high","low","value","volume","begin","end"]
@@ -108,6 +111,7 @@ def main():
             ("ticks","ticks_tbank",f"VKCO_ticks_{d}.csv",ticks),
             ("candles","candles",f"VKCO_1m_{d}.csv",candles)]:
             path = ROOT / "data" / folder / name
+            print(f"{d} {kind}: start", flush=True)
             try:
                 if path.exists() and not args.refresh:
                     with path.open(encoding="utf-8-sig", newline="") as f:
@@ -119,8 +123,12 @@ def main():
                 result[kind] = {"status":status,"rows":count}
             except Exception as e:
                 result[kind] = {"status":"error","error":str(e)}
+            print(f"{d} {kind}: {result[kind]}", flush=True)
             time.sleep(2.2)
         report[d] = result
+        out = ROOT / "data" / "download_logs" / "two_month_report.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
         print(d, result, flush=True)
         day += dt.timedelta(days=1)
     out = ROOT / "data" / "download_logs" / "two_month_report.json"
