@@ -92,6 +92,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--from", dest="start", default="2026-10-24")
     p.add_argument("--to", dest="end", default="2026-12-23")
+    p.add_argument("--ticks-only", action="store_true", help="Skip candle downloads")
     p.add_argument("--refresh", action="store_true", help="Replace existing files")
     args = p.parse_args()
     start, end = dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end)
@@ -110,6 +111,8 @@ def main():
         for kind, folder, name, fn in [
             ("ticks","ticks_tbank",f"VKCO_ticks_{d}.csv",ticks),
             ("candles","candles",f"VKCO_1m_{d}.csv",candles)]:
+            if args.ticks_only and kind == "candles":
+                continue
             path = ROOT / "data" / folder / name
             print(f"{d} {kind}: start", flush=True)
             try:
@@ -124,7 +127,7 @@ def main():
             except Exception as e:
                 result[kind] = {"status":"error","error":str(e)}
             print(f"{d} {kind}: {result[kind]}", flush=True)
-            time.sleep(2.2)
+            time.sleep(1.0)
         report[d] = result
         out = ROOT / "data" / "download_logs" / "two_month_report.json"
         out.parent.mkdir(parents=True, exist_ok=True)
