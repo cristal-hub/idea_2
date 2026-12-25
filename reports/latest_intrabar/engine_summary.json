@@ -1,0 +1,13 @@
+{
+  "ticks_processed": 173535,
+  "bars_committed": 2689,
+  "trades_entered": 5,
+  "trades_closed": 5,
+  "open_positions": 0,
+  "unexecuted_session_closes": 0,
+  "ambiguous_timestamp_batches": 7002,
+  "net_pnl_per_share_sum": 1.23018,
+  "status": "RESEARCH_TRADE_TAPE_REPLAY_NOT_BID_ASK_EXECUTION",
+  "warmup_bars": 150,
+  "warmup_note": "First 150 tick-built minutes are excluded from entries; no pre-period candle history is included."
+}

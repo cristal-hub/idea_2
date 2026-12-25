@@ -1,0 +1,746 @@
+{
+  "2026-10-25": {
+    "tick_file": "VKCO_ticks_2026-10-25.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 852,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-10-25T03:14:52.025355+03:00",
+    "last_msk": "2026-10-25T23:49:02.587346+03:00",
+    "tick_minutes": 440,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 89,
+    "gap_after_msk": "2026-10-25T09:39:00+03:00",
+    "tick_minutes_without_candle": 440,
+    "candle_minutes": 0
+  },
+  "2026-10-26": {
+    "tick_file": "VKCO_ticks_2026-10-26.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 27120,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-10-26T06:59:50.841030+03:00",
+    "last_msk": "2026-10-26T23:49:53.365940+03:00",
+    "tick_minutes": 1004,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-10-26T18:54:00+03:00",
+    "tick_minutes_without_candle": 1004,
+    "candle_minutes": 0
+  },
+  "2026-10-27": {
+    "tick_file": "VKCO_ticks_2026-10-27.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 108272,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-10-27T06:59:32.881572+03:00",
+    "last_msk": "2026-10-27T23:49:58.670242+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-10-27T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-10-28": {
+    "tick_file": "VKCO_ticks_2026-10-28.csv",
+    "partial": false,
+    "issues": [],
+    "rows": 99279,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-10-28T06:59:46.858049+03:00",
+    "last_msk": "2026-10-28T23:49:58.493338+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-10-28T18:54:00+03:00",
+    "tick_minutes_without_candle": 0,
+    "candle_minutes": 1007
+  },
+  "2026-10-29": {
+    "tick_file": "VKCO_ticks_2026-10-29.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 38826,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-10-29T06:59:34.263193+03:00",
+    "last_msk": "2026-10-29T23:49:56.661703+03:00",
+    "tick_minutes": 1005,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-10-29T18:54:00+03:00",
+    "tick_minutes_without_candle": 1005,
+    "candle_minutes": 0
+  },
+  "2026-10-30": {
+    "tick_file": "VKCO_ticks_2026-10-30.partial.csv",
+    "partial": true,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 232952,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-10-30T06:59:36.150310+03:00",
+    "last_msk": "2026-10-30T23:49:58.603084+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-10-30T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-11-02": {
+    "tick_file": "VKCO_ticks_2026-11-02.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 751812,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-02T06:59:38.792095+03:00",
+    "last_msk": "2026-11-02T23:49:58.939167+03:00",
+    "tick_minutes": 981,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 10,
+    "gap_after_msk": "2026-11-02T09:23:00+03:00",
+    "tick_minutes_without_candle": 981,
+    "candle_minutes": 0
+  },
+  "2026-11-03": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-11-04": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-11-05": {
+    "tick_file": "VKCO_ticks_2026-11-05.csv",
+    "partial": false,
+    "issues": [],
+    "rows": 574824,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-05T06:59:45.553452+03:00",
+    "last_msk": "2026-11-05T23:49:58.964854+03:00",
+    "tick_minutes": 981,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 10,
+    "gap_after_msk": "2026-11-05T09:26:00+03:00",
+    "tick_minutes_without_candle": 0,
+    "candle_minutes": 981
+  },
+  "2026-11-06": {
+    "tick_file": "VKCO_ticks_2026-11-06.partial.csv",
+    "partial": true,
+    "issues": [],
+    "rows": 255070,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-06T06:59:53.177709+03:00",
+    "last_msk": "2026-11-06T23:49:57.673749+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-06T18:54:00+03:00",
+    "tick_minutes_without_candle": 0,
+    "candle_minutes": 1009
+  },
+  "2026-11-09": {
+    "tick_file": "VKCO_ticks_2026-11-09.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 140462,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-09T06:59:39.705363+03:00",
+    "last_msk": "2026-11-09T23:49:57.941246+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-09T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-11-10": {
+    "tick_file": "VKCO_ticks_2026-11-10.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 83640,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-10T06:59:33.399996+03:00",
+    "last_msk": "2026-11-10T23:49:58.966889+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-10T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-11-11": {
+    "tick_file": "VKCO_ticks_2026-11-11.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 161453,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-11T06:59:48.443210+03:00",
+    "last_msk": "2026-11-11T23:49:58.832952+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-11T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-11-12": {
+    "tick_file": "VKCO_ticks_2026-11-12.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 170550,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-12T06:59:45.942715+03:00",
+    "last_msk": "2026-11-12T23:49:57.638565+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-12T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-11-13": {
+    "tick_file": "VKCO_ticks_2026-11-13.partial.csv",
+    "partial": true,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 100829,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-13T06:59:49.274663+03:00",
+    "last_msk": "2026-11-13T23:49:58.679063+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-13T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-11-16": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-11-17": {
+    "tick_file": "VKCO_ticks_2026-11-17.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 40177,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-17T06:59:58.567070+03:00",
+    "last_msk": "2026-11-17T23:49:58.293998+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-17T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-11-18": {
+    "tick_file": "VKCO_ticks_2026-11-18.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 34228,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-18T06:59:39.733077+03:00",
+    "last_msk": "2026-11-18T23:49:56.322278+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-18T18:54:00+03:00",
+    "tick_minutes_without_candle": 1007,
+    "candle_minutes": 0
+  },
+  "2026-11-19": {
+    "tick_file": "VKCO_ticks_2026-11-19.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 70214,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-19T06:59:43.319104+03:00",
+    "last_msk": "2026-11-19T23:49:58.440307+03:00",
+    "tick_minutes": 1006,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-19T18:54:00+03:00",
+    "tick_minutes_without_candle": 1006,
+    "candle_minutes": 0
+  },
+  "2026-11-20": {
+    "tick_file": "VKCO_ticks_2026-11-20.partial.csv",
+    "partial": true,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 104972,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-20T06:59:53.141763+03:00",
+    "last_msk": "2026-11-20T23:49:57.593896+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-20T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-11-23": {
+    "tick_file": "VKCO_ticks_2026-11-23.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 106098,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-23T06:59:42.387667+03:00",
+    "last_msk": "2026-11-23T23:49:58.500960+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-23T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-11-24": {
+    "tick_file": "VKCO_ticks_2026-11-24.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 73202,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-24T06:59:31.082769+03:00",
+    "last_msk": "2026-11-24T23:49:57.610939+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-24T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-11-25": {
+    "tick_file": "VKCO_ticks_2026-11-25.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 95629,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-25T06:59:45.748714+03:00",
+    "last_msk": "2026-11-25T23:49:56.055014+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-25T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-11-26": {
+    "tick_file": "VKCO_ticks_2026-11-26.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 44187,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-26T06:59:40.536380+03:00",
+    "last_msk": "2026-11-26T23:49:57.575857+03:00",
+    "tick_minutes": 1006,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-26T18:54:00+03:00",
+    "tick_minutes_without_candle": 1006,
+    "candle_minutes": 0
+  },
+  "2026-11-27": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-11-30": {
+    "tick_file": "VKCO_ticks_2026-11-30.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 87700,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-11-30T06:59:38.480349+03:00",
+    "last_msk": "2026-11-30T23:49:54.746358+03:00",
+    "tick_minutes": 1006,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-11-30T18:54:00+03:00",
+    "tick_minutes_without_candle": 1006,
+    "candle_minutes": 0
+  },
+  "2026-12-01": {
+    "tick_file": "VKCO_ticks_2026-12-01.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 78801,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-01T06:59:44.136971+03:00",
+    "last_msk": "2026-12-01T23:49:53.943415+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-01T18:54:00+03:00",
+    "tick_minutes_without_candle": 1007,
+    "candle_minutes": 0
+  },
+  "2026-12-02": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-12-03": {
+    "tick_file": "VKCO_ticks_2026-12-03.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 73008,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-03T06:59:57.133325+03:00",
+    "last_msk": "2026-12-03T23:49:58.086442+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-03T18:54:00+03:00",
+    "tick_minutes_without_candle": 1007,
+    "candle_minutes": 0
+  },
+  "2026-12-04": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-12-07": {
+    "tick_file": "VKCO_ticks_2026-12-07.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 53600,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-07T06:59:53.656179+03:00",
+    "last_msk": "2026-12-07T23:49:56.688306+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-07T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-12-08": {
+    "tick_file": "VKCO_ticks_2026-12-08.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 60674,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-08T06:59:39.275446+03:00",
+    "last_msk": "2026-12-08T23:49:57.512338+03:00",
+    "tick_minutes": 1008,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-08T18:54:00+03:00",
+    "tick_minutes_without_candle": 1008,
+    "candle_minutes": 0
+  },
+  "2026-12-09": {
+    "tick_file": "VKCO_ticks_2026-12-09.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 63982,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-09T06:59:58.564804+03:00",
+    "last_msk": "2026-12-09T23:49:56.661449+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-09T18:54:00+03:00",
+    "tick_minutes_without_candle": 1007,
+    "candle_minutes": 0
+  },
+  "2026-12-10": {
+    "tick_file": "VKCO_ticks_2026-12-10.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 58603,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-10T06:59:34.821689+03:00",
+    "last_msk": "2026-12-10T23:49:57.535571+03:00",
+    "tick_minutes": 1001,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-10T18:54:00+03:00",
+    "tick_minutes_without_candle": 1001,
+    "candle_minutes": 0
+  },
+  "2026-12-11": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-12-14": {
+    "tick_file": null,
+    "partial": false,
+    "issues": [
+      "missing_candles",
+      "missing_ticks"
+    ],
+    "candle_minutes": 0
+  },
+  "2026-12-15": {
+    "tick_file": "VKCO_ticks_2026-12-15.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 83449,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-15T06:59:37.573558+03:00",
+    "last_msk": "2026-12-15T23:49:57.795417+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-15T18:54:00+03:00",
+    "tick_minutes_without_candle": 1007,
+    "candle_minutes": 0
+  },
+  "2026-12-16": {
+    "tick_file": "VKCO_ticks_2026-12-16.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 59534,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-16T06:59:59.741503+03:00",
+    "last_msk": "2026-12-16T23:49:57.648622+03:00",
+    "tick_minutes": 1007,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-16T18:54:00+03:00",
+    "tick_minutes_without_candle": 1007,
+    "candle_minutes": 0
+  },
+  "2026-12-17": {
+    "tick_file": "VKCO_ticks_2026-12-17.csv",
+    "partial": false,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 111344,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-17T06:59:33.130522+03:00",
+    "last_msk": "2026-12-17T23:49:58.880052+03:00",
+    "tick_minutes": 1009,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-17T18:54:00+03:00",
+    "tick_minutes_without_candle": 1009,
+    "candle_minutes": 0
+  },
+  "2026-12-18": {
+    "tick_file": "VKCO_ticks_2026-12-18.partial.csv",
+    "partial": true,
+    "issues": [
+      "missing_candles"
+    ],
+    "rows": 66734,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-18T06:59:42.594187+03:00",
+    "last_msk": "2026-12-18T23:49:55.213210+03:00",
+    "tick_minutes": 1003,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-18T18:54:00+03:00",
+    "tick_minutes_without_candle": 1003,
+    "candle_minutes": 0
+  },
+  "2026-12-21": {
+    "tick_file": "VKCO_ticks_2026-12-21.csv",
+    "partial": false,
+    "issues": [],
+    "rows": 84330,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-21T06:59:59.635646+03:00",
+    "last_msk": "2026-12-21T23:49:56.612165+03:00",
+    "tick_minutes": 1004,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-21T18:54:00+03:00",
+    "tick_minutes_without_candle": 0,
+    "candle_minutes": 1004
+  },
+  "2026-12-22": {
+    "tick_file": "VKCO_ticks_2026-12-22.csv",
+    "partial": false,
+    "issues": [],
+    "rows": 52733,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-22T06:59:39.087061+03:00",
+    "last_msk": "2026-12-22T23:49:58.227808+03:00",
+    "tick_minutes": 1005,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-22T18:54:00+03:00",
+    "tick_minutes_without_candle": 0,
+    "candle_minutes": 1005
+  },
+  "2026-12-23": {
+    "tick_file": "VKCO_ticks_2026-12-23.csv",
+    "partial": false,
+    "issues": [],
+    "rows": 36472,
+    "wrong_date_rows": 0,
+    "first_msk": "2026-12-23T06:59:35.463978+03:00",
+    "last_msk": "2026-12-23T23:49:54.023865+03:00",
+    "tick_minutes": 995,
+    "ticks_outside_candle_range": 0,
+    "candle_minutes_without_ticks": 0,
+    "missing_minutes_sample": [],
+    "largest_empty_minute_gap": 2,
+    "gap_after_msk": "2026-12-23T22:46:00+03:00",
+    "tick_minutes_without_candle": 0,
+    "candle_minutes": 995
+  }
+}
