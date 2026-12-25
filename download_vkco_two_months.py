@@ -19,19 +19,19 @@ MOEX = "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securi
 FIELDS = ["TRADE_TS","TICKER_CC","DIRECTION","PRICE","QUANTITY","TRADE_SOURCE","INSTRUMENT_UID"]
 
 def get(url):
-    for attempt in range(2):
+    for attempt in range(5):
         try:
             req = urllib.request.Request(url, headers={"User-Agent":"VKCO-research/1.0"})
-            with urllib.request.urlopen(req, timeout=20) as response:
+            with urllib.request.urlopen(req, timeout=45) as response:
                 return response.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
-            if e.code not in (429, 500, 502, 503, 504) or attempt == 1:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
                 raise
-            time.sleep(10 if e.code == 429 else 2 ** attempt)
+            time.sleep(20 if e.code == 429 else 2 ** attempt)
         except (urllib.error.URLError, TimeoutError):
-            if attempt == 1:
+            if attempt == 4:
                 raise
             time.sleep(2 ** attempt)
 
@@ -82,7 +82,9 @@ def candles(day, path):
         rows.extend(page)
         start += len(page)
         print(f"  candles {day}: {start} rows", flush=True)
-        time.sleep(0.2)
+        if len(page) < 500:
+            break
+        time.sleep(1.0)
     if rows:
         fields = ["open","close","high","low","value","volume","begin","end"]
         write_csv(path, fields, [{k:r.get(k,"") for k in fields} for r in rows])
@@ -95,6 +97,7 @@ def main():
     p.add_argument("--ticks-only", action="store_true", help="Skip candle downloads")
     p.add_argument("--candles-only", action="store_true", help="Skip tick downloads")
     p.add_argument("--refresh", action="store_true", help="Replace existing files")
+    p.add_argument("--retry-candles", action="store_true", help="Download missing candles only")
     args = p.parse_args()
     start, end = dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end)
     if start > end:
@@ -112,7 +115,7 @@ def main():
         for kind, folder, name, fn in [
             ("ticks","ticks_tbank",f"VKCO_ticks_{d}.csv",ticks),
             ("candles","candles",f"VKCO_1m_{d}.csv",candles)]:
-            if (args.ticks_only and kind == "candles") or (args.candles_only and kind == "ticks"):
+            if (args.ticks_only and kind == "candles") or ((args.candles_only or args.retry_candles) and kind == "ticks"):
                 continue
             path = ROOT / "data" / folder / name
             print(f"{d} {kind}: start", flush=True)
