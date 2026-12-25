@@ -1,9 +1,7 @@
-name: VKCO engine tests
+name: VKCO emergency BST experiment
 on:
   push:
-    branches: [main, feature/vkco-intrabar-engine]
-  pull_request:
-    branches: [main]
+    branches: [experiment/vkco-bst-emergency-exit]
 jobs:
   unit-tests-and-replay:
     runs-on: ubuntu-latest
@@ -14,10 +12,10 @@ jobs:
           python-version: "3.11"
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
-      - name: Replay real VKCO trade tape
-        run: python run_backtest.py
-      - name: Upload replay outputs
+      - name: Compare baseline and emergency exit
+        run: python run_bst_emergency.py
+      - name: Upload reports
         uses: actions/upload-artifact@v4
         with:
-          name: vkco-intrabar-replay
-          path: reports/latest_intrabar/
+          name: vkco-bst-emergency
+          path: reports/bst_emergency/
