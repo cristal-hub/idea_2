@@ -1,0 +1,127 @@
+"""Download VKCO real ticks and MOEX 1m candles. No orders or trading."""
+import argparse
+import csv
+import datetime as dt
+import gzip
+import io
+import json
+from pathlib import Path
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = Path(__file__).resolve().parent
+TICK_URL = "https://invest-public-api.tbank.ru/history-trades/"
+MOEX = "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/VKCO/candles.json"
+FIELDS = ["TRADE_TS","TICKER_CC","DIRECTION","PRICE","QUANTITY","TRADE_SOURCE","INSTRUMENT_UID"]
+
+def get(url):
+    for attempt in range(5):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent":"VKCO-research/1.0"})
+            with urllib.request.urlopen(req, timeout=90) as response:
+                return response.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+                raise
+            time.sleep(60 if e.code == 429 else 2 ** attempt)
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 4:
+                raise
+            time.sleep(2 ** attempt)
+
+def write_csv(path, fields, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+    tmp.replace(path)
+
+def ticks(day, path):
+    raw = get(TICK_URL + day + "?instrumentId=VKCO_TQBR")
+    if raw is None:
+        return 0
+    if raw.startswith(b"\x1f\x8b"):
+        raw = gzip.decompress(raw)
+    reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+    if not reader.fieldnames or not set(FIELDS).issubset(reader.fieldnames):
+        raise ValueError("Unexpected tick archive format")
+    rows = []
+    for row in reader:
+        if row["TICKER_CC"] != "VKCO_TQBR":
+            raise ValueError("Unexpected ticker")
+        stamp = dt.datetime.fromisoformat(row["TRADE_TS"].replace("Z","+00:00"))
+        if stamp.tzinfo is None or stamp.astimezone(dt.timezone(dt.timedelta(hours=3))).date().isoformat() != day:
+            raise ValueError("Unexpected tick date")
+        rows.append({k:row[k] for k in FIELDS})
+    if rows:
+        write_csv(path, FIELDS, rows)
+    return len(rows)
+
+def candles(day, path):
+    rows = []
+    start = 0
+    while True:
+        params = urllib.parse.urlencode({"from":day,"till":day,"interval":1,"start":start,"iss.meta":"off"})
+        raw = get(MOEX + "?" + params)
+        if raw is None:
+            break
+        block = json.loads(raw)["candles"]
+        page = [dict(zip(block["columns"], r)) for r in block["data"]]
+        if not page:
+            break
+        rows.extend(page)
+        start += len(page)
+        time.sleep(0.2)
+    if rows:
+        fields = ["open","close","high","low","value","volume","begin","end"]
+        write_csv(path, fields, [{k:r.get(k,"") for k in fields} for r in rows])
+    return len(rows)
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--from", dest="start", default="2026-10-24")
+    p.add_argument("--to", dest="end", default="2026-12-23")
+    p.add_argument("--refresh", action="store_true", help="Replace existing files")
+    args = p.parse_args()
+    start, end = dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end)
+    if start > end:
+        p.error("start must not exceed end")
+    report = {}
+    day = start
+    while day <= end:
+        d = day.isoformat()
+        result = {}
+        for kind, folder, name, fn in [
+            ("ticks","ticks_tbank",f"VKCO_ticks_{d}.csv",ticks),
+            ("candles","candles",f"VKCO_1m_{d}.csv",candles)]:
+            path = ROOT / "data" / folder / name
+            try:
+                if path.exists() and not args.refresh:
+                    with path.open(encoding="utf-8-sig", newline="") as f:
+                        count = sum(1 for _ in csv.DictReader(f))
+                    status = "cached" if count else "empty"
+                else:
+                    count = fn(d, path)
+                    status = "downloaded" if count else "unavailable"
+                result[kind] = {"status":status,"rows":count}
+            except Exception as e:
+                result[kind] = {"status":"error","error":str(e)}
+            time.sleep(2.2)
+        report[d] = result
+        print(d, result, flush=True)
+        day += dt.timedelta(days=1)
+    out = ROOT / "data" / "download_logs" / "two_month_report.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("Report:", out)
+    print("Missing days may be non-trading days or unavailable archives. No synthetic ticks.")
+    return 1 if any(v["status"] == "error" for d in report.values() for v in d.values()) else 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())
