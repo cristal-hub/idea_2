@@ -12,6 +12,8 @@ import urllib.parse
 import urllib.request
 
 ROOT = Path(__file__).resolve().parent
+# Russian public holidays in the default period; weekends excluded separately.
+HOLIDAYS = {"2026-11-04"}
 TICK_URL = "https://invest-public-api.tbank.ru/history-trades/"
 MOEX = "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/VKCO/candles.json"
 FIELDS = ["TRADE_TS","TICKER_CC","DIRECTION","PRICE","QUANTITY","TRADE_SOURCE","INSTRUMENT_UID"]
@@ -96,6 +98,11 @@ def main():
     day = start
     while day <= end:
         d = day.isoformat()
+        if day.weekday() >= 5 or d in HOLIDAYS:
+            report[d] = {"skipped": "weekend" if day.weekday() >= 5 else "holiday"}
+            print(d, report[d], flush=True)
+            day += dt.timedelta(days=1)
+            continue
         result = {}
         for kind, folder, name, fn in [
             ("ticks","ticks_tbank",f"VKCO_ticks_{d}.csv",ticks),
@@ -121,7 +128,7 @@ def main():
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Report:", out)
     print("Missing days may be non-trading days or unavailable archives. No synthetic ticks.")
-    return 1 if any(v["status"] == "error" for d in report.values() for v in d.values()) else 0
+    return 1 if any(v.get("status") == "error" for d in report.values() for v in d.values() if isinstance(v, dict)) else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
