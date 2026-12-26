@@ -1,52 +1,32 @@
 {
   "2026-08-24": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 77262
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-08-25": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 56820
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-08-26": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 79300
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-08-27": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 54046
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-08-28": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1002
+      "status": "downloaded",
+      "rows": 41360
     }
   },
   "2026-08-29": {
@@ -57,52 +37,32 @@
   },
   "2026-08-31": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 43494
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-09-01": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 34305
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1003
     }
   },
   "2026-09-02": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 18123
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 993
     }
   },
   "2026-09-03": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 44527
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-09-04": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 998
+      "status": "downloaded",
+      "rows": 43792
     }
   },
   "2026-09-05": {
@@ -113,52 +73,32 @@
   },
   "2026-09-07": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 20056
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 999
     }
   },
   "2026-09-08": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 23798
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 978
     }
   },
   "2026-09-09": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 21615
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 991
     }
   },
   "2026-09-10": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 25089
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1001
     }
   },
   "2026-09-11": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 984
+      "status": "downloaded",
+      "rows": 31433
     }
   },
   "2026-09-12": {
@@ -169,52 +109,32 @@
   },
   "2026-09-14": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 34771
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 999
     }
   },
   "2026-09-15": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 22173
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 989
     }
   },
   "2026-09-16": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 81202
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1002
     }
   },
   "2026-09-17": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 57810
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1003
     }
   },
   "2026-09-18": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 996
+      "status": "downloaded",
+      "rows": 27895
     }
   },
   "2026-09-19": {
@@ -225,52 +145,32 @@
   },
   "2026-09-21": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 27474
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 996
     }
   },
   "2026-09-22": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 26406
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1000
     }
   },
   "2026-09-23": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 38331
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-09-24": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 22089
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 982
     }
   },
   "2026-09-25": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 980
+      "status": "downloaded",
+      "rows": 14007
     }
   },
   "2026-09-26": {
@@ -281,52 +181,32 @@
   },
   "2026-09-28": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 20700
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 984
     }
   },
   "2026-09-29": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 14038
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 977
     }
   },
   "2026-09-30": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 14253
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 956
     }
   },
   "2026-10-01": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 9116
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 952
     }
   },
   "2026-10-02": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 12374
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 935
     }
   },
   "2026-10-03": {
@@ -337,52 +217,32 @@
   },
   "2026-10-05": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 26029
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 997
     }
   },
   "2026-10-06": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 54602
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-10-07": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 37859
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 995
     }
   },
   "2026-10-08": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 22140
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 989
     }
   },
   "2026-10-09": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 993
+      "status": "downloaded",
+      "rows": 26726
     }
   },
   "2026-10-10": {
@@ -393,52 +253,32 @@
   },
   "2026-10-12": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 123157
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-10-13": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 73277
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-10-14": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 64281
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-10-15": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 40677
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1001
     }
   },
   "2026-10-16": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
+      "status": "downloaded",
+      "rows": 38228
     }
   },
   "2026-10-17": {
@@ -449,52 +289,32 @@
   },
   "2026-10-19": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 55533
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-10-20": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 26899
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1004
     }
   },
   "2026-10-21": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 29194
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1004
     }
   },
   "2026-10-22": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 29077
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1000
     }
   },
   "2026-10-23": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1001
+      "status": "downloaded",
+      "rows": 25993
     }
   },
   "2026-10-24": {
@@ -505,52 +325,32 @@
   },
   "2026-10-26": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 27120
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1004
     }
   },
   "2026-10-27": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 108272
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-10-28": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 99279
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-10-29": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 38826
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1005
     }
   },
   "2026-10-30": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
+      "status": "downloaded",
+      "rows": 232952
     }
   },
   "2026-10-31": {
@@ -561,22 +361,14 @@
   },
   "2026-11-02": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 751812
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 981
     }
   },
   "2026-11-03": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
+      "status": "downloaded",
+      "rows": 450468
     }
   },
   "2026-11-04": {
@@ -584,22 +376,14 @@
   },
   "2026-11-05": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 574824
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 981
     }
   },
   "2026-11-06": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
+      "status": "downloaded",
+      "rows": 255070
     }
   },
   "2026-11-07": {
@@ -610,52 +394,32 @@
   },
   "2026-11-09": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 140462
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-11-10": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 83640
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-11-11": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 161453
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-11-12": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 170550
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-11-13": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
+      "status": "downloaded",
+      "rows": 100829
     }
   },
   "2026-11-14": {
@@ -666,52 +430,32 @@
   },
   "2026-11-16": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 63125
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-11-17": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 40177
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-11-18": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 34228
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-11-19": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 70214
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-11-20": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
+      "status": "downloaded",
+      "rows": 104972
     }
   },
   "2026-11-21": {
@@ -722,52 +466,32 @@
   },
   "2026-11-23": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 106098
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-11-24": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 73202
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-11-25": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 95629
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-11-26": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 44187
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-11-27": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 997
+      "status": "downloaded",
+      "rows": 39924
     }
   },
   "2026-11-28": {
@@ -778,52 +502,32 @@
   },
   "2026-11-30": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 87700
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-12-01": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 78801
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-12-02": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 91611
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-12-03": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 73008
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-12-04": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 999
+      "status": "downloaded",
+      "rows": 38528
     }
   },
   "2026-12-05": {
@@ -834,52 +538,32 @@
   },
   "2026-12-07": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 53600
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-12-08": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 60674
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1008
     }
   },
   "2026-12-09": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 63982
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-12-10": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 58603
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1001
     }
   },
   "2026-12-11": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 999
+      "status": "downloaded",
+      "rows": 46689
     }
   },
   "2026-12-12": {
@@ -890,52 +574,32 @@
   },
   "2026-12-14": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 202468
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-12-15": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 83449
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-12-16": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 59534
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1007
     }
   },
   "2026-12-17": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 111344
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1009
     }
   },
   "2026-12-18": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1003
+      "status": "downloaded",
+      "rows": 66734
     }
   },
   "2026-12-19": {
@@ -946,52 +610,32 @@
   },
   "2026-12-21": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 84330
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1004
     }
   },
   "2026-12-22": {
     "ticks": {
-      "status": "cached",
+      "status": "repaired",
       "rows": 52733
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1005
     }
   },
   "2026-12-23": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 36472
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 995
     }
   },
   "2026-12-24": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 24297
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
     }
   },
   "2026-12-25": {
     "ticks": {
-      "status": "error",
-      "error": "Unexpected tick date"
-    },
-    "candles": {
-      "status": "cached",
-      "rows": 1006
+      "status": "downloaded",
+      "rows": 34183
     }
   }
 }
