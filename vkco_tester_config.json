@@ -1,0 +1,46 @@
+{
+  "dates": ["2026-10-27", "2026-12-09"],
+  "timeframes": ["5m", "15m"],
+  "entry_modes": ["A", "B", "C", "D", "E"],
+  "stop_modes": ["BST", "OPEN", "OPEN_MINUS_002", "OPEN_MINUS_005"],
+  "filter_sets": ["NONE"],
+  "filters": {
+    "ema": {
+      "enabled": true,
+      "fast": 50,
+      "slow": 200,
+      "mode": "price_above_ema200",
+      "warmup_min": 200
+    },
+    "rsi": {
+      "enabled": true,
+      "period": 14,
+      "min": 50,
+      "max": 70
+    },
+    "vwap": {
+      "enabled": true
+    },
+    "adx": {
+      "enabled": true,
+      "period": 14,
+      "min": 25
+    }
+  },
+  "entry_e_max_dist_pct": 0.0010,
+  "pullback_timeout_sec": 300,
+  "warmup_bars": 150,
+  "session_end": "22:59",
+  "commission_buy": 0.0005,
+  "commission_sell": 0.0005,
+  "slippage_buy": 0.0002,
+  "slippage_sell": 0.0002,
+  "be_activation_pct": 0.0030,
+  "be_stop_level_pct": 0.0014,
+  "trail_activation_pct": 0.0040,
+  "trail_step_pct": 0.0050,
+  "trail_offset_pct": 0.0040,
+  "engine_mode": "fast",
+  "output": "reports/vkco_tester_v2",
+  "data_dir": "data"
+}
