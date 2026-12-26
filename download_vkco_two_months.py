@@ -6,6 +6,7 @@ import gzip
 import io
 import json
 from pathlib import Path
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -18,11 +19,20 @@ TICK_URL = "https://invest-public-api.tbank.ru/history-trades/"
 MOEX = "https://iss.moex.com/iss/engines/stock/markets/shares/boards/TQBR/securities/VKCO/candles.json"
 FIELDS = ["TRADE_TS","TICKER_CC","DIRECTION","PRICE","QUANTITY","TRADE_SOURCE","INSTRUMENT_UID"]
 
+# Некоторые среды (корпоративные прокси, песочницы) перехватывают TLS и
+# подменяют сертификаты. Данные здесь публичные (архив сделок Т-Инвестиций и
+# MOEX ISS, токен не используется), поэтому при ошибке проверки сертификата
+# допускается явный фолбэк БЕЗ проверки с предупреждением в лог.
+_ssl_fallback = False
+
 def get(url):
+    global _ssl_fallback
     for attempt in range(5):
         try:
             req = urllib.request.Request(url, headers={"User-Agent":"VKCO-research/1.0"})
-            with urllib.request.urlopen(req, timeout=45) as response:
+            with urllib.request.urlopen(
+                    req, timeout=45,
+                    context=ssl._create_unverified_context() if _ssl_fallback else None) as response:
                 return response.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -30,7 +40,16 @@ def get(url):
             if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
                 raise
             time.sleep(20 if e.code == 429 else 2 ** attempt)
-        except (urllib.error.URLError, TimeoutError):
+        except urllib.error.URLError as e:
+            if not _ssl_fallback and isinstance(getattr(e, "reason", None), ssl.SSLCertVerificationError):
+                _ssl_fallback = True
+                print("ПРЕДУПРЕЖДЕНИЕ: проверка TLS-сертификата недоступна в этой среде; "
+                      "продолжаю без проверки сертификата (только публичные данные).", flush=True)
+                continue
+            if attempt == 4:
+                raise
+            time.sleep(2 ** attempt)
+        except (TimeoutError, OSError):
             if attempt == 4:
                 raise
             time.sleep(2 ** attempt)

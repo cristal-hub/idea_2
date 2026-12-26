@@ -1,0 +1,11 @@
+# Большую исходную тиковую историю не публикуем в GitHub: новые файлы
+# скачанных тиков и свечей хранятся локально (existing tracked files remain).
+data/ticks_tbank/*.csv
+data/candles/*.csv
+data/ticks/*.csv
+# Временные файлы
+*.tmp
+__pycache__/
+
+# Старые V2-отчёты живут в vkco_tester_v2_reports.zip, дублировать в git не нужно
+reports/vkco_tester_v2/
