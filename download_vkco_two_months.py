@@ -92,8 +92,9 @@ def candles(day, path):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--from", dest="start", default="2026-10-24")
-    p.add_argument("--to", dest="end", default="2026-12-23")
+    # Four-month default window; existing valid daily files are reused.
+    p.add_argument("--from", dest="start", default="2026-08-24")
+    p.add_argument("--to", dest="end", default="2026-12-25")
     p.add_argument("--ticks-only", action="store_true", help="Skip candle downloads")
     p.add_argument("--candles-only", action="store_true", help="Skip tick downloads")
     p.add_argument("--refresh", action="store_true", help="Replace existing files")
