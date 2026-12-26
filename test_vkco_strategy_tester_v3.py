@@ -847,5 +847,31 @@ class TestIntegrationRealData(unittest.TestCase):
             self.assertLess(s_before["end"], datetime(2026, 10, 27, 9, 0, 30))
 
 
+
+class TestWilderRegression(unittest.TestCase):
+    def test_adx_wilder_sum_seed(self):
+        # Period 2: seed TR=4, +DM=2, -DM=0. Next DX=0,
+        # then DX=50; first ADX=(0+50)/2=25.
+        adx = v3.ADXWilder(2)
+        results = [adx.update(*bar) for bar in [
+            (10, 8, 9), (11, 9, 10), (12, 10, 11),
+            (11, 9, 10), (10, 8, 9),
+        ]]
+        self.assertIsNone(results[2][0])
+        self.assertAlmostEqual(results[3][1], 25.0)
+        self.assertAlmostEqual(results[3][2], 25.0)
+        self.assertAlmostEqual(results[4][0], 25.0)
+        self.assertAlmostEqual(results[4][1], 12.5)
+        self.assertAlmostEqual(results[4][2], 37.5)
+
+    def test_sorted_loss_streak_resets_on_win_and_zero(self):
+        dr = TestMetrics()._day([
+            (-1.0, v3.EXIT_INITIAL_SL), (1.0, v3.EXIT_TRAILING),
+            (-1.0, v3.EXIT_INITIAL_SL), (0.0, v3.EXIT_SESSION_END),
+            (-1.0, v3.EXIT_INITIAL_SL), (-1.0, v3.EXIT_INITIAL_SL),
+        ])
+        self.assertEqual(v3.compute_metrics_sorted([dr])["max_loss_streak"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
