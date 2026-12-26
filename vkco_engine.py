@@ -98,7 +98,11 @@ def load_ticks(paths):
 class IntrabarEngine:
     def __init__(self,warmup_bars=150,commission_rate=.0005,slippage_rate=.0002,session_end=dtime(22,59),
                  be_activation_pct=.0030,be_stop_level_pct=.0014,
-                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040):
+                 trail_activation_pct=.0040,trail_step_pct=.0050,trail_offset_pct=.0040, entry_mode='baseline'):
+        if entry_mode not in ('baseline','bst_immediate','mst_immediate','independent'):
+            raise ValueError('unknown entry_mode')
+        self.entry_mode=entry_mode
+        self.bst_ready=False
         self.mst,self.bst=SuperTrend(20,4.0),SuperTrend(10,3.0)
         self.macd=MACD(12,26,9); self.warmup_bars=warmup_bars
         self.commission_rate,self.slippage_rate=commission_rate,slippage_rate
@@ -143,7 +147,7 @@ class IntrabarEngine:
         self.events.append({"time":cutoff.isoformat(),"event":"SESSION_END_UNFILLED","reason":reason})
         self.position=None
         self.pending_entry=False; self.pending_signal_time=None
-        self.mst_ready=self.macd_ready=False
+        self.mst_ready=self.macd_ready=False; self.bst_ready=False
 
     def _close_at_session_end(self, ts, price):
         if self.position is None:
@@ -164,7 +168,7 @@ class IntrabarEngine:
                 "reference_trade_price":price})
             self.position=None
             self.pending_entry=False; self.pending_signal_time=None
-            self.mst_ready=self.macd_ready=False
+            self.mst_ready=self.macd_ready=False; self.bst_ready=False
 
     def _one_price(self,ts,price):
         self._close_at_session_end(ts,price)
@@ -186,6 +190,12 @@ class IntrabarEngine:
         macd_down=self.macd_event is not None and self.macd_event[0]>=self.macd_event[1] and mc["macd"]<mc["signal"]
         warmed=self.bar_count>=self.warmup_bars
         invalidated = self.position is None and (mst_down or macd_down)
+        if self.entry_mode in ('mst_immediate','independent'):
+            if mst_down: self.mst_ready=False
+            if macd_down: self.macd_ready=False
+            if bs['direction']==-1: self.bst_ready=False
+            if bst_up: self.bst_ready=True
+            invalidated=False
         if invalidated:
             self.mst_ready=self.macd_ready=False; self.pending_entry=False; self.pending_signal_time=None
             self.events.append({"time":ts.isoformat(),"event":"PERMISSION_RESET","mst_down":mst_down,"macd_down":macd_down})
@@ -194,17 +204,24 @@ class IntrabarEngine:
                 self.mst_ready=True; self.events.append({"time":ts.isoformat(),"event":"MST_UP"})
             if macd_up:
                 self.macd_ready=True; self.events.append({"time":ts.isoformat(),"event":"MACD_CROSS_UP"})
-        if self.position is None and warmed and before_session_end and bst_up:
-            if self.mst_ready and self.macd_ready:
+        if self.position is None and warmed and before_session_end:
+            if self.entry_mode in ('baseline','bst_immediate'):
+                trigger=bst_up and self.mst_ready and self.macd_ready
+            elif self.entry_mode=='mst_immediate':
+                trigger=mst_up and self.bst_ready and self.macd_ready
+            else:
+                trigger=(mst_up or bst_up) and self.mst_ready and self.bst_ready and self.macd_ready
+            if trigger:
                 self.pending_entry=True; self.pending_signal_time=ts.isoformat()
-                self.events.append({"time":ts.isoformat(),"event":"BST_UP_ARMED","bst_line":bs["line"]})
-            else:self.events.append({"time":ts.isoformat(),"event":"BST_UP_IGNORED"})
+                self.events.append({"time":ts.isoformat(),"event":"ENTRY_ARMED","bst_line":bs["line"]})
+            elif bst_up:
+                self.events.append({"time":ts.isoformat(),"event":"BST_UP_IGNORED"})
         # Trigger is filled only on a later unambiguous timestamp.
         if self.pending_entry and self.position is None and (bs["direction"] != 1 or not before_session_end):
             self.pending_entry=False; self.pending_signal_time=None
             self.events.append({"time":ts.isoformat(),"event":"PENDING_ENTRY_CANCELLED_BST_DOWN"})
         entered_this_tick=False
-        if self.pending_entry and self.position is None and not bst_up and warmed and before_session_end:
+        if self.pending_entry and self.position is None and (self.entry_mode!='baseline' or not bst_up) and warmed and before_session_end:
             fill=price*(1+self.slippage_rate); stop=bs["line"]
             if stop is not None and stop<fill:
                 self.position={"signal_time":self.pending_signal_time,"entry_time":ts.isoformat(),
@@ -245,7 +262,7 @@ class IntrabarEngine:
                 "price":exit_price,"reference_trade_price":price,"active_stop":active_stop})
             self.position=None
             self.pending_entry=False; self.pending_signal_time=None
-            self.mst_ready=self.macd_ready=False
+            self.mst_ready=self.macd_ready=False; self.bst_ready=False
             return
 
         # BE is a one-time ratchet. It is not retroactively tested on this tick.
