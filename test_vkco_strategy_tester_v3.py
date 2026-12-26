@@ -873,5 +873,29 @@ class TestWilderRegression(unittest.TestCase):
         self.assertEqual(v3.compute_metrics_sorted([dr])["max_loss_streak"], 2)
 
 
+class TestRejectedSignalCount(unittest.TestCase):
+    def test_streamed_rejects_count_rows_not_reasons(self):
+        dr = v3.DayResult("2026-01-01")
+        dr.signals = 2
+        dr.rejects = [{"reasons": "EMA;RSI"}, {"reasons": "EMA"}]
+        before = v3.compute_metrics([dr])
+        self.assertEqual(before["rejected_signals"], 2)
+        dr.rejected_count = len(dr.rejects)
+        dr.reject_counts = {"EMA": 2, "RSI": 1}
+        dr.rejects = []
+        after = v3.compute_metrics([dr])
+        self.assertEqual(after["rejected_signals"], 2)
+        self.assertEqual(after["rejected_ema"], before["rejected_ema"])
+        self.assertEqual(after["rejected_rsi"], before["rejected_rsi"])
+
+    def test_mixed_streamed_and_in_memory(self):
+        a = v3.DayResult("a")
+        a.rejects = [{"reasons": "EMA;RSI"}]
+        b = v3.DayResult("b")
+        b.rejected_count = 2
+        b.reject_counts = {"EMA": 2, "RSI": 2}
+        self.assertEqual(v3.compute_metrics([a, b])["rejected_signals"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()
