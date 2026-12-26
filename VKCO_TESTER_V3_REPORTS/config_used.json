@@ -1,0 +1,124 @@
+{
+  "dates": "all_validated",
+  "timeframes": [
+    "1m"
+  ],
+  "entry_modes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "selection_stop_modes": [
+    "BST",
+    "OPEN",
+    "OPEN_MINUS_002",
+    "OPEN_MINUS_005"
+  ],
+  "selected_stop": null,
+  "filter_sets": [
+    "NONE",
+    "EMA",
+    "RSI",
+    "VWAP",
+    "ADX",
+    "EMA+RSI",
+    "EMA+VWAP",
+    "RSI+VWAP",
+    "RSI+ADX",
+    "VWAP+ADX",
+    "EMA+RSI+VWAP",
+    "RSI+VWAP+ADX",
+    "EMA+RSI+VWAP+ADX"
+  ],
+  "adx_modes": [
+    "ADX_A",
+    "ADX_B",
+    "ADX_C",
+    "ADX_D"
+  ],
+  "filters": {
+    "ema": {
+      "fast": 50,
+      "slow": 200,
+      "mode": "price_above_ema200",
+      "warmup_min": 200,
+      "enabled": true
+    },
+    "rsi": {
+      "period": 14,
+      "min": 50.0,
+      "max": 70.0,
+      "enabled": true
+    },
+    "vwap": {
+      "enabled": true
+    },
+    "adx": {
+      "period": 14,
+      "enabled": true,
+      "adx_a_min": 25.0,
+      "adx_b_min": 20.0,
+      "adx_c_min": 20.0,
+      "adx_d_min": 20.0,
+      "adx_d_strong": 25.0
+    }
+  },
+  "entry_e_max_dist_pct": 0.001,
+  "pullback_timeout_sec": 300,
+  "warmup_bars": 150,
+  "session_end": "22:59",
+  "commission_buy": 0.0005,
+  "commission_sell": 0.0005,
+  "slippage_buy": 0.0002,
+  "slippage_sell": 0.0002,
+  "be_activation_pct": 0.005,
+  "be_stop_level_pct": 0.0014,
+  "trail_activation_pct": 0.005,
+  "trail_step_pct": 0.01,
+  "trail_offset_pct": 0.004,
+  "old_be_activation_pct": 0.003,
+  "old_be_stop_level_pct": 0.0014,
+  "old_trail_activation_pct": 0.004,
+  "old_trail_step_pct": 0.005,
+  "old_trail_offset_pct": 0.004,
+  "selection_min_trades": 10,
+  "output": "reports/vkco_tester_v3",
+  "data_dir": "data",
+  "resolved_dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-11-02",
+    "2026-11-05",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+  ],
+  "selected_stop_effective": "BST",
+  "stop_source": "автоматический выбор по базовому прогону V3 (см. stop_selection.txt)",
+  "ema_mode": "price_above_ema200"
+}
