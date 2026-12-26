@@ -885,8 +885,7 @@ class TestRejectedSignalCount(unittest.TestCase):
         dr.rejects = []
         after = v3.compute_metrics([dr])
         self.assertEqual(after["rejected_signals"], 2)
-        self.assertEqual(after["rejected_ema"], before["rejected_ema"])
-        self.assertEqual(after["rejected_rsi"], before["rejected_rsi"])
+        self.assertEqual(after["rejected_by_reason"], before["rejected_by_reason"])
 
     def test_mixed_streamed_and_in_memory(self):
         a = v3.DayResult("a")
