@@ -210,7 +210,7 @@ class IntrabarEngine:
             elif self.entry_mode=='mst_immediate':
                 trigger=mst_up and self.bst_ready and self.macd_ready
             else:
-                trigger=(mst_up or bst_up) and self.mst_ready and self.bst_ready and self.macd_ready
+                trigger=bst_up and self.mst_ready and self.bst_ready and self.macd_ready
             if trigger:
                 self.pending_entry=True; self.pending_signal_time=ts.isoformat()
                 self.events.append({"time":ts.isoformat(),"event":"ENTRY_ARMED","bst_line":bs["line"]})
