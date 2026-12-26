@@ -44,6 +44,24 @@ def write_csv(path, fields, rows):
         writer.writerows(rows)
     tmp.replace(path)
 
+def normalize_tick_rows(reader, day):
+    """Keep the requested Moscow trading date and sort by the full timestamp."""
+    rows = []
+    for row in reader:
+        if row["TICKER_CC"] != "VKCO_TQBR":
+            raise ValueError("Unexpected ticker")
+        stamp = dt.datetime.fromisoformat(row["TRADE_TS"].replace("Z", "+00:00"))
+        if stamp.tzinfo is None:
+            raise ValueError("Tick timestamp has no timezone")
+        # Ignore out-of-day boundary records instead of rejecting the whole day.
+        if stamp.astimezone(dt.timezone(dt.timedelta(hours=3))).date().isoformat() != day:
+            continue
+        rows.append((stamp, {k: row[k] for k in FIELDS}))
+    # The archive can be out of order even within the same second.
+    rows.sort(key=lambda item: item[0])
+    return [row for _, row in rows]
+
+
 def ticks(day, path):
     raw = get(TICK_URL + day + "?instrumentId=VKCO_TQBR")
     if raw is None:
@@ -53,16 +71,23 @@ def ticks(day, path):
     reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
     if not reader.fieldnames or not set(FIELDS).issubset(reader.fieldnames):
         raise ValueError("Unexpected tick archive format")
-    rows = []
-    for row in reader:
-        if row["TICKER_CC"] != "VKCO_TQBR":
-            raise ValueError("Unexpected ticker")
-        stamp = dt.datetime.fromisoformat(row["TRADE_TS"].replace("Z","+00:00"))
-        if stamp.tzinfo is None or stamp.astimezone(dt.timezone(dt.timedelta(hours=3))).date().isoformat() != day:
-            raise ValueError("Unexpected tick date")
-        rows.append({k:row[k] for k in FIELDS})
+    rows = normalize_tick_rows(reader, day)
     if rows:
         write_csv(path, FIELDS, rows)
+    return len(rows)
+
+
+def repair_ticks(path, day):
+    """Normalize an existing daily file without downloading it again."""
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        if not reader.fieldnames or not set(FIELDS).issubset(reader.fieldnames):
+            raise ValueError("Unexpected tick CSV format: " + path.name)
+        rows = normalize_tick_rows(reader, day)
+    if rows:
+        write_csv(path, FIELDS, rows)
+    else:
+        path.unlink(missing_ok=True)
     return len(rows)
 
 def candles(day, path):
@@ -99,6 +124,7 @@ def main():
     p.add_argument("--candles-only", action="store_true", help="Skip tick downloads")
     p.add_argument("--refresh", action="store_true", help="Replace existing files")
     p.add_argument("--retry-candles", action="store_true", help="Download missing candles only")
+    p.add_argument("--repair-ticks", action="store_true", help="Sort existing tick files, filter out-of-day rows, and download missing tick days")
     args = p.parse_args()
     start, end = dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end)
     if start > end:
@@ -122,12 +148,19 @@ def main():
             print(f"{d} {kind}: start", flush=True)
             try:
                 if path.exists() and not args.refresh:
-                    with path.open(encoding="utf-8-sig", newline="") as f:
-                        count = sum(1 for _ in csv.DictReader(f))
-                    status = "cached" if count else "empty"
+                    if kind == "ticks" and args.repair_ticks:
+                        count = repair_ticks(path, d)
+                        status = "repaired" if count else "empty"
+                    else:
+                        with path.open(encoding="utf-8-sig", newline="") as f:
+                            count = sum(1 for _ in csv.DictReader(f))
+                        status = "cached" if count else "empty"
                 else:
                     count = fn(d, path)
                     status = "downloaded" if count else "unavailable"
+                if kind == "ticks" and args.repair_ticks and count and path.exists():
+                    partial = path.with_name(path.stem + ".partial.csv")
+                    partial.unlink(missing_ok=True)
                 result[kind] = {"status":status,"rows":count}
             except Exception as e:
                 result[kind] = {"status":"error","error":str(e)}
