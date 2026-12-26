@@ -674,9 +674,9 @@ class ADXWilder:
             self._pdms.append(plus_dm)
             self._ndms.append(minus_dm)
             if len(self._trs) >= self.period:
-                self.atr = sum(self._trs) / self.period
-                self.pdm_s = sum(self._pdms) / self.period
-                self.ndm_s = sum(self._ndms) / self.period
+                self.atr = sum(self._trs)
+                self.pdm_s = sum(self._pdms)
+                self.ndm_s = sum(self._ndms)
                 self.pdi, self.ndi = self._di()
                 self._trs = []
                 self._pdms = []
@@ -2118,6 +2118,8 @@ def compute_metrics_sorted(day_results: List[DayResult]) -> Dict:
             streak += 1
             if streak > max_streak:
                 max_streak = streak
+        else:
+            streak = 0
     metrics = compute_metrics(day_results)
     metrics["max_drawdown_per_share"] = round(drawdown, 6)
     metrics["max_loss_streak"] = max_streak
