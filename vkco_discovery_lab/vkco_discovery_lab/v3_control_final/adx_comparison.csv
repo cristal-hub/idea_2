@@ -1,0 +1,5 @@
+﻿adx_mode,filter_set,entry_mode,scope,baseline_signals,baseline_entries,filtered_entries,entries_blocked,added_after_filter,wins_removed,losses_removed,net_removed,rejected_by_adx,baseline_net_pnl,filtered_net_pnl,pnl_difference,baseline_win_rate,filtered_win_rate,baseline_profit_factor,filtered_profit_factor,baseline_max_drawdown,filtered_max_drawdown
+ADX_A,ADX,C,SET,6,2,2,0,0,0,0,0,0,1.48547,1.48547,0,0.5,0.5,2.641168,2.641168,0.90513,0.90513
+ADX_A,ADX,D,SET,6,2,2,0,0,0,0,0,0,1.48547,1.48547,0,0.5,0.5,2.641168,2.641168,0.90513,0.90513
+ADX_A,ADX,ALL,SET_TOTAL,12,4,4,0,0,0,0,0,0,2.97094,2.97094,,0.5,0.5,2.641168,2.641168,0.90513,0.90513
+ADX_A,ALL_ADX_SETS,ALL,TOTAL,12,4,4,0,0,0,0,0,0,2.97094,2.97094,,0.5,0.5,2.641168,2.641168,0.90513,0.90513

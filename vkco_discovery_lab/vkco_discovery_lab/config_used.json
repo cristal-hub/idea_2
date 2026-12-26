@@ -1,0 +1,180 @@
+{
+  "lab": "VKCO Strategy Discovery Lab",
+  "generated_msk": "2026-12-26T17:49:18.684546",
+  "dates": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-11-02",
+    "2026-11-05",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+  ],
+  "periods": {
+    "IS": [
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+      "2026-10-29",
+      "2026-11-02",
+      "2026-11-05",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-30"
+    ],
+    "CV": [
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "FINAL": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
+    ]
+  },
+  "want_days": 180,
+  "costs": {
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_buy": 0.0002,
+    "slippage_sell": 0.0002
+  },
+  "session": {
+    "start": "07:00",
+    "force_close": "22:59"
+  },
+  "move_detection": {
+    "tau": 0.01,
+    "giveback": 0.005,
+    "sensitivity": [
+      0.006,
+      0.01,
+      0.015
+    ]
+  },
+  "entry_models": [
+    "C1_range_breakout",
+    "C2_early_momentum",
+    "C3_st10_flip",
+    "C4_ema_cross",
+    "C5_macd_hist",
+    "C6_breakout_volume",
+    "C7_vwap_reclaim",
+    "C8_pullback_ema"
+  ],
+  "sequence_variants": [
+    "LAB_V3_PORT_D",
+    "LAB_V3_PORT_D_noMST_V",
+    "LAB_V3_PORT_D_noMACD_V",
+    "LAB_V3_PORT_D_noMST_noMACD_V",
+    "LAB_V3_PORT_D_gwarm_V",
+    "LAB_V3_PORT_A_V"
+  ],
+  "filters_stage_d": [
+    "RSI_min50",
+    "RSI_band",
+    "ADX_A25",
+    "ADX_rising20",
+    "VWAP_above",
+    "EMA200_above",
+    "ATR_expansion",
+    "Volume_min13",
+    "Body_min50"
+  ],
+  "breakout_protection": [
+    "E0_base_tick",
+    "E1_confirm_close",
+    "E2_confirm_body",
+    "E3_confirm_volume",
+    "E4_confirm_exceed",
+    "E5_retest",
+    "E6_confirm_vwap",
+    "E7_confirm_chop",
+    "E8_confirm_range"
+  ],
+  "exit_variants": [
+    "G_sl_atr12",
+    "G_sl_bst",
+    "G_sl_ll3",
+    "G_sl_fixed08",
+    "G_sl_range_mid",
+    "G_be_off",
+    "G_be_08",
+    "G_be_05_03",
+    "G_ts_off",
+    "G_ts_pct_tight",
+    "G_ts_pct_06",
+    "G_ts_atr25",
+    "G_ts_follow_st10",
+    "G_ts_follow_ema20",
+    "G_ts_follow_ll3",
+    "G_imp_macd",
+    "G_imp_rsi",
+    "G_imp_ema9",
+    "G_imp_vwap",
+    "G_imp_ll3",
+    "G_comb_sl_be",
+    "G_comb_sl_ts",
+    "G_comb_ts_macd",
+    "G_comb_ts_vwap"
+  ],
+  "selection_rule": "максимум net на IS при сделках >= 20 и PF > 1",
+  "final_candidates": [
+    "LAB_V3_PORT_D",
+    "LAB_V3_PORT_D_gwarm_V",
+    "LAB_V3_PORT_D_gwarm_V_TUNED",
+    "LAB_V3_PORT_D_gwarm_V+RSI_min50",
+    "LAB_V3_PORT_D_gwarm_V+Volume_min13"
+  ],
+  "best_entry_model": "LAB_V3_PORT_D_gwarm_V",
+  "best_exit_model": "G_imp_macd",
+  "tuned_model": "LAB_V3_PORT_D_gwarm_V_TUNED",
+  "v3_control_variants": [
+    "V3_D_noADX",
+    "V3_C_ADX_A",
+    "V3_D_ADX_A"
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "linux"
+  }
+}

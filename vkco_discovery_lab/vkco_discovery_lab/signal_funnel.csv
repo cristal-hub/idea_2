@@ -1,0 +1,19 @@
+﻿stage,count,per_day,note
+potential_moves_ge1pct,485,16.17,движения >= 1% (этап A)
+bst_flips_up_signals,310,10.33,перевороты БСТ вверх
+blocked_NO_MST,229,7.63,нет разрешения МСТ/MACD на перевороте БСТ
+blocked_NO_MACD,17,0.57,нет разрешения МСТ/MACD на перевороте БСТ
+blocked_warmup_bars,4999,,"бары, пропущенные из-за прогрева 150 минут в начале каждого дня (порт V3)"
+sequence_signals,64,2.13,полный сигнал БСТ+МСТ+MACD (порт лаборатории)
+pullback_timeout_cancelled,13,0.43,сигнал истёк по тайм-ауту отката/сбросу
+lab_port_trades,50,1.67,сделки порта V3 (лабораторная модель)
+V3_IS_reject_BST_DOWN,89,8.09,"отклонения реального V3, период IS"
+V3_IS_reject_PERMISSION_RESET,87,7.91,"отклонения реального V3, период IS"
+V3_IS_reject_TIMEOUT_5MIN,11,1.0,"отклонения реального V3, период IS"
+V3_IS_reject_ADX_TOO_LOW,9,0.82,"отклонения реального V3, период IS"
+V3_CV_reject_PERMISSION_RESET,45,9.0,"отклонения реального V3, период CV"
+V3_CV_reject_BST_DOWN,18,3.6,"отклонения реального V3, период CV"
+V3_CV_reject_TIMEOUT_5MIN,3,0.6,"отклонения реального V3, период CV"
+V3_CV_reject_ADX_TOO_LOW,1,0.2,"отклонения реального V3, период CV"
+V3_FINAL_reject_PERMISSION_RESET,18,9.0,"отклонения реального V3, период FINAL"
+V3_FINAL_reject_BST_DOWN,6,3.0,"отклонения реального V3, период FINAL"
