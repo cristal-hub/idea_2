@@ -1,0 +1,11 @@
+﻿mv_id,date,last_mst_up,last_macd_up,last_bst_up,mst_in_window,macd_in_window,bst_in_window,sequence,pattern,bst_last,reset_between,sequence_class
+M1,2026-12-01,07:20:31,07:11:00,07:10:06,yes,no,no,BST@07:10:06 -> MACD@07:11:00 -> MST@07:20:31,BST->MACD->MST_СО_СБРОСОМ,no,07:20:21,WITH_RESET
+M2,2026-12-01,15:01:51,15:57:46,15:23:50,yes,yes,yes,MST@15:01:51 -> BST@15:23:50 -> MACD@15:57:46,MST->BST->MACD_СО_СБРОСОМ,no,15:14:00,WITH_RESET
+M3,2026-12-02,09:05:39,08:52:22,09:05:39,yes,no,yes,MACD@08:52:22 -> MST@09:05:39 -> BST@09:05:39,ОДНОВРЕМЕННЫЕ_СОБЫТИЯ,yes,,SIMULTANEOUS
+M4,2026-12-02,10:17:47,11:19:30,11:03:48,yes,yes,yes,MST@10:17:47 -> BST@11:03:48 -> MACD@11:19:30,MST->BST->MACD_СО_СБРОСОМ,no,10:37:01,WITH_RESET
+M5,2026-12-02,15:59:23,17:52:00,15:57:40,yes,yes,no,BST@15:57:40 -> MST@15:59:23 -> MACD@17:52:00,BST->MST->MACD_СО_СБРОСОМ,no,16:23:07,WITH_RESET
+M6,2026-12-03,16:15:43,17:07:37,16:31:10,no,yes,yes,MST@16:15:43 -> BST@16:31:10 -> MACD@17:07:37,MST->BST->MACD_СО_СБРОСОМ,no,16:23:17,WITH_RESET
+M7,2026-12-08,10:31:53,10:32:01,10:31:51,yes,yes,yes,BST@10:31:51 -> MST@10:31:53 -> MACD@10:32:01,BST->MST->MACD,no,,ORDER_VIOLATION_ONLY
+M8,2026-12-08,20:33:13,22:18:24,21:17:25,no,yes,no,MST@20:33:13 -> BST@21:17:25 -> MACD@22:18:24,MST->BST->MACD_СО_СБРОСОМ,no,20:42:24,WITH_RESET
+M9,2026-12-09,19:29:08,20:44:05,19:54:48,no,yes,yes,MST@19:29:08 -> BST@19:54:48 -> MACD@20:44:05,MST->BST->MACD_СО_СБРОСОМ,no,19:41:06,WITH_RESET
+M10,2026-12-10,10:35:55,11:06:37,10:35:54,yes,yes,yes,BST@10:35:54 -> MST@10:35:55 -> MACD@11:06:37,BST->MST->MACD_СО_СБРОСОМ,no,10:55:04,WITH_RESET

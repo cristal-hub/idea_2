@@ -1,0 +1,88 @@
+{
+  "script": "run_vkco_manual_audit.py",
+  "script_version": "1.0",
+  "generated_msk": "2026-12-26T22:43:29.681277+03:00",
+  "python": "3.12.16",
+  "args": {
+    "config": "/home/z/my-project/repo_idea2/vkco_manual_audit_config.json",
+    "date": null,
+    "priority": false,
+    "diagnostics_only": false,
+    "charts": true,
+    "limit_days": null
+  },
+  "run_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "duration_sec": 24.9,
+  "parameters_echo": {
+    "be_activation_pct": 0.005,
+    "be_stop_level_pct": 0.0014,
+    "trail_activation_pct": 0.005,
+    "trail_step_pct": 0.01,
+    "trail_offset_pct": 0.004,
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_buy": 0.0002,
+    "slippage_sell": 0.0002,
+    "warmup_bars": 150,
+    "session_end": "22:59:00",
+    "pullback_timeout_sec": 300,
+    "initial_stop_source": "BST (линия BST на тике входа)"
+  },
+  "declared_vs_actual_diffs": [],
+  "match_intervals_sec": [
+    30,
+    60,
+    180,
+    300,
+    900
+  ],
+  "virtual_delay_offsets_sec": [
+    30,
+    60,
+    120
+  ],
+  "source_integrity": {
+    "vkco_engine.py": "4065b48292503963d49d0b1585a499458cd0ccc5105139c8f09f0c8625801287",
+    "vkco_strategy_tester_v3.py": "88fe9a4d61f0163faa14940d2bfd249eb30e0e82a8c6fb8dc5ef2f017a41adfd",
+    "vkco_tester_v3_config.json": "7409a5d8875b6d8d37a9c8283458e70a5664c8dd1b2817b144ca3f33849d9c99",
+    "run_vkco_signal_audit.py": "2a9eaee67859b98a284b6d9daa0bb5cc0f7d634ab62920392e23577aba555ff6"
+  },
+  "inputs": {
+    "VKCO_ticks_2026-12-01.csv": "e08181044209227c9a0d6ac50c84529740775bd9b611b11f6d67aaa044fb9480",
+    "VKCO_ticks_2026-12-02.csv": "e3b26370d6c4929dac11f515d036130942ded6a57d10bcf97fab21dadbd0dc78",
+    "VKCO_ticks_2026-12-03.csv": "8f36a1d569ca8e48edea069da4fa9c2a73743036cd68ff874b9a96f3a4c4fcef",
+    "VKCO_ticks_2026-12-04.csv": "5f0616a8f227c8210c879be30a68899e1ca5dc5d4835fe85f0e84c937aedde12",
+    "VKCO_ticks_2026-12-07.csv": "1d91e30b4d854d6615c08014f7d06a5b123fe7041a933253deaf19322ae73aed",
+    "VKCO_ticks_2026-12-08.csv": "7a240628d2bcd584a2d90ed70bfa690ed05da73acf5c6936cb34c73ceaff9c73",
+    "VKCO_ticks_2026-12-09.csv": "5f480649261d54326a55f1fa19c1d86a17e3e21ad8d4f95fffa89cd464d26104",
+    "VKCO_ticks_2026-12-10.csv": "1d784a9cf32ab9f5dbb40fce647bf95e1078315d92cec419fde75a5c5488fac1"
+  },
+  "outputs": {
+    "reports/vkco_manual_audit/summary_ru.txt": "dbe7482ceec3a762a2c7507b945b6c38230f52f7584c6710dffba4ce7eb09ee5",
+    "reports/vkco_manual_audit/manual_annotations.csv": "1fba02d4cdde3df82ec3fb6a2d4cddc9758fbee073d92be84123069bd3bab8b7",
+    "reports/vkco_manual_audit/manual_vs_algorithm.csv": "9f69903f8374e13fd9460c3b4cfc791ace1bd6400b2e275ef25d68551a89cdef",
+    "reports/vkco_manual_audit/manual_entry_state.csv": "206fb3c858d9e0a671e4dd21c357fb84645af035adb10a45781deebc91921917",
+    "reports/vkco_manual_audit/manual_entry_blockers.csv": "7168e4a07e8be90366693ec52700e7cc87898f0fb9938be23288365f9547ee4f",
+    "reports/vkco_manual_audit/manual_signal_sequences.csv": "fb0d78b60bff60df6a51fc184426db391c66579c3ad639e0f3af1a004400f175",
+    "reports/vkco_manual_audit/manual_event_timeline.csv": "0f3836d60214bf3aca05551104aaab9043a8e2769427513298d6c1ac04fc41f5",
+    "reports/vkco_manual_audit/manual_virtual_trades.csv": "dc11ccfd617258d1716e602cf779da1ab1e540c3d87f9d19db4ed3d541399010",
+    "reports/vkco_manual_audit/manual_sequential_trades.csv": "ffc37d1127de3f49a23c7b9410edb046c8cf293442e134af5c2f9dd818135156",
+    "reports/vkco_manual_audit/manual_entry_delay.csv": "6196e9fb9987776ed374fe29df1b7164cf7b91175ec224d2bda9343e38ef535d",
+    "reports/vkco_manual_audit/manual_stop_analysis.csv": "2c3b91493855070192dd6d0051a1f03e47452ee7360bb214b5cc41381a170964",
+    "reports/vkco_manual_audit/manual_sl_be_completion_template.csv": "6071ec348f2a4edebf83ca261137e2ae8f89cb23ee062924fe73c7f497730a4b",
+    "reports/vkco_manual_audit/daily_comparison.csv": "4a86bb1471515420e88d78ea48c290869a6176580cf03dfc9ecd405bd0e035eb",
+    "reports/vkco_manual_audit/data_quality.csv": "d621b50b72121674058f9da61a165962d09828c11d6ce69520d2b0f4b37a16f3",
+    "reports/vkco_manual_audit/baseline_reproduction.csv": "da57a0eb32e59fd57ba8d17b0440eed68e62aea6210cfe4db526182db3996716",
+    "reports/vkco_manual_audit/hypotheses.md": "9755db5f9835400edf5ec02a442806461fc77567597eac3ec1bcf9c879a05c0e",
+    "reports/vkco_manual_audit/ЗАПУСК.md": "eb491699a987c545c773e3a76c4eb275170dcf23b90e665503d272a2e0362fdb"
+  }
+}

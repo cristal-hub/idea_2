@@ -1,0 +1,34 @@
+{
+  "audit": {
+    "out_dir": "reports/vkco_manual_audit",
+    "annotations_csv": "vkco_manual_annotations.csv",
+    "tester_config": "vkco_tester_v3_config.json",
+    "main_config": "D/NONE",
+    "configs": ["C/NONE", "D/NONE", "C/ADX_A", "D/ADX_A"],
+    "manual_timezone_assumption": "MSK (UTC+3)",
+    "data_timezone": "файлы тиков в UTC (суффикс Z), движок переводит в московское время (vkco_engine.MSK)",
+    "match_intervals_sec": [30, 60, 180, 300, 900],
+    "virtual_delay_offsets_sec": [30, 60, 120],
+    "timeline_before_min": 60,
+    "timeline_after_min": 5,
+    "warmup_bars": 150,
+    "movement_dates": ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"],
+    "priority_dates": ["2026-12-01", "2026-12-02"]
+  },
+  "declared_params": {
+    "note": "Параметры из ТЗ раздел 3; сверяются с фактической конфигурацией тестера, расхождения фиксируются в отчёте",
+    "initial_stop": "линия BST в точный момент входа (не MST)",
+    "be_activation_pct": 0.0050,
+    "be_lock_pct": 0.0014,
+    "ts_activation_pct": 0.0050,
+    "ts_step_pct": 0.0100,
+    "ts_offset_pct": 0.0040,
+    "commission_buy": 0.0005,
+    "commission_sell": 0.0005,
+    "slippage_buy": 0.0002,
+    "slippage_sell": 0.0002
+  },
+  "manual_movement_exit_note": {
+    "M7": "выход в оригинале записан как 21.35; рабочее предположение 211.35 проверяется по историческим данным и помечается отдельно"
+  }
+}
