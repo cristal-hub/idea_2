@@ -1241,7 +1241,7 @@ class DayResult:
     """Результат прогона одной конфигурации на одном дне."""
 
     __slots__ = ("date", "trades", "rejects", "signals", "events", "open_at_end",
-                 "reject_counts")
+                 "reject_counts", "rejected_count")
 
     def __init__(self, date: str):
         self.date = date
@@ -1253,6 +1253,7 @@ class DayResult:
         # Счётчики причин отклонений: заполняются при потоковой записи журнала
         # (сами строки отклонений в память не накапливаются).
         self.reject_counts: Dict[str, int] = {}
+        self.rejected_count = 0  # число строк, а не сумма причин
 
 
 class MatrixReplay:
@@ -1575,8 +1576,7 @@ def compute_metrics(day_results: List[DayResult]) -> Dict:
     unclosed = [t for t in trades if t.get("exit_price") is None]
     # Отклонения при потоковой записи не хранятся в памяти: строки ушли в CSV,
     # в DayResult остались только счётчики причин.
-    reject_total = len(rejects) + sum(
-        sum(getattr(dr, "reject_counts", {}).values()) for dr in day_results if not dr.rejects)
+    reject_total = sum(len(dr.rejects) + dr.rejected_count for dr in day_results)
 
     nets = [t["net_pnl_per_share"] for t in closed]
     grosses = [t["gross_pnl_per_share"] for t in closed]
@@ -2400,6 +2400,7 @@ def run_all(args, cfg: Dict, root: Path) -> int:
                 if code:
                     counts[code] = counts.get(code, 0) + 1
         res.reject_counts = counts
+        res.rejected_count = len(res.rejects)
         res.rejects = []
         # Сделки пишем в общий журнал сразу: в памяти они остаются только для
         # метрик и сопоставлений с базой (их немного).
