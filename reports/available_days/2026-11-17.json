@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "date": "2026-11-17",
+    "bst_period": 10,
+    "bst_factor": 3.0,
+    "mst_period": 30,
+    "mst_factor": 4.0,
+    "be_activation_pct": 0.25,
+    "be_stop_pct": 0.13999999999999999,
+    "baseline": false,
+    "trades": 0,
+    "entered": 0,
+    "wins": 0,
+    "losses": 0,
+    "net_pnl": 0,
+    "profit_factor": null,
+    "max_drawdown": 0.0,
+    "be_activated": 0,
+    "be_activated_net_loss": 0,
+    "be_exit_count": 0,
+    "be_exit_net_loss": 0,
+    "be_exit_net_pnl": 0,
+    "ts_activated": 0,
+    "unfilled": 0,
+    "open": 0,
+    "ambiguous": 1702,
+    "exit_reasons": "{}"
+  },
+  "trades": []
+}

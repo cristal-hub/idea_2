@@ -1,0 +1,81 @@
+{
+  "2026-10-30": {
+    "status": "date_mismatch",
+    "rows": 232952,
+    "other_dates": {
+      "2026-10-31": 150
+    }
+  },
+  "2026-11-03": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-11-06": {
+    "status": "date_mismatch",
+    "rows": 255070,
+    "other_dates": {
+      "2026-11-07": 133
+    }
+  },
+  "2026-11-13": {
+    "status": "date_mismatch",
+    "rows": 100829,
+    "other_dates": {
+      "2026-11-14": 68
+    }
+  },
+  "2026-11-16": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-11-20": {
+    "status": "date_mismatch",
+    "rows": 104972,
+    "other_dates": {
+      "2026-11-21": 45
+    }
+  },
+  "2026-11-27": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-11-30": {
+    "status": "downloaded",
+    "rows": 87700
+  },
+  "2026-12-02": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-12-04": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-12-09": {
+    "status": "downloaded",
+    "rows": 63982
+  },
+  "2026-12-11": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-12-14": {
+    "status": "error",
+    "error": "The read operation timed out"
+  },
+  "2026-12-15": {
+    "status": "downloaded",
+    "rows": 83449
+  },
+  "2026-12-16": {
+    "status": "downloaded",
+    "rows": 59534
+  },
+  "2026-12-18": {
+    "status": "date_mismatch",
+    "rows": 66734,
+    "other_dates": {
+      "2026-12-19": 18
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name: VKCO early BE
+on:
+  push:
+    branches: [experiment/vkco-early-be]
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Early BE grid
+        run: python run_early_be.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vkco-early-be
+          path: reports/early_be/
