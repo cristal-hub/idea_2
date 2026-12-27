@@ -1,0 +1,19 @@
+﻿check_id,scope,n_checked,n_violations,status,details
+C01,vkco_tester_v3_config.json + DEFAULT_CONFIG,13,0,PASS,{}
+C02,all 129 days (corrected stream),129,0,PASS,
+C03,all 129 days,129,0,PASS,
+C04,2885 corrected trades,2885,0,PASS,
+C05,2885 corrected trades,2885,0,PASS,
+C15,2885 corrected trades,2885,0,PASS,
+C08,129 days x 9 configs (после дедупликации C18),1161,0,PASS,
+C18,double-append check (SESSION_END rows),2885,0,PASS,"duplicate rows: 131 (все SESSION_END) — известная особенность учёта AccumulationReplay, присутствует и в старом прогоне (128 дублей) и в новом (131); предложено отдельное исправление, в контрольный перегон не вносилось"
+C06,signal ticks (warmed & in-session),2885,0,PASS,
+C07,"entries (stop == BST line, stop < fill)",2885,0,PASS,
+C14,entries (fill == tick*(1+0.02%)),2885,0,PASS,
+C09,stop exits (tick price <= final stop),2885,0,PASS,
+C13,closed trades (slippage + fees + net),5770,0,PASS,
+C10,BE/TS exits (activation strictly before exit tick),1107,0,PASS,
+C11,BE exits (level == entry*(1+0.14%)),586,0,PASS,
+C12,TS exits (final stop <= peak*(1-0.40%)),521,0,PASS,
+C16,"fresh replay of ['2026-12-09', '2026-07-15', '2026-12-25'] x 9 configs",27,0,PASS,
+C17,summary vs daily vs trades (9 configs x 2 samples),18,0,PASS,

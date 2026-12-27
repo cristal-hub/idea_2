@@ -1,0 +1,39 @@
+{
+  "tick_files_total": 135,
+  "full_day_files": 130,
+  "partial_files": [
+    "VKCO_ticks_2026-10-30.partial.csv",
+    "VKCO_ticks_2026-11-06.partial.csv",
+    "VKCO_ticks_2026-11-13.partial.csv",
+    "VKCO_ticks_2026-11-20.partial.csv",
+    "VKCO_ticks_2026-12-18.partial.csv"
+  ],
+  "independent_sample_days": 121,
+  "independent_sample_expected": 121,
+  "independent_sample_matches_expected": true,
+  "independent_days_first_last": [
+    "2026-06-29",
+    "2026-12-25"
+  ],
+  "diagnostic_days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "diagnostic_days_note": "пользовательские движения M1-M10 (01.12-10.12); исключены из независимой выборки",
+  "incomplete_days_excluded": [
+    "2026-10-25"
+  ],
+  "integrity_violations": [],
+  "raw_file_order_note": "сырой порядок строк в файлах не строго монотонен по времени (файлов с перестановками: 135 из 135); это свойство выгрузки, конвейер не зависит от него: vkco_engine.load_ticks и vkco_accum_core.load_day_rows сортируют тики по timestamp стабильной сортировкой с сохранением дубликатов перед обработкой",
+  "files_with_raw_order_violations": 135,
+  "tz_convention": "TRADE_TS в UTC (суффикс Z); московское время = UTC+3",
+  "duplicate_policy": "повторяющиеся строки сохраняются сознательно (V3 convention, stable sort); батчи одного timestamp с разными ценами = ambiguous, не используются как ценовые события",
+  "verdict": "OK",
+  "updated": "2026-12-27T13:59:34.335450+03:00"
+}

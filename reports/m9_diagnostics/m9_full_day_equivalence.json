@@ -1,0 +1,34 @@
+{
+  "day": "2026-12-09",
+  "loaders_identical": true,
+  "n_ticks": 63982,
+  "n_stream_rows": 26492,
+  "n_ambiguous_batches": 2855,
+  "n_stream_flag_divergences_old_vs_fixed": 9,
+  "first_stream_divergence": {
+    "idx": 5375,
+    "ts_utc": "2026-12-09T07:12:00.106977+00:00",
+    "msk": "10:12:00.106",
+    "price": 214.1,
+    "old": {
+      "mst_up": false,
+      "mst_down": false,
+      "macd_up": false,
+      "macd_down": false,
+      "bst_up": false
+    },
+    "new": {
+      "mst_up": false,
+      "mst_down": false,
+      "macd_up": false,
+      "macd_down": true,
+      "bst_up": false
+    },
+    "engine_effect": "PERMISSION_RESET(mst_down=False, macd_down=True)"
+  },
+  "engine_verification_ticks": 26492,
+  "engine_verification_mismatches": 0,
+  "engine_mismatches_sample": [],
+  "events_in_m9_window": 17,
+  "verdict": "FIXED_STREAM_MATCHES_ENGINE"
+}

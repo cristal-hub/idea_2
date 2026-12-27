@@ -1,0 +1,114 @@
+{
+  "old_definition": "старый RecorderEngine (до исправления M9) через тот же AccumulationReplay",
+  "new_definition": "CorrectedRecorder (исправленный поток) через тот же AccumulationReplay",
+  "baseline_definition": "сохранённые CSV предыдущего исследования (pre_m9_fix_stage3_baseline)",
+  "day_config_rows_checked": 1161,
+  "categories": {
+    "events_changed_trades_same": 754,
+    "identical": 362,
+    "trades_and_net_changed": 42,
+    "trades_changed_net_same": 3
+  },
+  "configs_ranked_by_changed_trades": [
+    {
+      "variant": "C",
+      "reset_mode": "R2",
+      "changed_trade_rows": 11
+    },
+    {
+      "variant": "B",
+      "reset_mode": "R2",
+      "changed_trade_rows": 10
+    },
+    {
+      "variant": "D",
+      "reset_mode": "R2",
+      "changed_trade_rows": 10
+    },
+    {
+      "variant": "E",
+      "reset_mode": "R2",
+      "changed_trade_rows": 10
+    },
+    {
+      "variant": "A",
+      "reset_mode": "R1",
+      "changed_trade_rows": 5
+    },
+    {
+      "variant": "B",
+      "reset_mode": "R1",
+      "changed_trade_rows": 4
+    },
+    {
+      "variant": "D",
+      "reset_mode": "R1",
+      "changed_trade_rows": 4
+    },
+    {
+      "variant": "E",
+      "reset_mode": "R1",
+      "changed_trade_rows": 4
+    },
+    {
+      "variant": "C",
+      "reset_mode": "R1",
+      "changed_trade_rows": 3
+    }
+  ],
+  "configs_ranked_by_abs_net_delta": [
+    {
+      "variant": "B",
+      "reset_mode": "R1",
+      "net_delta": 2.3374
+    },
+    {
+      "variant": "D",
+      "reset_mode": "R1",
+      "net_delta": 2.3373
+    },
+    {
+      "variant": "E",
+      "reset_mode": "R1",
+      "net_delta": 2.3373
+    },
+    {
+      "variant": "B",
+      "reset_mode": "R2",
+      "net_delta": -1.4007
+    },
+    {
+      "variant": "E",
+      "reset_mode": "R2",
+      "net_delta": -1.4007
+    },
+    {
+      "variant": "C",
+      "reset_mode": "R1",
+      "net_delta": 1.1776
+    },
+    {
+      "variant": "A",
+      "reset_mode": "R1",
+      "net_delta": 1.133
+    },
+    {
+      "variant": "C",
+      "reset_mode": "R2",
+      "net_delta": 0.3925
+    },
+    {
+      "variant": "D",
+      "reset_mode": "R2",
+      "net_delta": -0.2891
+    }
+  ],
+  "baseline_provenance": {
+    "rows": 1161,
+    "old_replay_metrics_match_baseline": "1161/1161",
+    "old_replay_trades_match_baseline_days": "904/904 (ключи сделок, цены 4 знака)",
+    "corrected_metrics_match_baseline": "896/1161",
+    "corrected_trades_match_baseline": "288/1161 (полная точность ключа; см. trades_match_days для точной оценки)"
+  },
+  "changed_trades_total": 61
+}

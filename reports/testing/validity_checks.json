@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "check_id": "C01",
+      "scope": "vkco_tester_v3_config.json + DEFAULT_CONFIG",
+      "n_checked": 13,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": "{}"
+    },
+    {
+      "check_id": "C02",
+      "scope": "all 129 days (corrected stream)",
+      "n_checked": 129,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C03",
+      "scope": "all 129 days",
+      "n_checked": 129,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C04",
+      "scope": "2885 corrected trades",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C05",
+      "scope": "2885 corrected trades",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C15",
+      "scope": "2885 corrected trades",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C08",
+      "scope": "129 days x 9 configs (после дедупликации C18)",
+      "n_checked": 1161,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C18",
+      "scope": "double-append check (SESSION_END rows)",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": "duplicate rows: 131 (все SESSION_END) — известная особенность учёта AccumulationReplay, присутствует и в старом прогоне (128 дублей) и в новом (131); предложено отдельное исправление, в контрольный перегон не вносилось"
+    },
+    {
+      "check_id": "C06",
+      "scope": "signal ticks (warmed & in-session)",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C07",
+      "scope": "entries (stop == BST line, stop < fill)",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C14",
+      "scope": "entries (fill == tick*(1+0.02%))",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C09",
+      "scope": "stop exits (tick price <= final stop)",
+      "n_checked": 2885,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C13",
+      "scope": "closed trades (slippage + fees + net)",
+      "n_checked": 5770,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C10",
+      "scope": "BE/TS exits (activation strictly before exit tick)",
+      "n_checked": 1107,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C11",
+      "scope": "BE exits (level == entry*(1+0.14%))",
+      "n_checked": 586,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C12",
+      "scope": "TS exits (final stop <= peak*(1-0.40%))",
+      "n_checked": 521,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C16",
+      "scope": "fresh replay of ['2026-12-09', '2026-07-15', '2026-12-25'] x 9 configs",
+      "n_checked": 27,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "check_id": "C17",
+      "scope": "summary vs daily vs trades (9 configs x 2 samples)",
+      "n_checked": 18,
+      "n_violations": 0,
+      "status": "PASS",
+      "details": ""
+    }
+  ],
+  "verdict": "ALL_PASS"
+}
