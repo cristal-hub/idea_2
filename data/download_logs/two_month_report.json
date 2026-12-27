@@ -25,7 +25,7 @@
   },
   "2026-08-28": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 41360
     }
   },
@@ -61,7 +61,7 @@
   },
   "2026-09-04": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 43792
     }
   },
@@ -97,7 +97,7 @@
   },
   "2026-09-11": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 31433
     }
   },
@@ -133,7 +133,7 @@
   },
   "2026-09-18": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 27895
     }
   },
@@ -169,7 +169,7 @@
   },
   "2026-09-25": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 14007
     }
   },
@@ -241,7 +241,7 @@
   },
   "2026-10-09": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 26726
     }
   },
@@ -277,7 +277,7 @@
   },
   "2026-10-16": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 38228
     }
   },
@@ -313,7 +313,7 @@
   },
   "2026-10-23": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 25993
     }
   },
@@ -349,7 +349,7 @@
   },
   "2026-10-30": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 232952
     }
   },
@@ -367,7 +367,7 @@
   },
   "2026-11-03": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 450468
     }
   },
@@ -382,7 +382,7 @@
   },
   "2026-11-06": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 255070
     }
   },
@@ -418,7 +418,7 @@
   },
   "2026-11-13": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 100829
     }
   },
@@ -454,7 +454,7 @@
   },
   "2026-11-20": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 104972
     }
   },
@@ -490,7 +490,7 @@
   },
   "2026-11-27": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 39924
     }
   },
@@ -526,7 +526,7 @@
   },
   "2026-12-04": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 38528
     }
   },
@@ -562,7 +562,7 @@
   },
   "2026-12-11": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 46689
     }
   },
@@ -598,7 +598,7 @@
   },
   "2026-12-18": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 66734
     }
   },
@@ -634,7 +634,7 @@
   },
   "2026-12-25": {
     "ticks": {
-      "status": "downloaded",
+      "status": "repaired",
       "rows": 34183
     }
   }
