@@ -1,0 +1,53 @@
+{
+ "picks": [
+  {
+   "fold": "0",
+   "picked_config": "F6_f1_vwap_x1",
+   "val_net": "12.5399",
+   "val_trades": "27",
+   "test_net": "11.5132",
+   "test_trades": "33"
+  },
+  {
+   "fold": "1",
+   "picked_config": "F4_n60_x1",
+   "val_net": "56.7951",
+   "val_trades": "36",
+   "test_net": "-27.2344",
+   "test_trades": "59"
+  },
+  {
+   "fold": "2",
+   "picked_config": "F5_macd",
+   "val_net": "0.0",
+   "val_trades": "0",
+   "test_net": "0.0",
+   "test_trades": "0"
+  }
+ ],
+ "wf_test_total_net": -15.7212,
+ "wf_val_total_net": 69.335,
+ "positive_test_folds": 1,
+ "total_folds": 3,
+ "criteria": {
+  "C1_val_net_positive": true,
+  "C2_trades>=60": true,
+  "C3_no_day_concentration>40%": true,
+  "C5_stress_x1.5_positive": false
+ },
+ "cost_stress": [
+  {
+   "cost_mult": 1.5,
+   "wf_test_net": -29.7066
+  },
+  {
+   "cost_mult": 2.0,
+   "wf_test_net": -43.6921
+  }
+ ],
+ "bootstrap95": {
+  "lo": -113.353,
+  "hi": 178.739,
+  "mean": 22.801
+ }
+}

@@ -1,0 +1,5 @@
+days: 81 folds: 3
+fold 0: pick F6_f1_vwap_x1 val 12.5399 test 11.5132 (1181s)
+fold 1: pick F4_n60_x1 val 56.7951 test -27.2344 (2524s)
+fold 2: pick F5_macd val 0.0 test 0.0 (2958s)
+done 2958.2 s; rows: 210

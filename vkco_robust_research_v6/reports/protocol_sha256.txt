@@ -1,0 +1,2 @@
+2867f16f635aa9ee715bcb4fbfc08ba494e297da043f3dcac3cceb9220d0d95b  protocol.md (v1, grid stated as "фактически 57" before grid construction)
+c39f1dc39bc87707400fade329a63da9899d6bf2283759cef64c7ab36a6700dd  protocol.md (v2 FINAL, grid corrected to the registered 35 configs; amendment logged BEFORE any backtest run)
