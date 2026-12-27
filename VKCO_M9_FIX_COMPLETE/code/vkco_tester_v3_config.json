@@ -1,0 +1,47 @@
+{
+  "dates": "all_validated",
+  "timeframes": ["1m"],
+  "entry_modes": ["A", "B", "C", "D", "E"],
+  "selection_stop_modes": ["BST", "OPEN", "OPEN_MINUS_002", "OPEN_MINUS_005"],
+  "selected_stop": null,
+  "filter_sets": [
+    "NONE", "EMA", "RSI", "VWAP", "ADX",
+    "EMA+RSI", "EMA+VWAP", "RSI+VWAP", "RSI+ADX", "VWAP+ADX",
+    "EMA+RSI+VWAP", "RSI+VWAP+ADX", "EMA+RSI+VWAP+ADX"
+  ],
+  "adx_modes": ["ADX_A", "ADX_B", "ADX_C", "ADX_D"],
+  "filters": {
+    "ema": {"fast": 50, "slow": 200, "mode": "price_above_ema200", "warmup_min": 200, "enabled": true},
+    "rsi": {"period": 14, "min": 50.0, "max": 70.0, "enabled": true},
+    "vwap": {"enabled": true},
+    "adx": {
+      "period": 14, "enabled": true,
+      "adx_a_min": 25.0,
+      "adx_b_min": 20.0,
+      "adx_c_min": 20.0,
+      "adx_d_min": 20.0,
+      "adx_d_strong": 25.0
+    }
+  },
+  "entry_e_max_dist_pct": 0.0010,
+  "pullback_timeout_sec": 300,
+  "warmup_bars": 150,
+  "session_end": "22:59",
+  "commission_buy": 0.0005,
+  "commission_sell": 0.0005,
+  "slippage_buy": 0.0002,
+  "slippage_sell": 0.0002,
+  "be_activation_pct": 0.0050,
+  "be_stop_level_pct": 0.0014,
+  "trail_activation_pct": 0.0050,
+  "trail_step_pct": 0.0100,
+  "trail_offset_pct": 0.0040,
+  "old_be_activation_pct": 0.0030,
+  "old_be_stop_level_pct": 0.0014,
+  "old_trail_activation_pct": 0.0040,
+  "old_trail_step_pct": 0.0050,
+  "old_trail_offset_pct": 0.0040,
+  "selection_min_trades": 10,
+  "output": "reports/vkco_tester_v3",
+  "data_dir": "data"
+}
