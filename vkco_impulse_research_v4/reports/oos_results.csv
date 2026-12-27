@@ -1,0 +1,6 @@
+﻿config_id,family,mode,days,signals,trades,winrate,net_pnl,gross_pnl_before_costs,costs_total,profit_factor,expectancy,max_drawdown,days_positive_share,worst_day,trades_per_day,sample
+A_Pmst_macd_combo_vwap-above_adx-adx_rising_filt_oos,A,INTRABAR,18,853,20,0.1,-17.342,-10.95,6.392,0.0031,-0.8671,17.342,0.1111,-3.05,1.11,oos
+A_Pmst_macd_adx-adx_rising_filt_oos,A,INTRABAR,18,836,38,0.1579,-24.047,-12.0,12.047,0.015,-0.6328,24.047,0.1111,-4.713,2.11,oos
+A_Pmst_macd_vwap-above_filt_oos,A,INTRABAR,18,828,29,0.1724,-19.162,-9.9,9.262,0.1243,-0.6608,19.162,0.1667,-3.41,1.61,oos
+F_nolow_brk_adx-adx25_filt_oos,F,INTRABAR,18,60014,18,0.4444,-7.153,-1.4,5.753,0.2708,-0.3974,9.501,0.2778,-3.76,1.0,oos
+V3_baseline,V3,INTRABAR,18,28,18,0.1667,-10.411,-4.85,5.561,0.2188,-0.5784,12.475,0.1111,-3.473,1.0,oos

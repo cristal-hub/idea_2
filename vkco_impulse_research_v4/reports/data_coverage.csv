@@ -1,0 +1,165 @@
+﻿date,status,trades,first_tick_msk,last_tick_msk,max_gap_sec,duplicate_exact_rows,tz_note
+2026-08-24,FULL,77262,06:59:57,23:49:50,154.2,36320,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-25,FULL,56820,06:59:54,23:49:42,177.4,25421,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-26,FULL,79300,06:59:46,23:49:57,176.4,24759,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-27,FULL,54046,06:59:52,23:49:57,166.5,22325,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-28,FULL,41360,06:59:40,23:49:54,218.8,17736,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-29,MISSING_TICK_FILE,0,,,,,
+2026-08-30,MISSING_TICK_FILE,0,,,,,
+2026-08-31,FULL,43494,06:59:44,23:49:49,166.2,18470,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-01,FULL,34305,06:59:58,23:49:48,177.3,13665,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-02,FULL,18123,06:59:47,23:49:58,172.9,7244,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-03,FULL,44527,06:59:49,23:49:56,193.6,19715,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-04,FULL,43792,06:59:37,23:49:57,163.7,16674,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-05,MISSING_TICK_FILE,0,,,,,
+2026-09-06,MISSING_TICK_FILE,0,,,,,
+2026-09-07,FULL,20056,06:59:41,23:49:56,173.4,9148,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-08,FULL,23798,06:59:56,23:49:18,185.8,9673,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-09,FULL,21615,06:59:46,23:49:57,174.5,8906,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-10,FULL,25089,06:59:31,23:49:28,168.3,11086,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-11,FULL,31433,06:59:44,23:49:53,199.4,14907,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-12,MISSING_TICK_FILE,0,,,,,
+2026-09-13,MISSING_TICK_FILE,0,,,,,
+2026-09-14,FULL,34771,06:59:44,23:49:23,169.5,15268,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-15,FULL,22173,06:59:41,23:49:58,182.1,8683,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-16,FULL,81202,06:59:31,23:49:53,172.8,34960,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-17,FULL,57810,06:59:53,23:49:58,172.3,25328,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-18,FULL,27895,06:59:58,23:49:58,180.0,12197,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-19,MISSING_TICK_FILE,0,,,,,
+2026-09-20,MISSING_TICK_FILE,0,,,,,
+2026-09-21,FULL,27474,06:59:56,23:49:58,174.8,11238,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-22,FULL,26406,06:59:45,23:49:52,180.7,11375,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-23,FULL,38331,06:59:37,23:49:58,162.2,18427,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-24,FULL,22089,06:59:47,23:49:56,189.6,9114,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-25,FULL,14007,06:59:57,23:49:57,200.7,6397,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-26,MISSING_TICK_FILE,0,,,,,
+2026-09-27,MISSING_TICK_FILE,0,,,,,
+2026-09-28,FULL,20700,06:59:51,23:49:25,177.8,8022,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-29,FULL,14038,06:59:35,23:49:56,257.2,6135,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-09-30,FULL,14253,06:59:35,23:49:49,326.9,4635,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-01,FULL,9116,06:59:37,23:49:28,219.3,3457,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-02,FULL,12374,06:59:47,23:49:57,221.6,4437,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-03,MISSING_TICK_FILE,0,,,,,
+2026-10-04,MISSING_TICK_FILE,0,,,,,
+2026-10-05,FULL,26029,06:59:57,23:49:49,157.2,10306,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-06,FULL,54602,06:59:58,23:49:58,172.9,26829,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-07,FULL,37859,06:59:37,23:49:32,160.8,19530,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-08,FULL,22140,06:59:51,23:49:36,175.1,10551,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-09,FULL,26726,06:59:40,23:49:58,219.2,12671,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-10,MISSING_TICK_FILE,0,,,,,
+2026-10-11,MISSING_TICK_FILE,0,,,,,
+2026-10-12,FULL,123157,06:59:40,23:49:57,170.5,43165,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-13,FULL,73277,06:59:53,23:49:54,158.2,37799,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-14,FULL,64281,06:59:57,23:49:50,154.4,29326,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-15,FULL,40677,06:59:56,23:49:50,168.2,16707,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-16,FULL,38228,06:59:32,23:49:44,163.5,17017,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-17,MISSING_TICK_FILE,0,,,,,
+2026-10-18,MISSING_TICK_FILE,0,,,,,
+2026-10-19,FULL,55533,06:59:49,23:49:58,162.0,26570,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-20,FULL,26899,06:59:37,23:49:55,175.9,11501,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-21,FULL,29194,06:59:58,23:49:47,184.3,11685,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-22,FULL,29077,06:59:58,23:49:57,161.9,13655,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-23,FULL,25993,06:59:49,23:49:58,155.7,12118,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-24,MISSING_TICK_FILE,0,,,,,
+2026-10-25,NO_DATA,0,,,,,
+2026-10-26,FULL,27120,06:59:50,23:49:53,169.4,12137,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-27,FULL,108272,06:59:32,23:49:58,162.4,50756,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-28,FULL,99279,06:59:46,23:49:58,165.7,48403,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-29,FULL,38826,06:59:34,23:49:56,177.8,18039,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-30,FULL,232952,06:59:36,23:49:58,172.7,104936,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-10-31,MISSING_TICK_FILE,0,,,,,
+2026-11-01,MISSING_TICK_FILE,0,,,,,
+2026-11-02,FULL,751812,06:59:38,23:49:58,617.8,338273,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-03,FULL,450468,06:59:38,23:49:58,169.3,200612,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-04,MISSING_TICK_FILE,0,,,,,
+2026-11-05,FULL,574824,06:59:45,23:49:58,627.6,243118,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-06,FULL,255070,06:59:53,23:49:57,178.3,104079,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-07,MISSING_TICK_FILE,0,,,,,
+2026-11-08,MISSING_TICK_FILE,0,,,,,
+2026-11-09,FULL,140462,06:59:39,23:49:57,160.2,60555,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-10,FULL,83640,06:59:33,23:49:58,165.1,35536,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-11,FULL,161453,06:59:48,23:49:58,173.7,66663,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-12,FULL,170550,06:59:45,23:49:57,159.4,68718,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-13,FULL,100829,06:59:49,23:49:58,165.6,38675,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-14,MISSING_TICK_FILE,0,,,,,
+2026-11-15,MISSING_TICK_FILE,0,,,,,
+2026-11-16,FULL,63125,06:59:56,23:49:56,185.5,26685,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-17,FULL,40177,06:59:58,23:49:58,156.6,15503,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-18,FULL,34228,06:59:39,23:49:56,157.8,14411,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-19,FULL,70214,06:59:43,23:49:58,152.1,27741,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-20,FULL,104972,06:59:53,23:49:57,178.3,41822,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-21,MISSING_TICK_FILE,0,,,,,
+2026-11-22,MISSING_TICK_FILE,0,,,,,
+2026-11-23,FULL,106098,06:59:42,23:49:58,173.4,46154,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-24,FULL,73202,06:59:31,23:49:57,167.5,30922,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-25,FULL,95629,06:59:45,23:49:56,196.6,42671,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-26,FULL,44187,06:59:40,23:49:57,162.4,20237,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-27,FULL,39924,06:59:46,23:49:55,159.6,17821,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-11-28,MISSING_TICK_FILE,0,,,,,
+2026-11-29,MISSING_TICK_FILE,0,,,,,
+2026-11-30,FULL,87700,06:59:38,23:49:54,158.0,42815,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-01,FULL,78801,06:59:44,23:49:53,155.8,38811,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-02,FULL,91611,06:59:55,23:49:57,182.2,39032,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-03,FULL,73008,06:59:57,23:49:58,166.7,30595,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-04,FULL,38528,06:59:31,23:49:54,167.1,17371,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-05,MISSING_TICK_FILE,0,,,,,
+2026-12-06,MISSING_TICK_FILE,0,,,,,
+2026-12-07,FULL,53600,06:59:53,23:49:56,164.8,23007,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-08,FULL,60674,06:59:39,23:49:57,178.7,25882,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-09,FULL,63982,06:59:58,23:49:56,196.2,29267,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-10,FULL,58603,06:59:34,23:49:57,156.6,26974,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-11,FULL,46689,06:59:56,23:49:52,171.7,21115,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-12,MISSING_TICK_FILE,0,,,,,
+2026-12-13,MISSING_TICK_FILE,0,,,,,
+2026-12-14,FULL,202468,06:59:51,23:49:58,155.6,92098,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-15,FULL,83449,06:59:37,23:49:57,159.4,37915,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-16,FULL,59534,06:59:59,23:49:57,186.0,27362,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-17,FULL,111344,06:59:33,23:49:58,165.1,52822,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-18,FULL,66734,06:59:42,23:49:55,161.5,29750,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-19,MISSING_TICK_FILE,0,,,,,
+2026-12-20,MISSING_TICK_FILE,0,,,,,
+2026-12-21,FULL,84330,06:59:59,23:49:56,178.0,36831,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-22,FULL,52733,06:59:39,23:49:58,182.7,23963,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-23,FULL,36472,06:59:35,23:49:54,171.2,14616,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-24,FULL,24297,06:59:54,23:49:53,224.8,10760,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-12-25,FULL,34183,06:59:40,23:49:58,168.7,16064,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-06-29,OUTSIDE_TARGET_WINDOW_FULL,50368,06:59:51,23:49:53,158.3,18479,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-06-30,OUTSIDE_TARGET_WINDOW_FULL,33285,06:59:45,23:49:47,173.6,12040,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-01,OUTSIDE_TARGET_WINDOW_FULL,25422,06:59:38,23:49:56,175.3,9420,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-02,OUTSIDE_TARGET_WINDOW_FULL,40483,06:59:31,23:49:57,185.5,17400,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-03,OUTSIDE_TARGET_WINDOW_FULL,41337,06:59:42,23:49:51,171.2,16483,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-06,OUTSIDE_TARGET_WINDOW_FULL,35948,06:59:32,23:49:54,175.9,13650,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-07,OUTSIDE_TARGET_WINDOW_FULL,45389,06:59:45,23:49:57,179.3,14646,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-08,OUTSIDE_TARGET_WINDOW_FULL,25962,06:59:49,23:49:53,389.6,7010,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-09,OUTSIDE_TARGET_WINDOW_FULL,14291,06:59:33,23:49:58,223.3,5606,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-10,OUTSIDE_TARGET_WINDOW_FULL,18954,06:59:44,23:49:55,224.5,7527,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-13,OUTSIDE_TARGET_WINDOW_FULL,40488,06:59:54,23:49:57,266.4,16937,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-14,OUTSIDE_TARGET_WINDOW_FULL,44613,06:59:43,23:49:57,168.8,21665,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-15,OUTSIDE_TARGET_WINDOW_FULL,90277,06:59:57,23:49:57,180.9,41334,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-16,OUTSIDE_TARGET_WINDOW_FULL,198795,06:59:52,23:49:58,168.9,86403,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-17,OUTSIDE_TARGET_WINDOW_FULL,113974,06:59:39,23:49:52,173.6,45234,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-20,OUTSIDE_TARGET_WINDOW_FULL,165157,06:59:48,23:49:58,178.6,63755,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-21,OUTSIDE_TARGET_WINDOW_FULL,139964,06:59:55,23:49:57,166.6,57063,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-22,OUTSIDE_TARGET_WINDOW_FULL,62040,06:59:56,23:49:57,160.4,26500,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-23,OUTSIDE_TARGET_WINDOW_FULL,55916,06:59:59,23:49:58,170.2,22797,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-24,OUTSIDE_TARGET_WINDOW_FULL,78046,06:59:40,23:49:58,181.6,31038,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-27,OUTSIDE_TARGET_WINDOW_FULL,51757,06:59:33,23:49:58,192.0,22715,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-28,OUTSIDE_TARGET_WINDOW_FULL,67402,06:59:36,23:49:58,159.8,24247,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-29,OUTSIDE_TARGET_WINDOW_FULL,105759,06:59:47,23:49:57,166.2,41232,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-30,OUTSIDE_TARGET_WINDOW_FULL,92721,06:59:52,23:49:55,176.1,42237,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-07-31,OUTSIDE_TARGET_WINDOW_FULL,38655,06:59:41,23:49:57,170.4,16270,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-03,OUTSIDE_TARGET_WINDOW_FULL,36026,06:59:49,23:49:58,171.0,13829,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-04,OUTSIDE_TARGET_WINDOW_FULL,52107,06:59:59,23:49:58,187.2,16611,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-05,OUTSIDE_TARGET_WINDOW_FULL,45130,06:59:52,23:49:56,166.2,17167,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-06,OUTSIDE_TARGET_WINDOW_FULL,39223,06:59:56,23:49:46,185.0,16119,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-07,OUTSIDE_TARGET_WINDOW_FULL,26494,06:59:58,23:49:10,205.2,11124,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-10,OUTSIDE_TARGET_WINDOW_FULL,43917,06:59:32,23:49:53,154.9,20449,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-11,OUTSIDE_TARGET_WINDOW_FULL,38281,06:59:44,23:49:54,170.0,16687,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-12,OUTSIDE_TARGET_WINDOW_FULL,82682,06:59:49,23:49:58,179.1,26749,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-13,OUTSIDE_TARGET_WINDOW_FULL,75617,06:59:33,23:49:57,155.9,31966,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-14,OUTSIDE_TARGET_WINDOW_FULL,69055,06:59:46,23:49:55,169.4,31004,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-17,OUTSIDE_TARGET_WINDOW_FULL,66531,06:59:39,23:49:52,160.0,28609,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-18,OUTSIDE_TARGET_WINDOW_FULL,51353,06:59:33,23:49:58,189.8,23115,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-19,OUTSIDE_TARGET_WINDOW_FULL,32408,06:59:34,23:49:50,175.7,14861,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-20,OUTSIDE_TARGET_WINDOW_FULL,52668,06:59:57,23:49:45,179.0,23610,all timestamps parsed as UTC -> MSK (+3); files are UTC
+2026-08-21,OUTSIDE_TARGET_WINDOW_FULL,34651,06:59:53,23:49:52,169.4,16111,all timestamps parsed as UTC -> MSK (+3); files are UTC

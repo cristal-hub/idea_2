@@ -1,0 +1,212 @@
+[
+ {
+  "config_id": "A_Pmst_macd_combo_vwap-above_adx-adx_rising",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "above",
+   "adx": "adx_rising"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 3.757179,
+  "ranked_id": "A_Pmst_macd_combo_vwap-above_adx-adx_rising_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_rsi-rsi45_adx-adx_rising",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "rsi": "rsi45",
+   "adx": "adx_rising"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 2.500446,
+  "ranked_id": "A_Pmst_macd_combo_rsi-rsi45_adx-adx_rising_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_adx-adx_rising",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "adx": "adx_rising"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 2.071086,
+  "ranked_id": "A_Pmst_macd_adx-adx_rising_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-slope_up",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "slope_up"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 1.424794,
+  "ranked_id": "A_Pmst_macd_vwap-slope_up_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-above",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "above"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 1.088733,
+  "ranked_id": "A_Pmst_macd_vwap-above_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_macd-bull_state_vwap-above",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "macd": "bull_state",
+   "vwap": "above"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 1.088733,
+  "ranked_id": "A_Pmst_macd_combo_macd-bull_state_vwap-above_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_macd-bull_state_rsi-rsi40_vwap-above",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "macd": "bull_state",
+   "rsi": "rsi40",
+   "vwap": "above"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 1.088733,
+  "ranked_id": "A_Pmst_macd_combo_macd-bull_state_rsi-rsi40_vwap-above_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-reclaim",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "reclaim"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 0.974031,
+  "ranked_id": "A_Pmst_macd_vwap-reclaim_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_ema-ema200",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "ema": "ema200"
+  },
+  "indicator_mode": "INTRABAR",
+  "composite_score": 0.614485,
+  "ranked_id": "A_Pmst_macd_ema-ema200_filt"
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-slope_up",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "slope_up"
+  },
+  "indicator_mode": "CLOSED_BAR",
+  "composite_score": 1.217035,
+  "ranked_id": "A_Pmst_macd_vwap-slope_up_CLOSED_mode"
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_vwap-above_adx-adx_rising",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "above",
+   "adx": "adx_rising"
+  },
+  "indicator_mode": "CLOSED_BAR",
+  "composite_score": 1.160861,
+  "ranked_id": "A_Pmst_macd_combo_vwap-above_adx-adx_rising_CLOSED_mode"
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-reclaim",
+  "family": "A",
+  "permissions": [
+   "P_MST_UP",
+   "P_MACD_BULL"
+  ],
+  "trigger": "bst_flip",
+  "params": {},
+  "setup": {},
+  "filters": {
+   "vwap": "reclaim"
+  },
+  "indicator_mode": "CLOSED_BAR",
+  "composite_score": 0.790576,
+  "ranked_id": "A_Pmst_macd_vwap-reclaim_CLOSED_mode"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "config_id": "A_Pmst_macd_vwap-slope_up_CLOSED_mode",
+  "composite_score": 1.217035,
+  "net_pnl": 12.728,
+  "profit_factor": 1.7145,
+  "trades": 66
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_vwap-above_adx-adx_rising_CLOSED_mode",
+  "composite_score": 1.160861,
+  "net_pnl": 10.668,
+  "profit_factor": 1.8105,
+  "trades": 49
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-reclaim_CLOSED_mode",
+  "composite_score": 0.790576,
+  "net_pnl": 12.843,
+  "profit_factor": 1.5066,
+  "trades": 84
+ },
+ {
+  "config_id": "A_Pmst_macd_vwap-above_CLOSED_mode",
+  "composite_score": 0.696994,
+  "net_pnl": 12.194,
+  "profit_factor": 1.4675,
+  "trades": 84
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_macd-bull_state_vwap-above_CLOSED_mode",
+  "composite_score": 0.696994,
+  "net_pnl": 12.194,
+  "profit_factor": 1.4675,
+  "trades": 84
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_macd-bull_state_rsi-rsi40_vwap-above_CLOSED_mode",
+  "composite_score": 0.696994,
+  "net_pnl": 12.194,
+  "profit_factor": 1.4675,
+  "trades": 84
+ },
+ {
+  "config_id": "A_Pmst_macd_ema-ema200_CLOSED_mode",
+  "composite_score": 0.419123,
+  "net_pnl": 9.598,
+  "profit_factor": 1.3164,
+  "trades": 101
+ },
+ {
+  "config_id": "A_Pmst_macd_adx-adx25_CLOSED_mode",
+  "composite_score": -0.007555,
+  "net_pnl": -0.743,
+  "profit_factor": 0.9642,
+  "trades": 61
+ },
+ {
+  "config_id": "A_Pmst_macd_adx-adx20_CLOSED_mode",
+  "composite_score": -0.015554,
+  "net_pnl": -1.82,
+  "profit_factor": 0.9454,
+  "trades": 95
+ },
+ {
+  "config_id": "A_Pmst_macd_combo_rsi-rsi45_adx-adx_rising_CLOSED_mode",
+  "composite_score": -0.039825,
+  "net_pnl": -2.613,
+  "profit_factor": 0.9145,
+  "trades": 82
+ },
+ {
+  "config_id": "A_Pmst_macd_adx-adx_rising_CLOSED_mode",
+  "composite_score": -0.039825,
+  "net_pnl": -2.613,
+  "profit_factor": 0.9145,
+  "trades": 82
+ }
+]
