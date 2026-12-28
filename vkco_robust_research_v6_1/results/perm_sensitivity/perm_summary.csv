@@ -1,0 +1,6 @@
+﻿config,base_net,base_trades,reversed_net,reversed_trades,conservative_net,conservative_trades,rand_net_min,rand_net_median,rand_net_max,rand_pos_share,rand_trades_min,rand_trades_max,rand_entries_changed_max
+F4_n60_x1,2.7143,151,22.2315,145,22.2317,145,4.7327,20.4046,22.8819,1.0,145,150,56
+F5_a_x1,3.0861,37,-3.8536,108,0,0,-46.7543,-17.0616,-2.3447,0.0,89,100,94
+V3_baseline_imit_x1,-10.2051,137,-12.3794,133,-14.0504,132,-15.9554,-6.7486,-2.3853,0.0,129,136,70
+F3_macd_x1,-5.2024,51,8.7324,32,-4.577,49,1.9494,9.1995,17.5993,1.0,34,40,12
+F2_nomacd_x1,-2.2639,127,1.0279,123,-1.7607,123,-11.2856,-3.337,9.1297,0.4,121,127,76

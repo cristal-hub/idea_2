@@ -1,0 +1,10 @@
+2026-11-10 F1_a: ref_trades=7 sim_trades=7 mismatches=0
+2026-11-10 F4_n60_x1: ref_trades=5 sim_trades=5 mismatches=0
+2026-11-10 F5_a_x1: ref_trades=1 sim_trades=1 mismatches=0
+2026-10-28 F1_a: ref_trades=7 sim_trades=7 mismatches=0
+2026-10-28 F4_n60_x1: ref_trades=5 sim_trades=5 mismatches=0
+2026-10-28 F5_a_x1: ref_trades=1 sim_trades=1 mismatches=0
+2026-12-16 F1_a: ref_trades=6 sim_trades=6 mismatches=0
+2026-12-16 F4_n60_x1: ref_trades=1 sim_trades=1 mismatches=0
+2026-12-16 F5_a_x1: ref_trades=1 sim_trades=1 mismatches=0
+TOTAL MISMATCHES: 0

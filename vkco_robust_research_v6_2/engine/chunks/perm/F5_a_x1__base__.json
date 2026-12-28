@@ -1,0 +1,10 @@
+{
+ "config": "F5_a_x1",
+ "policy": "base",
+ "seed": "",
+ "trades": 37,
+ "net": 3.0861,
+ "pf": 1.0692,
+ "max_dd": 19.6918,
+ "trades_keys": 37
+}

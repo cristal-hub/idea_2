@@ -1,0 +1,2 @@
+checked 6 entries x 4 variants; mismatches: 0
+FAST REPLAY CERTIFICATION: PASS

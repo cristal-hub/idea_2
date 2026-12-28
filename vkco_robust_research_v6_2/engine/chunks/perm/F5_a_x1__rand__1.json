@@ -1,0 +1,12 @@
+{
+ "config": "F5_a_x1",
+ "policy": "rand",
+ "seed": "1",
+ "trades": 95,
+ "net": -2.3447,
+ "pf": 0.9788,
+ "max_dd": 49.1171,
+ "trades_keys": 95,
+ "entries_matching_base": 4,
+ "entries_changed": 91
+}

@@ -1,0 +1,659 @@
+{
+  "per_day": [
+    {
+      "day": "2026-08-24",
+      "batches": 37673,
+      "batches_with_same_ts_ticks": 8925,
+      "share_ambiguous": 0.2369,
+      "max_ticks_in_batch": 546,
+      "ticks": 77262
+    },
+    {
+      "day": "2026-08-25",
+      "batches": 29097,
+      "batches_with_same_ts_ticks": 6968,
+      "share_ambiguous": 0.2395,
+      "max_ticks_in_batch": 133,
+      "ticks": 56820
+    },
+    {
+      "day": "2026-08-26",
+      "batches": 52943,
+      "batches_with_same_ts_ticks": 6424,
+      "share_ambiguous": 0.1213,
+      "max_ticks_in_batch": 410,
+      "ticks": 79300
+    },
+    {
+      "day": "2026-08-27",
+      "batches": 29986,
+      "batches_with_same_ts_ticks": 5982,
+      "share_ambiguous": 0.1995,
+      "max_ticks_in_batch": 120,
+      "ticks": 54046
+    },
+    {
+      "day": "2026-08-28",
+      "batches": 22151,
+      "batches_with_same_ts_ticks": 4806,
+      "share_ambiguous": 0.217,
+      "max_ticks_in_batch": 130,
+      "ticks": 41360
+    },
+    {
+      "day": "2026-08-31",
+      "batches": 23089,
+      "batches_with_same_ts_ticks": 4763,
+      "share_ambiguous": 0.2063,
+      "max_ticks_in_batch": 163,
+      "ticks": 43494
+    },
+    {
+      "day": "2026-09-01",
+      "batches": 19389,
+      "batches_with_same_ts_ticks": 3843,
+      "share_ambiguous": 0.1982,
+      "max_ticks_in_batch": 139,
+      "ticks": 34305
+    },
+    {
+      "day": "2026-09-02",
+      "batches": 10230,
+      "batches_with_same_ts_ticks": 2075,
+      "share_ambiguous": 0.2028,
+      "max_ticks_in_batch": 93,
+      "ticks": 18123
+    },
+    {
+      "day": "2026-09-03",
+      "batches": 23156,
+      "batches_with_same_ts_ticks": 4938,
+      "share_ambiguous": 0.2132,
+      "max_ticks_in_batch": 162,
+      "ticks": 44527
+    },
+    {
+      "day": "2026-09-04",
+      "batches": 25434,
+      "batches_with_same_ts_ticks": 4886,
+      "share_ambiguous": 0.1921,
+      "max_ticks_in_batch": 127,
+      "ticks": 43792
+    },
+    {
+      "day": "2026-09-07",
+      "batches": 10160,
+      "batches_with_same_ts_ticks": 2331,
+      "share_ambiguous": 0.2294,
+      "max_ticks_in_batch": 158,
+      "ticks": 20056
+    },
+    {
+      "day": "2026-09-08",
+      "batches": 13324,
+      "batches_with_same_ts_ticks": 2508,
+      "share_ambiguous": 0.1882,
+      "max_ticks_in_batch": 183,
+      "ticks": 23798
+    },
+    {
+      "day": "2026-09-09",
+      "batches": 11957,
+      "batches_with_same_ts_ticks": 2168,
+      "share_ambiguous": 0.1813,
+      "max_ticks_in_batch": 138,
+      "ticks": 21615
+    },
+    {
+      "day": "2026-09-10",
+      "batches": 13076,
+      "batches_with_same_ts_ticks": 2999,
+      "share_ambiguous": 0.2294,
+      "max_ticks_in_batch": 194,
+      "ticks": 25089
+    },
+    {
+      "day": "2026-09-11",
+      "batches": 14916,
+      "batches_with_same_ts_ticks": 3689,
+      "share_ambiguous": 0.2473,
+      "max_ticks_in_batch": 197,
+      "ticks": 31433
+    },
+    {
+      "day": "2026-09-14",
+      "batches": 18042,
+      "batches_with_same_ts_ticks": 3744,
+      "share_ambiguous": 0.2075,
+      "max_ticks_in_batch": 166,
+      "ticks": 34771
+    },
+    {
+      "day": "2026-09-15",
+      "batches": 12786,
+      "batches_with_same_ts_ticks": 2317,
+      "share_ambiguous": 0.1812,
+      "max_ticks_in_batch": 95,
+      "ticks": 22173
+    },
+    {
+      "day": "2026-09-16",
+      "batches": 43725,
+      "batches_with_same_ts_ticks": 7859,
+      "share_ambiguous": 0.1797,
+      "max_ticks_in_batch": 255,
+      "ticks": 81202
+    },
+    {
+      "day": "2026-09-17",
+      "batches": 30291,
+      "batches_with_same_ts_ticks": 6239,
+      "share_ambiguous": 0.206,
+      "max_ticks_in_batch": 146,
+      "ticks": 57810
+    },
+    {
+      "day": "2026-09-18",
+      "batches": 14641,
+      "batches_with_same_ts_ticks": 3214,
+      "share_ambiguous": 0.2195,
+      "max_ticks_in_batch": 136,
+      "ticks": 27895
+    },
+    {
+      "day": "2026-09-21",
+      "batches": 15537,
+      "batches_with_same_ts_ticks": 2554,
+      "share_ambiguous": 0.1644,
+      "max_ticks_in_batch": 194,
+      "ticks": 27474
+    },
+    {
+      "day": "2026-09-22",
+      "batches": 14192,
+      "batches_with_same_ts_ticks": 3023,
+      "share_ambiguous": 0.213,
+      "max_ticks_in_batch": 167,
+      "ticks": 26406
+    },
+    {
+      "day": "2026-09-23",
+      "batches": 18279,
+      "batches_with_same_ts_ticks": 4426,
+      "share_ambiguous": 0.2421,
+      "max_ticks_in_batch": 152,
+      "ticks": 38331
+    },
+    {
+      "day": "2026-09-24",
+      "batches": 12264,
+      "batches_with_same_ts_ticks": 2348,
+      "share_ambiguous": 0.1915,
+      "max_ticks_in_batch": 103,
+      "ticks": 22089
+    },
+    {
+      "day": "2026-09-25",
+      "batches": 7150,
+      "batches_with_same_ts_ticks": 1740,
+      "share_ambiguous": 0.2434,
+      "max_ticks_in_batch": 119,
+      "ticks": 14007
+    },
+    {
+      "day": "2026-09-28",
+      "batches": 12207,
+      "batches_with_same_ts_ticks": 2132,
+      "share_ambiguous": 0.1747,
+      "max_ticks_in_batch": 112,
+      "ticks": 20700
+    },
+    {
+      "day": "2026-09-29",
+      "batches": 7411,
+      "batches_with_same_ts_ticks": 1705,
+      "share_ambiguous": 0.2301,
+      "max_ticks_in_batch": 192,
+      "ticks": 14038
+    },
+    {
+      "day": "2026-09-30",
+      "batches": 9281,
+      "batches_with_same_ts_ticks": 1397,
+      "share_ambiguous": 0.1505,
+      "max_ticks_in_batch": 238,
+      "ticks": 14253
+    },
+    {
+      "day": "2026-10-01",
+      "batches": 5390,
+      "batches_with_same_ts_ticks": 1028,
+      "share_ambiguous": 0.1907,
+      "max_ticks_in_batch": 95,
+      "ticks": 9116
+    },
+    {
+      "day": "2026-10-02",
+      "batches": 7603,
+      "batches_with_same_ts_ticks": 1305,
+      "share_ambiguous": 0.1716,
+      "max_ticks_in_batch": 107,
+      "ticks": 12374
+    },
+    {
+      "day": "2026-10-05",
+      "batches": 15077,
+      "batches_with_same_ts_ticks": 2415,
+      "share_ambiguous": 0.1602,
+      "max_ticks_in_batch": 171,
+      "ticks": 26029
+    },
+    {
+      "day": "2026-10-06",
+      "batches": 25620,
+      "batches_with_same_ts_ticks": 5840,
+      "share_ambiguous": 0.2279,
+      "max_ticks_in_batch": 207,
+      "ticks": 54602
+    },
+    {
+      "day": "2026-10-07",
+      "batches": 16763,
+      "batches_with_same_ts_ticks": 4297,
+      "share_ambiguous": 0.2563,
+      "max_ticks_in_batch": 192,
+      "ticks": 37859
+    },
+    {
+      "day": "2026-10-08",
+      "batches": 10759,
+      "batches_with_same_ts_ticks": 2524,
+      "share_ambiguous": 0.2346,
+      "max_ticks_in_batch": 247,
+      "ticks": 22140
+    },
+    {
+      "day": "2026-10-09",
+      "batches": 12788,
+      "batches_with_same_ts_ticks": 2928,
+      "share_ambiguous": 0.229,
+      "max_ticks_in_batch": 165,
+      "ticks": 26726
+    },
+    {
+      "day": "2026-10-12",
+      "batches": 76289,
+      "batches_with_same_ts_ticks": 9838,
+      "share_ambiguous": 0.129,
+      "max_ticks_in_batch": 309,
+      "ticks": 123157
+    },
+    {
+      "day": "2026-10-13",
+      "batches": 31807,
+      "batches_with_same_ts_ticks": 8280,
+      "share_ambiguous": 0.2603,
+      "max_ticks_in_batch": 241,
+      "ticks": 73277
+    },
+    {
+      "day": "2026-10-14",
+      "batches": 32330,
+      "batches_with_same_ts_ticks": 7048,
+      "share_ambiguous": 0.218,
+      "max_ticks_in_batch": 258,
+      "ticks": 64281
+    },
+    {
+      "day": "2026-10-15",
+      "batches": 22540,
+      "batches_with_same_ts_ticks": 4172,
+      "share_ambiguous": 0.1851,
+      "max_ticks_in_batch": 159,
+      "ticks": 40677
+    },
+    {
+      "day": "2026-10-16",
+      "batches": 19616,
+      "batches_with_same_ts_ticks": 4102,
+      "share_ambiguous": 0.2091,
+      "max_ticks_in_batch": 213,
+      "ticks": 38228
+    },
+    {
+      "day": "2026-10-19",
+      "batches": 26322,
+      "batches_with_same_ts_ticks": 5607,
+      "share_ambiguous": 0.213,
+      "max_ticks_in_batch": 334,
+      "ticks": 55533
+    },
+    {
+      "day": "2026-10-20",
+      "batches": 14414,
+      "batches_with_same_ts_ticks": 2984,
+      "share_ambiguous": 0.207,
+      "max_ticks_in_batch": 151,
+      "ticks": 26899
+    },
+    {
+      "day": "2026-10-21",
+      "batches": 16405,
+      "batches_with_same_ts_ticks": 2914,
+      "share_ambiguous": 0.1776,
+      "max_ticks_in_batch": 181,
+      "ticks": 29194
+    },
+    {
+      "day": "2026-10-22",
+      "batches": 14259,
+      "batches_with_same_ts_ticks": 3252,
+      "share_ambiguous": 0.2281,
+      "max_ticks_in_batch": 315,
+      "ticks": 29077
+    },
+    {
+      "day": "2026-10-23",
+      "batches": 12695,
+      "batches_with_same_ts_ticks": 3030,
+      "share_ambiguous": 0.2387,
+      "max_ticks_in_batch": 113,
+      "ticks": 25993
+    },
+    {
+      "day": "2026-10-26",
+      "batches": 13812,
+      "batches_with_same_ts_ticks": 2810,
+      "share_ambiguous": 0.2034,
+      "max_ticks_in_batch": 124,
+      "ticks": 27120
+    },
+    {
+      "day": "2026-10-27",
+      "batches": 53262,
+      "batches_with_same_ts_ticks": 10955,
+      "share_ambiguous": 0.2057,
+      "max_ticks_in_batch": 323,
+      "ticks": 108272
+    },
+    {
+      "day": "2026-10-28",
+      "batches": 45476,
+      "batches_with_same_ts_ticks": 10568,
+      "share_ambiguous": 0.2324,
+      "max_ticks_in_batch": 323,
+      "ticks": 99279
+    },
+    {
+      "day": "2026-10-29",
+      "batches": 18999,
+      "batches_with_same_ts_ticks": 4131,
+      "share_ambiguous": 0.2174,
+      "max_ticks_in_batch": 152,
+      "ticks": 38826
+    },
+    {
+      "day": "2026-10-30",
+      "batches": 116479,
+      "batches_with_same_ts_ticks": 22092,
+      "share_ambiguous": 0.1897,
+      "max_ticks_in_batch": 603,
+      "ticks": 232952
+    },
+    {
+      "day": "2026-11-02",
+      "batches": 346508,
+      "batches_with_same_ts_ticks": 77849,
+      "share_ambiguous": 0.2247,
+      "max_ticks_in_batch": 582,
+      "ticks": 751812
+    },
+    {
+      "day": "2026-11-03",
+      "batches": 216157,
+      "batches_with_same_ts_ticks": 49209,
+      "share_ambiguous": 0.2277,
+      "max_ticks_in_batch": 506,
+      "ticks": 450468
+    },
+    {
+      "day": "2026-11-05",
+      "batches": 274065,
+      "batches_with_same_ts_ticks": 59855,
+      "share_ambiguous": 0.2184,
+      "max_ticks_in_batch": 1292,
+      "ticks": 574824
+    },
+    {
+      "day": "2026-11-06",
+      "batches": 127689,
+      "batches_with_same_ts_ticks": 27556,
+      "share_ambiguous": 0.2158,
+      "max_ticks_in_batch": 380,
+      "ticks": 255070
+    },
+    {
+      "day": "2026-11-09",
+      "batches": 69324,
+      "batches_with_same_ts_ticks": 15407,
+      "share_ambiguous": 0.2222,
+      "max_ticks_in_batch": 298,
+      "ticks": 140462
+    },
+    {
+      "day": "2026-11-10",
+      "batches": 41726,
+      "batches_with_same_ts_ticks": 8888,
+      "share_ambiguous": 0.213,
+      "max_ticks_in_batch": 235,
+      "ticks": 83640
+    },
+    {
+      "day": "2026-11-11",
+      "batches": 81930,
+      "batches_with_same_ts_ticks": 17215,
+      "share_ambiguous": 0.2101,
+      "max_ticks_in_batch": 333,
+      "ticks": 161453
+    },
+    {
+      "day": "2026-11-12",
+      "batches": 90344,
+      "batches_with_same_ts_ticks": 16691,
+      "share_ambiguous": 0.1847,
+      "max_ticks_in_batch": 605,
+      "ticks": 170550
+    },
+    {
+      "day": "2026-11-13",
+      "batches": 55809,
+      "batches_with_same_ts_ticks": 9364,
+      "share_ambiguous": 0.1678,
+      "max_ticks_in_batch": 160,
+      "ticks": 100829
+    },
+    {
+      "day": "2026-11-16",
+      "batches": 32152,
+      "batches_with_same_ts_ticks": 6860,
+      "share_ambiguous": 0.2134,
+      "max_ticks_in_batch": 185,
+      "ticks": 63125
+    },
+    {
+      "day": "2026-11-17",
+      "batches": 22062,
+      "batches_with_same_ts_ticks": 4784,
+      "share_ambiguous": 0.2168,
+      "max_ticks_in_batch": 96,
+      "ticks": 40177
+    },
+    {
+      "day": "2026-11-18",
+      "batches": 17659,
+      "batches_with_same_ts_ticks": 3735,
+      "share_ambiguous": 0.2115,
+      "max_ticks_in_batch": 154,
+      "ticks": 34228
+    },
+    {
+      "day": "2026-11-19",
+      "batches": 38146,
+      "batches_with_same_ts_ticks": 7286,
+      "share_ambiguous": 0.191,
+      "max_ticks_in_batch": 224,
+      "ticks": 70214
+    },
+    {
+      "day": "2026-11-20",
+      "batches": 55688,
+      "batches_with_same_ts_ticks": 10778,
+      "share_ambiguous": 0.1935,
+      "max_ticks_in_batch": 278,
+      "ticks": 104972
+    },
+    {
+      "day": "2026-11-23",
+      "batches": 51707,
+      "batches_with_same_ts_ticks": 10963,
+      "share_ambiguous": 0.212,
+      "max_ticks_in_batch": 239,
+      "ticks": 106098
+    },
+    {
+      "day": "2026-11-24",
+      "batches": 36549,
+      "batches_with_same_ts_ticks": 7960,
+      "share_ambiguous": 0.2178,
+      "max_ticks_in_batch": 223,
+      "ticks": 73202
+    },
+    {
+      "day": "2026-11-25",
+      "batches": 44485,
+      "batches_with_same_ts_ticks": 10780,
+      "share_ambiguous": 0.2423,
+      "max_ticks_in_batch": 200,
+      "ticks": 95629
+    },
+    {
+      "day": "2026-11-26",
+      "batches": 20670,
+      "batches_with_same_ts_ticks": 5127,
+      "share_ambiguous": 0.248,
+      "max_ticks_in_batch": 156,
+      "ticks": 44187
+    },
+    {
+      "day": "2026-11-27",
+      "batches": 19265,
+      "batches_with_same_ts_ticks": 4630,
+      "share_ambiguous": 0.2403,
+      "max_ticks_in_batch": 145,
+      "ticks": 39924
+    },
+    {
+      "day": "2026-11-30",
+      "batches": 38624,
+      "batches_with_same_ts_ticks": 9137,
+      "share_ambiguous": 0.2366,
+      "max_ticks_in_batch": 192,
+      "ticks": 87700
+    },
+    {
+      "day": "2026-12-11",
+      "batches": 21693,
+      "batches_with_same_ts_ticks": 5606,
+      "share_ambiguous": 0.2584,
+      "max_ticks_in_batch": 180,
+      "ticks": 46689
+    },
+    {
+      "day": "2026-12-14",
+      "batches": 95937,
+      "batches_with_same_ts_ticks": 21490,
+      "share_ambiguous": 0.224,
+      "max_ticks_in_batch": 366,
+      "ticks": 202468
+    },
+    {
+      "day": "2026-12-15",
+      "batches": 38994,
+      "batches_with_same_ts_ticks": 9514,
+      "share_ambiguous": 0.244,
+      "max_ticks_in_batch": 250,
+      "ticks": 83449
+    },
+    {
+      "day": "2026-12-16",
+      "batches": 28031,
+      "batches_with_same_ts_ticks": 6837,
+      "share_ambiguous": 0.2439,
+      "max_ticks_in_batch": 404,
+      "ticks": 59534
+    },
+    {
+      "day": "2026-12-17",
+      "batches": 50826,
+      "batches_with_same_ts_ticks": 12773,
+      "share_ambiguous": 0.2513,
+      "max_ticks_in_batch": 394,
+      "ticks": 111344
+    },
+    {
+      "day": "2026-12-18",
+      "batches": 31992,
+      "batches_with_same_ts_ticks": 7934,
+      "share_ambiguous": 0.248,
+      "max_ticks_in_batch": 207,
+      "ticks": 66734
+    },
+    {
+      "day": "2026-12-21",
+      "batches": 41103,
+      "batches_with_same_ts_ticks": 8903,
+      "share_ambiguous": 0.2166,
+      "max_ticks_in_batch": 361,
+      "ticks": 84330
+    },
+    {
+      "day": "2026-12-22",
+      "batches": 24398,
+      "batches_with_same_ts_ticks": 6814,
+      "share_ambiguous": 0.2793,
+      "max_ticks_in_batch": 122,
+      "ticks": 52733
+    },
+    {
+      "day": "2026-12-23",
+      "batches": 19137,
+      "batches_with_same_ts_ticks": 4221,
+      "share_ambiguous": 0.2206,
+      "max_ticks_in_batch": 131,
+      "ticks": 36472
+    },
+    {
+      "day": "2026-12-24",
+      "batches": 11470,
+      "batches_with_same_ts_ticks": 3169,
+      "share_ambiguous": 0.2763,
+      "max_ticks_in_batch": 151,
+      "ticks": 24297
+    },
+    {
+      "day": "2026-12-25",
+      "batches": 15505,
+      "batches_with_same_ts_ticks": 4527,
+      "share_ambiguous": 0.292,
+      "max_ticks_in_batch": 137,
+      "ticks": 34183
+    }
+  ],
+  "summary": {
+    "days": 81,
+    "total_batches": 3220737,
+    "ambiguous_batches": 687985,
+    "ambiguous_share": 0.2136,
+    "note": "no sequence ID in the export; the batch CLOSE under the 'last' policy depends on row order; sensitivity is measured by the perm study (V6.1 completion + report)"
+  }
+}

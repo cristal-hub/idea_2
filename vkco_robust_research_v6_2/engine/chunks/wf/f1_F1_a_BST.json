@@ -1,0 +1,175 @@
+{
+ "fold": 1,
+ "family": "F1_a",
+ "stop": "BST",
+ "picked_variant": "X1",
+ "picked_params": "{}",
+ "val_net": 27.7921,
+ "val_trades": 41,
+ "val_days": "2026-10-27..2026-11-17",
+ "test_days": "2026-11-18..2026-12-21",
+ "per_cand": [
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.004, \"ts_step\": 0.01}",
+   "val_net": 1.5332,
+   "val_trades": 80
+  },
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.003, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.004, \"ts_step\": 0.01}",
+   "val_net": -9.854,
+   "val_trades": 88
+  },
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.007, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.004, \"ts_step\": 0.01}",
+   "val_net": 1.9829,
+   "val_trades": 80
+  },
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.002, \"ts_step\": 0.01}",
+   "val_net": -16.2358,
+   "val_trades": 82
+  },
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.006, \"ts_step\": 0.01}",
+   "val_net": 5.6513,
+   "val_trades": 78
+  },
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.004, \"ts_step\": 0.005}",
+   "val_net": 0.0792,
+   "val_trades": 81
+  },
+  {
+   "variant": "X0",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.004, \"ts_step\": 0.015}",
+   "val_net": -11.5751,
+   "val_trades": 79
+  },
+  {
+   "variant": "C1",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"off\": 0.004, \"ts_act\": 0.005}",
+   "val_net": -6.5426,
+   "val_trades": 82
+  },
+  {
+   "variant": "C1",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"off\": 0.003, \"ts_act\": 0.005}",
+   "val_net": -13.6876,
+   "val_trades": 82
+  },
+  {
+   "variant": "C1",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"off\": 0.005, \"ts_act\": 0.005}",
+   "val_net": -9.584,
+   "val_trades": 81
+  },
+  {
+   "variant": "C2",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"off\": 0.008, \"ts_act\": 0.005}",
+   "val_net": -9.5076,
+   "val_trades": 80
+  },
+  {
+   "variant": "C2",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"off\": 0.006, \"ts_act\": 0.005}",
+   "val_net": -5.3606,
+   "val_trades": 80
+  },
+  {
+   "variant": "C2",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"off\": 0.01, \"ts_act\": 0.005}",
+   "val_net": 0.6902,
+   "val_trades": 79
+  },
+  {
+   "variant": "A1",
+   "params": "{\"atr_mult\": 1.5, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -13.1879,
+   "val_trades": 82
+  },
+  {
+   "variant": "A1",
+   "params": "{\"atr_mult\": 1.0, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -14.7869,
+   "val_trades": 82
+  },
+  {
+   "variant": "A1",
+   "params": "{\"atr_mult\": 2.0, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -8.0351,
+   "val_trades": 81
+  },
+  {
+   "variant": "A2",
+   "params": "{\"atr_mult\": 2.0, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -8.0351,
+   "val_trades": 81
+  },
+  {
+   "variant": "A2",
+   "params": "{\"atr_mult\": 1.5, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -13.1879,
+   "val_trades": 82
+  },
+  {
+   "variant": "A2",
+   "params": "{\"atr_mult\": 2.5, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -10.6333,
+   "val_trades": 81
+  },
+  {
+   "variant": "A3",
+   "params": "{\"atr_mult\": 2.5, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -10.6333,
+   "val_trades": 81
+  },
+  {
+   "variant": "A3",
+   "params": "{\"atr_mult\": 2.0, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -8.0351,
+   "val_trades": 81
+  },
+  {
+   "variant": "A3",
+   "params": "{\"atr_mult\": 3.0, \"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005}",
+   "val_net": -11.6825,
+   "val_trades": 81
+  },
+  {
+   "variant": "S1",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"swing_bars\": 5, \"swing_buf\": 0.001}",
+   "val_net": -3.3384,
+   "val_trades": 81
+  },
+  {
+   "variant": "S1",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"swing_bars\": 3, \"swing_buf\": 0.001}",
+   "val_net": -3.3384,
+   "val_trades": 81
+  },
+  {
+   "variant": "S1",
+   "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"swing_bars\": 8, \"swing_buf\": 0.001}",
+   "val_net": -3.3384,
+   "val_trades": 81
+  },
+  {
+   "variant": "X1",
+   "params": "{}",
+   "val_net": 27.7921,
+   "val_trades": 41
+  }
+ ],
+ "test_trades": 50,
+ "test_net": -26.1523,
+ "test_pf": "0.578",
+ "test_max_dd": 42.4496,
+ "test_expectancy": -0.52305,
+ "test_net_after_costs": -26.1523
+}

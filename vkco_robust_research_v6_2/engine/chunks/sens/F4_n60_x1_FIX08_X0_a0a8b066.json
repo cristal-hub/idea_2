@@ -1,0 +1,11 @@
+{
+ "family": "F4_n60_x1",
+ "stop": "FIX08",
+ "variant": "X0",
+ "params": "{\"be_act\": 0.005, \"be_level\": 0.0014, \"ts_act\": 0.005, \"ts_off\": 0.004, \"ts_step\": 0.01}",
+ "trades": 0,
+ "net_pnl": null,
+ "max_dd": null,
+ "winrate": null,
+ "pf_str": null
+}

@@ -1,0 +1,25 @@
+﻿family,stop,variant,params,trades,net_pnl,max_dd,winrate,pf_str,is_central
+F1_a,BST,X0,"{""be_act"": 0.003, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,no
+F1_a,BST,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.006, ""ts_step"": 0.01}",0,,,,,no
+F1_a,BST,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,yes
+F1_a,BST,X0,"{""be_act"": 0.007, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,no
+F1_a,BST,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.002, ""ts_step"": 0.01}",0,,,,,no
+F1_a,BST,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.005}",0,,,,,no
+F1_a,BST,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.015}",0,,,,,no
+F4_n60_x1,BST_ATR,X1,{},0,,,,,yes
+F4_n60_x1,BST,X1,{},0,,,,,yes
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.002, ""ts_step"": 0.01}",0,,,,,no
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,yes
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.015}",0,,,,,no
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.007, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,no
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.005}",0,,,,,no
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.006, ""ts_step"": 0.01}",0,,,,,no
+F4_n60_x1,FIX08,X0,"{""be_act"": 0.003, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,no
+F5_a_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,yes
+F5_a_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.005}",0,,,,,no
+F5_a_x1,FIX08,X0,"{""be_act"": 0.003, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,no
+F5_a_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.015}",0,,,,,no
+F5_a_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.006, ""ts_step"": 0.01}",0,,,,,no
+F5_a_x1,FIX08,X0,"{""be_act"": 0.007, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.004, ""ts_step"": 0.01}",0,,,,,no
+F5_a_x1,FIX08,X0,"{""be_act"": 0.005, ""be_level"": 0.0014, ""ts_act"": 0.005, ""ts_off"": 0.002, ""ts_step"": 0.01}",0,,,,,no
+F5_a_x1,FIX08,X1,{},0,,,,,yes

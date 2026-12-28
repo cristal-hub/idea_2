@@ -1,0 +1,3 @@
+F5_a_x1 base: saved(trades=37, net=3.0861, dd=19.6918) vs fast(trades=37, net=3.0861, dd=19.6918) -> IDENTICAL
+F5_a_x1 rand7: saved(trades=98, net=-14.8814, dd=41.9153) vs fast(trades=98, net=-14.8814, dd=41.9153) -> IDENTICAL
+PERM EQUIVALENCE: PASS

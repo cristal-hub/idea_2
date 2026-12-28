@@ -1,0 +1,12 @@
+{
+ "config": "F3_macd_x1",
+ "policy": "conservative",
+ "seed": "",
+ "trades": 49,
+ "net": -4.577,
+ "pf": 0.9116,
+ "max_dd": 38.7745,
+ "trades_keys": 49,
+ "entries_matching_base": 43,
+ "entries_changed": 6
+}

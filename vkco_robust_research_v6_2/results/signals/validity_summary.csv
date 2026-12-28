@@ -1,0 +1,10 @@
+﻿family,stop_policy,signals,valid_entries,rejected_invalid_stop
+F1_a,BST,658,658,0
+F1_a,BST_ATR,658,658,0
+F1_a,FIX08,658,658,0
+F4_n60_x1,BST,2131,2130,1
+F4_n60_x1,BST_ATR,2131,2131,0
+F4_n60_x1,FIX08,2131,2131,0
+F5_a_x1,BST,60,60,0
+F5_a_x1,BST_ATR,60,60,0
+F5_a_x1,FIX08,60,60,0

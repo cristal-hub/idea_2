@@ -1,0 +1,12 @@
+{
+ "config": "F5_a_x1",
+ "policy": "reversed",
+ "seed": "",
+ "trades": 108,
+ "net": -3.8536,
+ "pf": 0.9684,
+ "max_dd": 23.8108,
+ "trades_keys": 108,
+ "entries_matching_base": 1,
+ "entries_changed": 107
+}

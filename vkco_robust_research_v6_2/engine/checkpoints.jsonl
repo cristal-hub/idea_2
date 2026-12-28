@@ -1,0 +1,281 @@
+{"ts": "2026-12-28T14:47:51.725918+00:00", "stage": "perm", "unit": "F5_a_x1/base/", "status": "done", "trades": 37, "net": 3.0861, "max_dd": 19.6918}
+{"ts": "2026-12-28T14:48:00.483792+00:00", "stage": "perm", "unit": "F4_n60_x1/base/", "status": "done", "trades": 151, "net": 2.7143, "max_dd": 61.2324}
+{"ts": "2026-12-28T14:48:33.082718+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/base/", "status": "done", "trades": 137, "net": -10.2051, "max_dd": 46.5267}
+{"ts": "2026-12-28T14:48:33.512986+00:00", "stage": "perm", "unit": "F3_macd_x1/base/", "status": "done", "trades": 51, "net": -5.2024, "max_dd": 38.9248}
+{"ts": "2026-12-28T14:49:14.492842+00:00", "stage": "perm", "unit": "F2_nomacd_x1/base/", "status": "done", "trades": 127, "net": -2.2639, "max_dd": 43.8112}
+{"ts": "2026-12-28T14:49:17.891295+00:00", "stage": "perm", "unit": "F4_n60_x1/reversed/", "status": "done", "trades": 145, "net": 22.2315, "max_dd": 44.2594}
+{"ts": "2026-12-28T14:49:58.950539+00:00", "stage": "perm", "unit": "F4_n60_x1/conservative/", "status": "done", "trades": 145, "net": 22.2317, "max_dd": 44.2592}
+{"ts": "2026-12-28T14:50:05.520237+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/1", "status": "done", "trades": 145, "net": 22.8819, "max_dd": 44.1594}
+{"ts": "2026-12-28T14:50:46.376482+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/2", "status": "done", "trades": 146, "net": 13.8833, "max_dd": 53.4581}
+{"ts": "2026-12-28T14:50:52.709887+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/3", "status": "done", "trades": 146, "net": 15.5345, "max_dd": 51.5565}
+{"ts": "2026-12-28T14:51:33.681533+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/4", "status": "done", "trades": 150, "net": 4.7327, "max_dd": 59.8813}
+{"ts": "2026-12-28T14:51:39.831441+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/5", "status": "done", "trades": 146, "net": 15.6345, "max_dd": 51.6567}
+{"ts": "2026-12-28T14:52:21.086781+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/6", "status": "done", "trades": 146, "net": 12.6331, "max_dd": 54.1583}
+{"ts": "2026-12-28T14:52:27.033000+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/7", "status": "done", "trades": 145, "net": 22.3814, "max_dd": 44.3091}
+{"ts": "2026-12-28T14:53:08.819196+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/8", "status": "done", "trades": 145, "net": 22.8318, "max_dd": 44.3594}
+{"ts": "2026-12-28T14:53:14.330262+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/9", "status": "done", "trades": 145, "net": 22.681, "max_dd": 44.36}
+{"ts": "2026-12-28T14:53:56.379626+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/10", "status": "done", "trades": 145, "net": 22.731, "max_dd": 44.0596}
+{"ts": "2026-12-28T14:54:01.734204+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/11", "status": "done", "trades": 146, "net": 20.4046, "max_dd": 44.0591}
+{"ts": "2026-12-28T14:54:43.506012+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/12", "status": "done", "trades": 145, "net": 22.8319, "max_dd": 44.059}
+{"ts": "2026-12-28T14:54:49.018959+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/13", "status": "done", "trades": 145, "net": 22.482, "max_dd": 44.2591}
+{"ts": "2026-12-28T14:55:30.829093+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/14", "status": "done", "trades": 146, "net": 20.3047, "max_dd": 44.3091}
+{"ts": "2026-12-28T14:56:34.504635+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/16", "status": "done", "trades": 146, "net": 14.7843, "max_dd": 52.157}
+{"ts": "2026-12-28T14:56:34.793094+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/15", "status": "done", "trades": 146, "net": 20.5548, "max_dd": 44.359}
+{"ts": "2026-12-28T14:57:22.083686+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/17", "status": "done", "trades": 146, "net": 13.7828, "max_dd": 53.6083}
+{"ts": "2026-12-28T14:57:22.383436+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/18", "status": "done", "trades": 145, "net": 22.4824, "max_dd": 44.209}
+{"ts": "2026-12-28T14:58:08.992697+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/19", "status": "done", "trades": 148, "net": 16.809, "max_dd": 50.0323}
+{"ts": "2026-12-28T14:58:09.999316+00:00", "stage": "perm", "unit": "F4_n60_x1/rand/20", "status": "done", "trades": 148, "net": 16.9088, "max_dd": 50.2323}
+{"ts": "2026-12-28T14:58:41.131852+00:00", "stage": "perm", "unit": "F5_a_x1/conservative/", "status": "done", "trades": 0, "net": 0, "max_dd": 0.0}
+{"ts": "2026-12-28T14:58:47.624011+00:00", "stage": "perm", "unit": "F5_a_x1/reversed/", "status": "done", "trades": 108, "net": -3.8536, "max_dd": 23.8108}
+{"ts": "2026-12-28T14:59:22.194941+00:00", "stage": "perm", "unit": "F5_a_x1/rand/1", "status": "done", "trades": 95, "net": -2.3447, "max_dd": 49.1171}
+{"ts": "2026-12-28T14:59:28.140161+00:00", "stage": "perm", "unit": "F5_a_x1/rand/2", "status": "done", "trades": 99, "net": -46.7543, "max_dd": 50.3242}
+{"ts": "2026-12-28T15:00:02.984379+00:00", "stage": "perm", "unit": "F5_a_x1/rand/3", "status": "done", "trades": 90, "net": -5.5488, "max_dd": 25.8735}
+{"ts": "2026-12-28T15:00:08.398929+00:00", "stage": "perm", "unit": "F5_a_x1/rand/4", "status": "done", "trades": 96, "net": -17.0616, "max_dd": 32.1583}
+{"ts": "2026-12-28T15:00:43.090121+00:00", "stage": "perm", "unit": "F5_a_x1/rand/5", "status": "done", "trades": 93, "net": -24.1853, "max_dd": 43.6145}
+{"ts": "2026-12-28T15:00:49.184056+00:00", "stage": "perm", "unit": "F5_a_x1/rand/6", "status": "done", "trades": 93, "net": -11.2168, "max_dd": 35.669}
+{"ts": "2026-12-28T15:01:23.309448+00:00", "stage": "perm", "unit": "F5_a_x1/rand/7", "status": "done", "trades": 98, "net": -14.8814, "max_dd": 41.9153}
+{"ts": "2026-12-28T15:01:29.135718+00:00", "stage": "perm", "unit": "F5_a_x1/rand/8", "status": "done", "trades": 94, "net": -32.6499, "max_dd": 40.9525}
+{"ts": "2026-12-28T15:02:04.002455+00:00", "stage": "perm", "unit": "F5_a_x1/rand/9", "status": "done", "trades": 94, "net": -6.5946, "max_dd": 45.7422}
+{"ts": "2026-12-28T15:02:09.812730+00:00", "stage": "perm", "unit": "F5_a_x1/rand/10", "status": "done", "trades": 94, "net": -6.2735, "max_dd": 30.1367}
+{"ts": "2026-12-28T15:02:43.900730+00:00", "stage": "perm", "unit": "F5_a_x1/rand/11", "status": "done", "trades": 97, "net": -29.8456, "max_dd": 44.0246}
+{"ts": "2026-12-28T15:02:50.337582+00:00", "stage": "perm", "unit": "F5_a_x1/rand/12", "status": "done", "trades": 94, "net": -23.8306, "max_dd": 37.4912}
+{"ts": "2026-12-28T15:03:24.075991+00:00", "stage": "perm", "unit": "F5_a_x1/rand/13", "status": "done", "trades": 90, "net": -5.185, "max_dd": 37.207}
+{"ts": "2026-12-28T15:03:31.234392+00:00", "stage": "perm", "unit": "F5_a_x1/rand/14", "status": "done", "trades": 89, "net": -23.0801, "max_dd": 33.6381}
+{"ts": "2026-12-28T15:04:04.443203+00:00", "stage": "perm", "unit": "F5_a_x1/rand/15", "status": "done", "trades": 89, "net": -7.9546, "max_dd": 28.5436}
+{"ts": "2026-12-28T15:04:11.307140+00:00", "stage": "perm", "unit": "F5_a_x1/rand/16", "status": "done", "trades": 96, "net": -27.5273, "max_dd": 49.2822}
+{"ts": "2026-12-28T15:04:44.125170+00:00", "stage": "perm", "unit": "F5_a_x1/rand/17", "status": "done", "trades": 92, "net": -25.7038, "max_dd": 40.1659}
+{"ts": "2026-12-28T15:04:51.876582+00:00", "stage": "perm", "unit": "F5_a_x1/rand/18", "status": "done", "trades": 100, "net": -31.9784, "max_dd": 43.8262}
+{"ts": "2026-12-28T15:05:24.684850+00:00", "stage": "perm", "unit": "F5_a_x1/rand/19", "status": "done", "trades": 92, "net": -14.7729, "max_dd": 29.7222}
+{"ts": "2026-12-28T15:05:32.021715+00:00", "stage": "perm", "unit": "F5_a_x1/rand/20", "status": "done", "trades": 92, "net": -18.0094, "max_dd": 36.421}
+{"ts": "2026-12-28T15:06:04.830969+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/reversed/", "status": "done", "trades": 133, "net": -12.3794, "max_dd": 50.1082}
+{"ts": "2026-12-28T15:06:13.493710+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/conservative/", "status": "done", "trades": 132, "net": -14.0504, "max_dd": 50.6084}
+{"ts": "2026-12-28T15:06:47.904851+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/1", "status": "done", "trades": 129, "net": -4.6777, "max_dd": 47.8693}
+{"ts": "2026-12-28T15:06:57.299619+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/2", "status": "done", "trades": 132, "net": -6.2854, "max_dd": 47.7254}
+{"ts": "2026-12-28T15:07:31.611964+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/3", "status": "done", "trades": 132, "net": -4.3564, "max_dd": 44.0314}
+{"ts": "2026-12-28T15:07:40.339236+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/4", "status": "done", "trades": 135, "net": -12.4986, "max_dd": 49.7306}
+{"ts": "2026-12-28T15:08:14.894705+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/5", "status": "done", "trades": 133, "net": -8.7786, "max_dd": 47.8754}
+{"ts": "2026-12-28T15:08:24.032151+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/6", "status": "done", "trades": 136, "net": -13.6586, "max_dd": 52.705}
+{"ts": "2026-12-28T15:08:58.434775+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/7", "status": "done", "trades": 131, "net": -11.501, "max_dd": 48.2198}
+{"ts": "2026-12-28T15:09:07.099347+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/8", "status": "done", "trades": 133, "net": -14.2078, "max_dd": 53.3606}
+{"ts": "2026-12-28T15:09:41.843628+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/9", "status": "done", "trades": 132, "net": -5.4234, "max_dd": 48.0697}
+{"ts": "2026-12-28T15:09:50.714552+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/10", "status": "done", "trades": 133, "net": -9.7232, "max_dd": 48.1441}
+{"ts": "2026-12-28T15:10:25.300453+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/11", "status": "done", "trades": 132, "net": -6.7268, "max_dd": 50.4916}
+{"ts": "2026-12-28T15:10:34.000210+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/12", "status": "done", "trades": 131, "net": -2.3853, "max_dd": 46.0591}
+{"ts": "2026-12-28T15:11:08.530350+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/13", "status": "done", "trades": 132, "net": -6.7486, "max_dd": 46.3321}
+{"ts": "2026-12-28T15:11:17.439073+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/14", "status": "done", "trades": 132, "net": -4.7477, "max_dd": 43.2812}
+{"ts": "2026-12-28T15:11:51.944660+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/15", "status": "done", "trades": 130, "net": -4.5774, "max_dd": 45.8148}
+{"ts": "2026-12-28T15:12:00.808374+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/16", "status": "done", "trades": 131, "net": -6.1959, "max_dd": 46.4336}
+{"ts": "2026-12-28T15:12:35.284915+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/17", "status": "done", "trades": 135, "net": -15.9554, "max_dd": 53.1015}
+{"ts": "2026-12-28T15:12:44.026428+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/18", "status": "done", "trades": 133, "net": -8.8667, "max_dd": 50.5035}
+{"ts": "2026-12-28T15:13:18.291507+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/19", "status": "done", "trades": 131, "net": -12.877, "max_dd": 50.4758}
+{"ts": "2026-12-28T15:13:27.727429+00:00", "stage": "perm", "unit": "V3_baseline_imit_x1/rand/20", "status": "done", "trades": 134, "net": -12.1165, "max_dd": 48.1761}
+{"ts": "2026-12-28T15:13:50.720126+00:00", "stage": "perm", "unit": "F3_macd_x1/reversed/", "status": "done", "trades": 32, "net": 8.7324, "max_dd": 24.7414}
+{"ts": "2026-12-28T15:14:00.519114+00:00", "stage": "perm", "unit": "F3_macd_x1/conservative/", "status": "done", "trades": 49, "net": -4.577, "max_dd": 38.7745}
+{"ts": "2026-12-28T15:14:26.317175+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/1", "status": "done", "trades": 38, "net": 5.8429, "max_dd": 28.4758}
+{"ts": "2026-12-28T15:14:35.506114+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/2", "status": "done", "trades": 37, "net": 16.1392, "max_dd": 19.2841}
+{"ts": "2026-12-28T15:15:01.645005+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/3", "status": "done", "trades": 39, "net": 5.1867, "max_dd": 30.2367}
+{"ts": "2026-12-28T15:15:10.438204+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/4", "status": "done", "trades": 36, "net": 1.9494, "max_dd": 30.309}
+{"ts": "2026-12-28T15:15:37.302268+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/5", "status": "done", "trades": 39, "net": 4.441, "max_dd": 27.2083}
+{"ts": "2026-12-28T15:15:45.044061+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/6", "status": "done", "trades": 39, "net": 2.2312, "max_dd": 29.3513}
+{"ts": "2026-12-28T15:16:12.981706+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/7", "status": "done", "trades": 35, "net": 12.9515, "max_dd": 18.6111}
+{"ts": "2026-12-28T15:16:19.932751+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/8", "status": "done", "trades": 40, "net": 4.2301, "max_dd": 29.7983}
+{"ts": "2026-12-28T15:16:48.450399+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/9", "status": "done", "trades": 35, "net": 8.1028, "max_dd": 24.1472}
+{"ts": "2026-12-28T15:16:54.750215+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/10", "status": "done", "trades": 37, "net": 14.1779, "max_dd": 22.9734}
+{"ts": "2026-12-28T15:17:24.285800+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/11", "status": "done", "trades": 36, "net": 8.4529, "max_dd": 25.2003}
+{"ts": "2026-12-28T15:17:29.583995+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/12", "status": "done", "trades": 37, "net": 14.8399, "max_dd": 21.2921}
+{"ts": "2026-12-28T15:17:59.517148+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/13", "status": "done", "trades": 34, "net": 9.1995, "max_dd": 23.2923}
+{"ts": "2026-12-28T15:18:04.526863+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/14", "status": "done", "trades": 39, "net": 8.1764, "max_dd": 27.8006}
+{"ts": "2026-12-28T15:18:34.911592+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/15", "status": "done", "trades": 36, "net": 13.5812, "max_dd": 23.3013}
+{"ts": "2026-12-28T15:18:39.432745+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/16", "status": "done", "trades": 39, "net": 8.9016, "max_dd": 25.288}
+{"ts": "2026-12-28T15:19:10.227962+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/17", "status": "done", "trades": 34, "net": 16.9067, "max_dd": 21.4303}
+{"ts": "2026-12-28T15:19:14.400432+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/18", "status": "done", "trades": 37, "net": 17.5993, "max_dd": 15.6981}
+{"ts": "2026-12-28T15:19:45.899578+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/19", "status": "done", "trades": 37, "net": 9.9361, "max_dd": 25.2283}
+{"ts": "2026-12-28T15:19:49.350102+00:00", "stage": "perm", "unit": "F3_macd_x1/rand/20", "status": "done", "trades": 39, "net": 11.112, "max_dd": 25.8063}
+{"ts": "2026-12-28T15:20:26.981182+00:00", "stage": "perm", "unit": "F2_nomacd_x1/reversed/", "status": "done", "trades": 123, "net": 1.0279, "max_dd": 47.4461}
+{"ts": "2026-12-28T15:20:29.735219+00:00", "stage": "perm", "unit": "F2_nomacd_x1/conservative/", "status": "done", "trades": 123, "net": -1.7607, "max_dd": 47.8964}
+{"ts": "2026-12-28T15:21:10.849566+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/1", "status": "done", "trades": 121, "net": 4.3746, "max_dd": 47.4201}
+{"ts": "2026-12-28T15:21:12.219485+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/2", "status": "done", "trades": 126, "net": -6.6603, "max_dd": 47.3768}
+{"ts": "2026-12-28T15:21:54.989656+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/4", "status": "done", "trades": 126, "net": -2.5093, "max_dd": 48.7912}
+{"ts": "2026-12-28T15:21:56.137139+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/3", "status": "done", "trades": 123, "net": 7.762, "max_dd": 41.3162}
+{"ts": "2026-12-28T15:22:37.499409+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/5", "status": "done", "trades": 125, "net": 1.0236, "max_dd": 47.5267}
+{"ts": "2026-12-28T15:22:41.111939+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/6", "status": "done", "trades": 126, "net": -3.9, "max_dd": 50.0895}
+{"ts": "2026-12-28T15:23:20.479880+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/7", "status": "done", "trades": 122, "net": -3.8597, "max_dd": 45.5144}
+{"ts": "2026-12-28T15:23:24.825386+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/8", "status": "done", "trades": 125, "net": -8.3581, "max_dd": 53.0616}
+{"ts": "2026-12-28T15:24:03.626851+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/9", "status": "done", "trades": 123, "net": -3.5633, "max_dd": 47.6207}
+{"ts": "2026-12-28T15:24:08.521096+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/10", "status": "done", "trades": 124, "net": 2.0166, "max_dd": 43.7848}
+{"ts": "2026-12-28T15:24:46.537373+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/11", "status": "done", "trades": 124, "net": 0.4235, "max_dd": 47.8261}
+{"ts": "2026-12-28T15:24:52.488187+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/12", "status": "done", "trades": 122, "net": 9.1297, "max_dd": 43.447}
+{"ts": "2026-12-28T15:25:29.349997+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/13", "status": "done", "trades": 126, "net": -7.2735, "max_dd": 47.5879}
+{"ts": "2026-12-28T15:25:36.627664+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/14", "status": "done", "trades": 124, "net": 5.4549, "max_dd": 42.782}
+{"ts": "2026-12-28T15:26:12.751424+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/15", "status": "done", "trades": 122, "net": 1.572, "max_dd": 45.4161}
+{"ts": "2026-12-28T15:26:19.988664+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/16", "status": "done", "trades": 123, "net": -3.337, "max_dd": 44.2189}
+{"ts": "2026-12-28T15:26:55.920747+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/17", "status": "done", "trades": 127, "net": -11.2856, "max_dd": 52.153}
+{"ts": "2026-12-28T15:27:03.408063+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/18", "status": "done", "trades": 124, "net": -5.0187, "max_dd": 47.8413}
+{"ts": "2026-12-28T15:27:38.624559+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/19", "status": "done", "trades": 124, "net": -8.0943, "max_dd": 49.4063}
+{"ts": "2026-12-28T15:27:45.014991+00:00", "stage": "perm", "unit": "F2_nomacd_x1/rand/20", "status": "done", "trades": 126, "net": -5.7793, "max_dd": 47.6775}
+{"ts": "2026-12-28T15:31:13.445945+00:00", "stage": "wf", "unit": "fold0/F1_a/BST", "status": "done", "pick": "X1", "val_net": 4.1725, "test_net": 27.8105}
+{"ts": "2026-12-28T15:32:39.008718+00:00", "stage": "wf", "unit": "fold0/F1_a/BST_ATR", "status": "done", "pick": "X1", "val_net": 3.1171, "test_net": 25.5827}
+{"ts": "2026-12-28T15:34:04.715792+00:00", "stage": "wf", "unit": "fold0/F1_a/FIX08", "status": "done", "pick": "X1", "val_net": 11.4453, "test_net": 22.0553}
+{"ts": "2026-12-28T15:35:43.334064+00:00", "stage": "wf", "unit": "fold0/F4_n60_x1/BST", "status": "done", "pick": "X1", "val_net": 5.8604, "test_net": 53.6312}
+{"ts": "2026-12-28T15:37:24.871858+00:00", "stage": "wf", "unit": "fold0/F4_n60_x1/BST_ATR", "status": "done", "pick": "X1", "val_net": 10.6123, "test_net": 58.204}
+{"ts": "2026-12-28T15:39:01.992490+00:00", "stage": "wf", "unit": "fold0/F4_n60_x1/FIX08", "status": "done", "pick": "X1", "val_net": -1.8136, "test_net": 22.4001}
+{"ts": "2026-12-28T15:40:16.044491+00:00", "stage": "wf", "unit": "fold0/F5_a_x1/BST", "status": "done", "pick": "X0", "val_net": -2.0737, "test_net": -7.9002}
+{"ts": "2026-12-28T15:41:30.816294+00:00", "stage": "wf", "unit": "fold0/F5_a_x1/BST_ATR", "status": "done", "pick": "X0", "val_net": -1.1743, "test_net": -1.8543}
+{"ts": "2026-12-28T15:42:46.923528+00:00", "stage": "wf", "unit": "fold0/F5_a_x1/FIX08", "status": "done", "pick": "A1", "val_net": 2.4232, "test_net": -8.5996}
+{"ts": "2026-12-28T15:46:45.620410+00:00", "stage": "wf", "unit": "fold1/F1_a/BST", "status": "done", "pick": "X1", "val_net": 27.7921, "test_net": -26.1523}
+{"ts": "2026-12-28T15:50:45.954484+00:00", "stage": "wf", "unit": "fold1/F1_a/BST_ATR", "status": "done", "pick": "X1", "val_net": 25.7641, "test_net": -25.0239}
+{"ts": "2026-12-28T15:54:45.783047+00:00", "stage": "wf", "unit": "fold1/F1_a/FIX08", "status": "done", "pick": "X1", "val_net": 20.9468, "test_net": -30.6121}
+{"ts": "2026-12-28T15:59:48.830246+00:00", "stage": "wf", "unit": "fold1/F4_n60_x1/BST", "status": "done", "pick": "X1", "val_net": 51.4219, "test_net": -19.6917}
+{"ts": "2026-12-28T16:05:06.990893+00:00", "stage": "wf", "unit": "fold1/F4_n60_x1/BST_ATR", "status": "done", "pick": "X1", "val_net": 55.9948, "test_net": -13.9556}
+{"ts": "2026-12-28T16:09:37.478352+00:00", "stage": "wf", "unit": "fold1/F4_n60_x1/FIX08", "status": "done", "pick": "X1", "val_net": 20.1908, "test_net": -18.9196}
+{"ts": "2026-12-28T16:13:20.161941+00:00", "stage": "wf", "unit": "fold1/F5_a_x1/BST", "status": "done", "pick": "X0", "val_net": -7.9002, "test_net": -7.9625}
+{"ts": "2026-12-28T16:17:06.680484+00:00", "stage": "wf", "unit": "fold1/F5_a_x1/BST_ATR", "status": "done", "pick": "X1", "val_net": 0.4887, "test_net": -11.8381}
+{"ts": "2026-12-28T16:20:57.855797+00:00", "stage": "wf", "unit": "fold1/F5_a_x1/FIX08", "status": "done", "pick": "X1", "val_net": 5.2392, "test_net": 6.3166}
+{"ts": "2026-12-28T16:22:48.773862+00:00", "stage": "wf", "unit": "fold2/F1_a/BST", "status": "done", "pick": "X1", "val_net": -21.6034, "test_net": -7.0213}
+{"ts": "2026-12-28T16:24:41.881476+00:00", "stage": "wf", "unit": "fold2/F1_a/BST_ATR", "status": "done", "pick": "X1", "val_net": -19.5756, "test_net": -6.5532}
+{"ts": "2026-12-28T16:26:35.522469+00:00", "stage": "wf", "unit": "fold2/F1_a/FIX08", "status": "done", "pick": "X1", "val_net": -24.5154, "test_net": -5.925}
+{"ts": "2026-12-28T16:28:37.447122+00:00", "stage": "wf", "unit": "fold2/F4_n60_x1/BST", "status": "done", "pick": "X1", "val_net": -18.2172, "test_net": 3.2806}
+{"ts": "2026-12-28T16:30:43.448822+00:00", "stage": "wf", "unit": "fold2/F4_n60_x1/BST_ATR", "status": "done", "pick": "X1", "val_net": -12.4811, "test_net": 7.3357}
+{"ts": "2026-12-28T16:32:45.043015+00:00", "stage": "wf", "unit": "fold2/F4_n60_x1/FIX08", "status": "done", "pick": "X1", "val_net": -14.2994, "test_net": 1.0475}
+{"ts": "2026-12-28T16:34:24.428202+00:00", "stage": "wf", "unit": "fold2/F5_a_x1/BST", "status": "done", "pick": "X0", "val_net": -7.9625, "test_net": -1.0361}
+{"ts": "2026-12-28T16:36:04.345282+00:00", "stage": "wf", "unit": "fold2/F5_a_x1/BST_ATR", "status": "done", "pick": "C1", "val_net": -3.7911, "test_net": -1.4858}
+{"ts": "2026-12-28T16:37:47.774816+00:00", "stage": "wf", "unit": "fold2/F5_a_x1/FIX08", "status": "done", "pick": "X1", "val_net": 6.3166, "test_net": -4.6835}
+{"ts": "2026-12-28T16:38:35.548827+00:00", "stage": "freeze", "unit": "F1_a", "status": "done", "entries": 266}
+{"ts": "2026-12-28T16:39:23.807393+00:00", "stage": "freeze", "unit": "F4_n60_x1", "status": "done", "entries": 151}
+{"ts": "2026-12-28T16:40:11.611622+00:00", "stage": "freeze", "unit": "F5_a_x1", "status": "done", "entries": 37}
+{"ts": "2026-12-28T16:40:16.440291+00:00", "stage": "stopstudy", "unit": "bst", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:22.145430+00:00", "stage": "stopstudy", "unit": "bst_atr", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:26.528963+00:00", "stage": "stopstudy", "unit": "fix08", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:30.099935+00:00", "stage": "trail", "unit": "X0", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:32.945192+00:00", "stage": "trail", "unit": "C1", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:36.552044+00:00", "stage": "trail", "unit": "C2", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:39.444326+00:00", "stage": "trail", "unit": "A1", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:42.494263+00:00", "stage": "trail", "unit": "A2", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:45.817053+00:00", "stage": "trail", "unit": "A3", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:49.486249+00:00", "stage": "trail", "unit": "S1", "status": "done", "rows": 454}
+{"ts": "2026-12-28T16:40:56.676622+00:00", "stage": "seq", "unit": "2026-10-05", "status": "done", "rows": 64}
+{"ts": "2026-12-28T16:40:59.895754+00:00", "stage": "seq", "unit": "2026-10-06", "status": "done", "rows": 103}
+{"ts": "2026-12-28T16:41:04.776430+00:00", "stage": "seq", "unit": "2026-10-07", "status": "done", "rows": 84}
+{"ts": "2026-12-28T16:41:05.646773+00:00", "stage": "seq", "unit": "2026-10-08", "status": "done", "rows": 70}
+{"ts": "2026-12-28T16:41:11.192396+00:00", "stage": "seq", "unit": "2026-10-09", "status": "done", "rows": 77}
+{"ts": "2026-12-28T16:41:24.414671+00:00", "stage": "seq", "unit": "2026-10-13", "status": "done", "rows": 113}
+{"ts": "2026-12-28T16:41:30.287857+00:00", "stage": "seq", "unit": "2026-10-12", "status": "done", "rows": 131}
+{"ts": "2026-12-28T16:41:36.693675+00:00", "stage": "seq", "unit": "2026-10-14", "status": "done", "rows": 93}
+{"ts": "2026-12-28T16:41:39.488039+00:00", "stage": "seq", "unit": "2026-10-15", "status": "done", "rows": 63}
+{"ts": "2026-12-28T16:41:45.025622+00:00", "stage": "seq", "unit": "2026-10-16", "status": "done", "rows": 101}
+{"ts": "2026-12-28T16:41:50.339322+00:00", "stage": "seq", "unit": "2026-10-19", "status": "done", "rows": 72}
+{"ts": "2026-12-28T16:41:51.952351+00:00", "stage": "seq", "unit": "2026-10-20", "status": "done", "rows": 92}
+{"ts": "2026-12-28T16:41:57.693014+00:00", "stage": "seq", "unit": "2026-10-21", "status": "done", "rows": 77}
+{"ts": "2026-12-28T16:41:58.909141+00:00", "stage": "seq", "unit": "2026-10-22", "status": "done", "rows": 84}
+{"ts": "2026-12-28T16:42:04.217807+00:00", "stage": "seq", "unit": "2026-10-23", "status": "done", "rows": 88}
+{"ts": "2026-12-28T16:42:05.690147+00:00", "stage": "seq", "unit": "2026-10-26", "status": "done", "rows": 49}
+{"ts": "2026-12-28T16:42:22.887529+00:00", "stage": "seq", "unit": "2026-10-28", "status": "done", "rows": 97}
+{"ts": "2026-12-28T16:42:23.496697+00:00", "stage": "seq", "unit": "2026-10-27", "status": "done", "rows": 121}
+{"ts": "2026-12-28T16:42:31.382313+00:00", "stage": "seq", "unit": "2026-10-29", "status": "done", "rows": 89}
+{"ts": "2026-12-28T16:43:01.788222+00:00", "stage": "seq", "unit": "2026-10-30", "status": "done", "rows": 182}
+{"ts": "2026-12-28T16:44:09.600081+00:00", "stage": "seq", "unit": "2026-11-03", "status": "done", "rows": 143}
+{"ts": "2026-12-28T16:44:23.937791+00:00", "stage": "seq", "unit": "2026-11-02", "status": "done", "rows": 168}
+{"ts": "2026-12-28T16:45:06.192570+00:00", "stage": "seq", "unit": "2026-11-06", "status": "done", "rows": 124}
+{"ts": "2026-12-28T16:45:30.610433+00:00", "stage": "seq", "unit": "2026-11-09", "status": "done", "rows": 105}
+{"ts": "2026-12-28T16:45:36.015567+00:00", "stage": "seq", "unit": "2026-11-05", "status": "done", "rows": 134}
+{"ts": "2026-12-28T16:45:46.235298+00:00", "stage": "seq", "unit": "2026-11-10", "status": "done", "rows": 107}
+{"ts": "2026-12-28T16:46:03.604338+00:00", "stage": "seq", "unit": "2026-11-11", "status": "done", "rows": 114}
+{"ts": "2026-12-28T16:46:17.298504+00:00", "stage": "seq", "unit": "2026-11-12", "status": "done", "rows": 117}
+{"ts": "2026-12-28T16:46:22.635731+00:00", "stage": "seq", "unit": "2026-11-13", "status": "done", "rows": 70}
+{"ts": "2026-12-28T16:46:29.715708+00:00", "stage": "seq", "unit": "2026-11-16", "status": "done", "rows": 99}
+{"ts": "2026-12-28T16:46:31.829276+00:00", "stage": "seq", "unit": "2026-11-17", "status": "done", "rows": 73}
+{"ts": "2026-12-28T16:46:37.722782+00:00", "stage": "seq", "unit": "2026-11-18", "status": "done", "rows": 67}
+{"ts": "2026-12-28T16:46:45.614334+00:00", "stage": "seq", "unit": "2026-11-19", "status": "done", "rows": 82}
+{"ts": "2026-12-28T16:46:56.713448+00:00", "stage": "seq", "unit": "2026-11-20", "status": "done", "rows": 72}
+{"ts": "2026-12-28T16:47:04.705348+00:00", "stage": "seq", "unit": "2026-11-23", "status": "done", "rows": 107}
+{"ts": "2026-12-28T16:47:10.276869+00:00", "stage": "seq", "unit": "2026-11-24", "status": "done", "rows": 87}
+{"ts": "2026-12-28T16:47:19.284772+00:00", "stage": "seq", "unit": "2026-11-26", "status": "done", "rows": 70}
+{"ts": "2026-12-28T16:47:21.246746+00:00", "stage": "seq", "unit": "2026-11-25", "status": "done", "rows": 90}
+{"ts": "2026-12-28T16:47:27.919375+00:00", "stage": "seq", "unit": "2026-11-27", "status": "done", "rows": 56}
+{"ts": "2026-12-28T16:47:36.377027+00:00", "stage": "seq", "unit": "2026-11-30", "status": "done", "rows": 127}
+{"ts": "2026-12-28T16:47:37.303596+00:00", "stage": "seq", "unit": "2026-12-11", "status": "done", "rows": 105}
+{"ts": "2026-12-28T16:47:52.120605+00:00", "stage": "seq", "unit": "2026-12-15", "status": "done", "rows": 91}
+{"ts": "2026-12-28T16:48:03.606737+00:00", "stage": "seq", "unit": "2026-12-16", "status": "done", "rows": 89}
+{"ts": "2026-12-28T16:48:09.586392+00:00", "stage": "seq", "unit": "2026-12-14", "status": "done", "rows": 128}
+{"ts": "2026-12-28T16:48:22.179257+00:00", "stage": "seq", "unit": "2026-12-18", "status": "done", "rows": 102}
+{"ts": "2026-12-28T16:48:22.224053+00:00", "stage": "seq", "unit": "2026-12-17", "status": "done", "rows": 88}
+{"ts": "2026-12-28T16:48:32.433340+00:00", "stage": "seq", "unit": "2026-12-22", "status": "done", "rows": 98}
+{"ts": "2026-12-28T16:48:37.492879+00:00", "stage": "seq", "unit": "2026-12-21", "status": "done", "rows": 89}
+{"ts": "2026-12-28T16:48:40.816662+00:00", "stage": "seq", "unit": "2026-12-23", "status": "done", "rows": 85}
+{"ts": "2026-12-28T16:48:43.530419+00:00", "stage": "seq", "unit": "2026-12-24", "status": "done", "rows": 54}
+{"ts": "2026-12-28T16:48:47.061001+00:00", "stage": "seq", "unit": "2026-12-25", "status": "done", "rows": 30}
+{"ts": "2026-12-28T16:48:47.622564+00:00", "stage": "moves", "unit": "all", "status": "done", "entries": 454}
+{"ts": "2026-12-28T16:49:23.482182+00:00", "stage": "fastcsv", "unit": "analytics", "status": "done"}
+{"ts": "2026-12-28T16:49:25.443325+00:00", "stage": "fastcsv", "unit": "audit", "status": "done"}
+{"ts": "2026-12-28T16:49:26.609603+00:00", "stage": "fastcsv", "unit": "conc", "status": "done"}
+{"ts": "2026-12-28T16:49:28.069527+00:00", "stage": "fastcsv", "unit": "regime", "status": "done"}
+{"ts": "2026-12-28T16:49:28.278952+00:00", "stage": "costanalytic", "unit": "all", "status": "done", "rows": 72}
+{"ts": "2026-12-28T16:50:10.390285+00:00", "stage": "costexact", "unit": "F1_a/BST/X0/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:50:13.734401+00:00", "stage": "costexact", "unit": "F1_a/BST/X0/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:50:53.888728+00:00", "stage": "costexact", "unit": "F1_a/BST/X0/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T16:51:11.838886+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST/X1/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:51:51.751628+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST/X1/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:52:10.487315+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST/X1/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T16:52:39.110149+00:00", "stage": "costexact", "unit": "F4_n60_x1/FIX08/X0/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:52:58.514201+00:00", "stage": "costexact", "unit": "F4_n60_x1/FIX08/X0/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:58:38.559346+00:00", "stage": "costanalytic", "unit": "all", "status": "done", "rows": 72}
+{"ts": "2026-12-28T16:59:21.893703+00:00", "stage": "costexact", "unit": "F1_a/BST/X0/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T16:59:22.086771+00:00", "stage": "costexact", "unit": "F1_a/BST/X0/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:00:05.437714+00:00", "stage": "costexact", "unit": "F1_a/BST/X0/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:00:20.440100+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST/X1/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:01:03.710068+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST/X1/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:01:18.797326+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST/X1/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:02:03.008050+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST_ATR/X1/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:02:17.192181+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST_ATR/X1/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:03:02.524944+00:00", "stage": "costexact", "unit": "F4_n60_x1/BST_ATR/X1/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:03:04.798306+00:00", "stage": "costexact", "unit": "F4_n60_x1/FIX08/X0/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:03:50.112921+00:00", "stage": "costexact", "unit": "F4_n60_x1/FIX08/X0/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:03:52.990688+00:00", "stage": "costexact", "unit": "F4_n60_x1/FIX08/X0/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:04:29.279123+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/A1/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:04:32.140539+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/A1/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:05:08.344911+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/A1/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:05:11.942334+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/A2/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:05:47.712871+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/A2/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:05:51.681702+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/A2/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:06:27.501635+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/S1/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:06:31.312156+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/S1/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:07:07.022181+00:00", "stage": "costexact", "unit": "F5_a_x1/BST_ATR/S1/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:07:11.827370+00:00", "stage": "costexact", "unit": "F5_a_x1/FIX08/X0/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:07:47.051885+00:00", "stage": "costexact", "unit": "F5_a_x1/FIX08/X0/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:07:52.015095+00:00", "stage": "costexact", "unit": "F5_a_x1/FIX08/X0/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:08:30.800951+00:00", "stage": "costexact", "unit": "F5_a_x1/FIX08/X1/x0.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:08:35.734506+00:00", "stage": "costexact", "unit": "F5_a_x1/FIX08/X1/x1.5", "status": "done", "net": null}
+{"ts": "2026-12-28T17:09:04.162202+00:00", "stage": "costexact", "unit": "F5_a_x1/FIX08/X1/x2", "status": "done", "net": null}
+{"ts": "2026-12-28T17:09:47.883310+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X1_4ab80d11", "status": "done", "net": null}
+{"ts": "2026-12-28T17:10:02.336135+00:00", "stage": "sens", "unit": "F4_n60_x1_BST_ATR_X1_7589bf12", "status": "done", "net": null}
+{"ts": "2026-12-28T17:10:45.941876+00:00", "stage": "sens", "unit": "F1_a_BST_X0_87de34d3", "status": "done", "net": null}
+{"ts": "2026-12-28T17:10:45.982067+00:00", "stage": "sens", "unit": "F4_n60_x1_BST_X1_0586794a", "status": "done", "net": null}
+{"ts": "2026-12-28T17:11:28.046414+00:00", "stage": "sens", "unit": "F1_a_BST_X0_000cffce", "status": "done", "net": null}
+{"ts": "2026-12-28T17:11:29.119768+00:00", "stage": "sens", "unit": "F1_a_BST_X0_a775e12d", "status": "done", "net": null}
+{"ts": "2026-12-28T17:12:10.033631+00:00", "stage": "sens", "unit": "F1_a_BST_X0_d26b7a57", "status": "done", "net": null}
+{"ts": "2026-12-28T17:12:13.014462+00:00", "stage": "sens", "unit": "F1_a_BST_X0_78a0677f", "status": "done", "net": null}
+{"ts": "2026-12-28T17:12:52.699985+00:00", "stage": "sens", "unit": "F1_a_BST_X0_f2f3c167", "status": "done", "net": null}
+{"ts": "2026-12-28T17:12:56.737033+00:00", "stage": "sens", "unit": "F1_a_BST_X0_f79631fa", "status": "done", "net": null}
+{"ts": "2026-12-28T17:13:41.494875+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_a0a8b066", "status": "done", "net": null}
+{"ts": "2026-12-28T17:13:42.543292+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_fd77d70a", "status": "done", "net": null}
+{"ts": "2026-12-28T17:14:28.582242+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_1f1e7bdb", "status": "done", "net": null}
+{"ts": "2026-12-28T17:14:29.514550+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_ca869a14", "status": "done", "net": null}
+{"ts": "2026-12-28T17:15:15.629896+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_e7ed1019", "status": "done", "net": null}
+{"ts": "2026-12-28T17:15:16.777247+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_ddd38f8d", "status": "done", "net": null}
+{"ts": "2026-12-28T17:15:57.838174+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_11a6b5e6", "status": "done", "net": null}
+{"ts": "2026-12-28T17:16:02.828877+00:00", "stage": "sens", "unit": "F4_n60_x1_FIX08_X0_bdcbf589", "status": "done", "net": null}
+{"ts": "2026-12-28T17:16:37.828736+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_90dc9558", "status": "done", "net": null}
+{"ts": "2026-12-28T17:16:42.397646+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_d6699765", "status": "done", "net": null}
+{"ts": "2026-12-28T17:17:18.435228+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_ff84ce46", "status": "done", "net": null}
+{"ts": "2026-12-28T17:17:22.304301+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_d646b582", "status": "done", "net": null}
+{"ts": "2026-12-28T17:17:58.842933+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_1f64be45", "status": "done", "net": null}
+{"ts": "2026-12-28T17:18:01.650066+00:00", "stage": "sens", "unit": "F5_a_x1_FIX08_X0_c9e65905", "status": "done", "net": null}
+{"ts": "2026-12-28T17:30:13.299854+00:00", "stage": "charts", "unit": "details F1_a", "status": "done"}
+{"ts": "2026-12-28T17:30:59.456174+00:00", "stage": "charts", "unit": "details F4_n60_x1", "status": "done"}
+{"ts": "2026-12-28T17:31:06.586900+00:00", "stage": "charts", "unit": "details F5_a_x1", "status": "done"}
+{"ts": "2026-12-28T17:31:39.952806+00:00", "stage": "verify", "unit": "perm", "status": "done", "trades": 151, "net": 2.7143, "pf": 1.0131, "max_dd": 61.2324}
+{"ts": "2026-12-28T17:32:27.100475+00:00", "stage": "verify", "unit": "freeze_F1_a", "status": "done", "entries": 266}
+{"ts": "2026-12-28T17:33:14.759941+00:00", "stage": "verify", "unit": "freeze_F4_n60_x1", "status": "done", "entries": 151}
+{"ts": "2026-12-28T17:34:02.173659+00:00", "stage": "verify", "unit": "freeze_F5_a_x1", "status": "done", "entries": 37}
+{"ts": "2026-12-28T17:34:03.400203+00:00", "stage": "reports", "unit": "v61", "status": "done"}
+{"ts": "2026-12-28T17:34:06.731397+00:00", "stage": "reports", "unit": "final", "status": "done"}

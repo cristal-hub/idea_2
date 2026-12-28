@@ -1,0 +1,12 @@
+{
+ "config": "F4_n60_x1",
+ "policy": "reversed",
+ "seed": "",
+ "trades": 145,
+ "net": 22.2315,
+ "pf": 1.119,
+ "max_dd": 44.2594,
+ "trades_keys": 145,
+ "entries_matching_base": 76,
+ "entries_changed": 69
+}

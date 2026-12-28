@@ -1,0 +1,12 @@
+{
+ "config": "F5_a_x1",
+ "policy": "conservative",
+ "seed": "",
+ "trades": 0,
+ "net": 0,
+ "pf": null,
+ "max_dd": 0.0,
+ "trades_keys": 0,
+ "entries_matching_base": 0,
+ "entries_changed": 0
+}

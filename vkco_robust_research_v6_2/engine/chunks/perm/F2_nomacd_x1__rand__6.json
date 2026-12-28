@@ -1,0 +1,12 @@
+{
+ "config": "F2_nomacd_x1",
+ "policy": "rand",
+ "seed": "6",
+ "trades": 126,
+ "net": -3.9,
+ "pf": 0.9735,
+ "max_dd": 50.0895,
+ "trades_keys": 126,
+ "entries_matching_base": 58,
+ "entries_changed": 68
+}

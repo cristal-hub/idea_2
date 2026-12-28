@@ -1,0 +1,12 @@
+{
+ "config": "F4_n60_x1",
+ "policy": "rand",
+ "seed": "1",
+ "trades": 145,
+ "net": 22.8819,
+ "pf": 1.1225,
+ "max_dd": 44.1594,
+ "trades_keys": 145,
+ "entries_matching_base": 100,
+ "entries_changed": 45
+}

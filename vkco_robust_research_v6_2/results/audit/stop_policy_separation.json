@@ -1,0 +1,22 @@
+{
+  "policy_separation": [
+    {
+      "family": "F1_a",
+      "signals": 658,
+      "bst_equals_fix08": 0,
+      "note": "0 expected on VKCO price levels (BST line != fixed 0.8% grid stop)"
+    },
+    {
+      "family": "F4_n60_x1",
+      "signals": 2131,
+      "bst_equals_fix08": 0,
+      "note": "0 expected on VKCO price levels (BST line != fixed 0.8% grid stop)"
+    },
+    {
+      "family": "F5_a_x1",
+      "signals": 60,
+      "bst_equals_fix08": 0,
+      "note": "0 expected on VKCO price levels (BST line != fixed 0.8% grid stop)"
+    }
+  ]
+}

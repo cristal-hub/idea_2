@@ -1,0 +1,10 @@
+2026-11-10 F2_nomacd_x1: ref=3 mine=3 mism=0 -> OK
+2026-11-10 F3_macd_x1: ref=0 mine=0 mism=0 -> OK
+2026-11-10 V3_baseline_imit_x1: ref=5 mine=5 mism=0 -> OK
+2026-10-28 F2_nomacd_x1: ref=3 mine=3 mism=0 -> OK
+2026-10-28 F3_macd_x1: ref=0 mine=0 mism=0 -> OK
+2026-10-28 V3_baseline_imit_x1: ref=5 mine=5 mism=0 -> OK
+2026-12-16 F2_nomacd_x1: ref=1 mine=1 mism=0 -> OK
+2026-12-16 F3_macd_x1: ref=1 mine=1 mism=0 -> OK
+2026-12-16 V3_baseline_imit_x1: ref=1 mine=1 mism=0 -> OK
+TOTAL FAIL: 0

@@ -1,0 +1,11 @@
+{
+ "family": "F4_n60_x1",
+ "stop": "BST_ATR",
+ "variant": "X1",
+ "params": "{}",
+ "trades": 0,
+ "net_pnl": null,
+ "max_dd": null,
+ "winrate": null,
+ "pf_str": null
+}

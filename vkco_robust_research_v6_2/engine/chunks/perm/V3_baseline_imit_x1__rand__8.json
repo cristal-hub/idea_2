@@ -1,0 +1,12 @@
+{
+ "config": "V3_baseline_imit_x1",
+ "policy": "rand",
+ "seed": "8",
+ "trades": 133,
+ "net": -14.2078,
+ "pf": 0.9147,
+ "max_dd": 53.3606,
+ "trades_keys": 133,
+ "entries_matching_base": 70,
+ "entries_changed": 63
+}

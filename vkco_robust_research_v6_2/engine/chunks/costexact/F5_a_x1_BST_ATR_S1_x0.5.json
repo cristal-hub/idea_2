@@ -1,0 +1,11 @@
+{
+ "family": "F5_a_x1",
+ "stop": "BST_ATR",
+ "variant": "S1",
+ "mult": 0.5,
+ "trades": 0,
+ "net_pnl": null,
+ "pf_str": null,
+ "max_dd": null,
+ "winrate": null
+}

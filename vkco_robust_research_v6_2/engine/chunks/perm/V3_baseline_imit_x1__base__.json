@@ -1,0 +1,10 @@
+{
+ "config": "V3_baseline_imit_x1",
+ "policy": "base",
+ "seed": "",
+ "trades": 137,
+ "net": -10.2051,
+ "pf": 0.9395,
+ "max_dd": 46.5267,
+ "trades_keys": 137
+}

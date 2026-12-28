@@ -1,0 +1,35 @@
+{
+  "code_version": "333db4232d11d6fd60d378ddcef243cc345f94ac",
+  "v61_commit_expected": "333db4232d11d6fd60d378ddcef243cc345f94ac",
+  "run_date_utc": "2026-12-28T17:34:04.926174+00:00",
+  "trading_days": 81,
+  "date_range": "2026-08-24..2026-12-25",
+  "ticks_total": 6468577,
+  "signals_frozen": {
+    "F1_a": 658,
+    "F4_n60_x1": 2131,
+    "F5_a_x1": 60
+  },
+  "modeB_configs": 72,
+  "modeB_trades_total": 22170,
+  "input_checksums": {
+    "cfg/exit_variants.json": "c2f5a77520fe8002d9598581e61179592a036298e9c7323ca8318d7b870a96b4",
+    "cfg/research_config.json": "3a52b4c7f8312b53d6644a31247a194fc77a0f315aea41f86729f10fa4306849",
+    "engine/cert_smoke.py": "1daee563ac4502e5ca73c5f8cbb365219e7bec97cded5d43bb4d543e0b99c09e",
+    "engine/convert_npz.py": "bcc038247ce9cfdadd8b849c349e4acf229272635bd9002a271feac3d7b06d80",
+    "engine/data_io.py": "4eabea283522cd67f8ecbb0493c86742bb7d2f210e2f25411e37fe8ee85eaa5a",
+    "engine/exit_manager.py": "4f47320714a6c0a91177656355b5ccff11a467bffccd811c13bd57c053cdca33",
+    "engine/metrics.py": "4666532d5ead043761627236e7aa11c0aee446aedee2c4aa9990f41098d1bc9d",
+    "engine/run_remaining.py": "46f77df46e6706eca02e3a75809a1603dc4d0d4a5b3ea684b8adcd4afe438fe5",
+    "engine/sim.py": "d10e15680d15c84e6344cdd935864d8f1a6ea75b840e2b22b6e281f30642224b",
+    "engine/stages_analytics.py": "1415c51eeb413ce3e9c6799f5e179bfe64fe335ce0b7bf745ce63fbd2354f783",
+    "engine/stages_audit.py": "5a94391f9efc169351c917f4afd6d6d1ec771b34d2a4551e080c67e61ea24269",
+    "engine/stages_charts.py": "ea405bff02220223dd9a1d16ffcb4a6cf7eb2da4d06a9101527b1d3759588c00",
+    "engine/stages_core.py": "98c6d6288fbd68ce81f44c19a050ddb3c5846a361419f05c8083b7cf4831a7be",
+    "engine/stages_report.py": "b28d673e37520fc273bee13d953da23e601fc63765f56bc7744bf5d405ffaa95",
+    "engine/stages_robust.py": "6a72f92ddf405c3b6df76c0555ad13611e9b5e95338e0960df4e6ce0289d9a5a",
+    "engine/stages_x1_supplement.py": "0256577f91985abb63e1dcb0801e72fb102a029e2baef4a9706c1383a6a9fe01",
+    "engine/studies.py": "a58a15d34fec474a4a32f3d62fadb8dab31fa99d5f4fcf4daf710f1b0b44bb9d",
+    "tests/test_v62.py": "4e49a0df43805a1a4be23ada0efe7ecb748c6e8a8ea92f63243c034b1b6215f6"
+  }
+}

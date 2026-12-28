@@ -1,0 +1,11 @@
+{
+ "family": "F5_a_x1",
+ "stop": "FIX08",
+ "variant": "X0",
+ "mult": 2.0,
+ "trades": 0,
+ "net_pnl": null,
+ "pf_str": null,
+ "max_dd": null,
+ "winrate": null
+}
