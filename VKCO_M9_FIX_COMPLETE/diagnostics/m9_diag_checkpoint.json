@@ -1,6 +1,0 @@
-{
-  "stage": "done_m9_fix_verified",
-  "last_ts": "2026-12-09T20:49:56.661449+00:00",
-  "updated": "2026-12-27T12:53:39.503552+03:00",
-  "note": "diagnostic + fix + 9 tests + control reproduction (Dec 8-9) completed"
-}

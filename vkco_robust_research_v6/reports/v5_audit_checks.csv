@@ -1,6 +1,0 @@
-﻿check,day,base_trades,alt_trades,identical,note,rows_differing
-batch_order_sensitivity_reverse,2026-12-08,5,5,False,V5 uses last tape price of batch; intrabatch order is NOT guaranteed by the export; differences quantify the ambiguity,4
-batch_order_sensitivity_minfirst,2026-12-08,5,5,False,V5 uses last tape price of batch; intrabatch order is NOT guaranteed by the export; differences quantify the ambiguity,1
-batch_order_sensitivity_maxfirst,2026-12-08,5,5,False,V5 uses last tape price of batch; intrabatch order is NOT guaranteed by the export; differences quantify the ambiguity,3
-flip_vs_trigger_consistency,,,,,8/10 manual entries have BST flip in ±90s window; variant A triggered for 4/10 because A additionally requires MST UP and MACD bull at the flip instant. Both statements are correct; the difference is the stricter A definition.,
-v5_tests_reference,,,,,"29 V5 tests passed (stop never decreases, stop tested before update, no retroactive stop, PnL math, reproducibility).",

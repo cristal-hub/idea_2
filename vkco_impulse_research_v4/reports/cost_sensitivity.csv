@@ -1,6 +1,0 @@
-﻿config_id,sample,net_base,net_costs_125pct,net_costs_150pct,delta_125,delta_150,trades_base,pf_base,pf_125,pf_150
-A_Pmst_macd_adx-adx_rising_filt_oos,oos,-24.047,-26.43,-29.012,-2.383,-4.965,38,0.015,0.0098,0.0038
-A_Pmst_macd_combo_vwap-above_adx-adx_rising_filt_oos,oos,-17.342,-18.712,-20.082,-1.37,-2.74,20,0.0031,0.0,0.0
-A_Pmst_macd_vwap-above_filt_oos,oos,-19.162,-21.048,-23.033,-1.886,-3.871,29,0.1243,0.1056,0.0922
-F_nolow_brk_adx-adx25_filt_oos,oos,-7.153,-8.336,-9.419,-1.183,-2.266,18,0.2708,0.217,0.1873
-V3_baseline,oos,-10.411,-11.552,-12.942,-1.141,-2.531,18,0.2188,0.1956,0.17
