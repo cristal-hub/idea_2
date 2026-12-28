@@ -1,0 +1,11 @@
+﻿candidate,variant,segment,net_total,trades
+F4_n60_x1,V6_SAVED,val,44.0703,135
+F4_n60_x1,V6_SAVED,test,27.5366,106
+F4_n60_x1,ORIGINAL,val,44.0703,135
+F4_n60_x1,ORIGINAL,test,27.5366,106
+F4_n60_x1,X1_ONLY,val,39.6749,115
+F4_n60_x1,X1_ONLY,test,25.6347,90
+F4_n60_x1,OTHER_ONLY,val,39.0651,82
+F4_n60_x1,OTHER_ONLY,test,37.2201,67
+F4_n60_x1,ALL,val,4.0778,140
+F4_n60_x1,ALL,test,4.528,108

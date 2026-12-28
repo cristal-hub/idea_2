@@ -1,0 +1,354 @@
+=== ORIGINAL queue ===
+queued 1785 (config,day) tasks for ORIGINAL
+=== ORIGINAL workers ===
+[ORIGINAL w1] 25/892 done, 30s, eta 1036s
+[ORIGINAL w0] 25/893 done, 35s, eta 1217s
+[ORIGINAL w0] 50/893 done, 64s, eta 1079s
+[ORIGINAL w1] 50/892 done, 65s, eta 1087s
+[ORIGINAL w1] 75/892 done, 96s, eta 1046s
+[ORIGINAL w0] 75/893 done, 98s, eta 1074s
+[ORIGINAL w0] 100/893 done, 128s, eta 1013s
+[ORIGINAL w1] 100/892 done, 131s, eta 1035s
+[ORIGINAL w1] 125/892 done, 165s, eta 1014s
+[ORIGINAL w0] 125/893 done, 165s, eta 1016s
+[ORIGINAL w0] 150/893 done, 195s, eta 965s
+[ORIGINAL w1] 150/892 done, 200s, eta 990s
+[ORIGINAL w0] 175/893 done, 229s, eta 940s
+[ORIGINAL w1] 175/892 done, 230s, eta 941s
+[ORIGINAL w0] 200/893 done, 259s, eta 896s
+[ORIGINAL w1] 200/892 done, 262s, eta 907s
+[ORIGINAL w0] 225/893 done, 292s, eta 868s
+[ORIGINAL w1] 225/892 done, 293s, eta 868s
+[ORIGINAL w0] 250/893 done, 321s, eta 826s
+[ORIGINAL w1] 250/892 done, 325s, eta 834s
+[ORIGINAL w1] 275/892 done, 354s, eta 795s
+[ORIGINAL w0] 275/893 done, 355s, eta 797s
+[ORIGINAL w0] 300/893 done, 383s, eta 757s
+[ORIGINAL w1] 300/892 done, 389s, eta 767s
+[ORIGINAL w0] 325/893 done, 417s, eta 729s
+[ORIGINAL w1] 325/892 done, 417s, eta 728s
+[ORIGINAL w0] 350/893 done, 446s, eta 693s
+[ORIGINAL w1] 350/892 done, 451s, eta 699s
+[ORIGINAL w1] 375/892 done, 480s, eta 661s
+[ORIGINAL w0] 375/893 done, 481s, eta 664s
+[ORIGINAL w0] 400/893 done, 509s, eta 628s
+[ORIGINAL w1] 400/892 done, 514s, eta 632s
+[ORIGINAL w0] 425/893 done, 540s, eta 594s
+[ORIGINAL w1] 425/892 done, 542s, eta 596s
+[ORIGINAL w0] 450/893 done, 569s, eta 561s
+[ORIGINAL w1] 450/892 done, 577s, eta 567s
+[ORIGINAL w0] 475/893 done, 597s, eta 525s
+[ORIGINAL w1] 475/892 done, 606s, eta 532s
+[ORIGINAL w0] 500/893 done, 632s, eta 497s
+[ORIGINAL w1] 500/892 done, 641s, eta 503s
+[ORIGINAL w0] 525/893 done, 661s, eta 463s
+[ORIGINAL w1] 525/892 done, 671s, eta 469s
+[ORIGINAL w0] 550/893 done, 696s, eta 434s
+[ORIGINAL w1] 550/892 done, 707s, eta 440s
+[ORIGINAL w0] 575/893 done, 725s, eta 401s
+[ORIGINAL w1] 575/892 done, 737s, eta 406s
+[ORIGINAL w0] 600/893 done, 760s, eta 371s
+[ORIGINAL w1] 600/892 done, 771s, eta 375s
+[ORIGINAL w0] 625/893 done, 790s, eta 339s
+[ORIGINAL w1] 625/892 done, 800s, eta 342s
+[ORIGINAL w0] 650/893 done, 825s, eta 308s
+[ORIGINAL w1] 650/892 done, 834s, eta 310s
+[ORIGINAL w0] 675/893 done, 854s, eta 276s
+[ORIGINAL w1] 675/892 done, 863s, eta 278s
+[ORIGINAL w0] 700/893 done, 889s, eta 245s
+[ORIGINAL w1] 700/892 done, 897s, eta 246s
+[ORIGINAL w0] 725/893 done, 917s, eta 213s
+[ORIGINAL w1] 725/892 done, 925s, eta 213s
+[ORIGINAL w0] 750/893 done, 953s, eta 182s
+[ORIGINAL w1] 750/892 done, 955s, eta 181s
+[ORIGINAL w0] 775/893 done, 982s, eta 149s
+[ORIGINAL w1] 775/892 done, 985s, eta 149s
+[ORIGINAL w1] 800/892 done, 1013s, eta 116s
+[ORIGINAL w0] WORKER DONE 797 new in 1013s
+[ORIGINAL w1] 825/892 done, 1039s, eta 84s
+[ORIGINAL w1] 850/892 done, 1060s, eta 52s
+[ORIGINAL w1] 875/892 done, 1085s, eta 21s
+[ORIGINAL w1] WORKER DONE 892 new in 1104s
+=== ORIGINAL aggregate ===
+aggregate ORIGINAL: 210 rows -> /home/z/my-project/repo/vkco_robust_research_v6_1/results/stage_ORIGINAL
+=== OTHER_ONLY queue ===
+queued 1785 (config,day) tasks for OTHER_ONLY
+=== OTHER_ONLY workers ===
+[OTHER_ONLY w1] 25/892 done, 31s, eta 1059s
+[OTHER_ONLY w0] 25/893 done, 34s, eta 1181s
+[OTHER_ONLY w0] 50/893 done, 65s, eta 1091s
+[OTHER_ONLY w1] 50/892 done, 65s, eta 1097s
+[OTHER_ONLY w1] 75/892 done, 96s, eta 1048s
+[OTHER_ONLY w0] 75/893 done, 99s, eta 1084s
+[OTHER_ONLY w0] 100/893 done, 130s, eta 1027s
+[OTHER_ONLY w1] 100/892 done, 130s, eta 1033s
+[OTHER_ONLY w1] 125/892 done, 161s, eta 991s
+[OTHER_ONLY w0] 125/893 done, 164s, eta 1005s
+[OTHER_ONLY w0] 150/893 done, 194s, eta 960s
+[OTHER_ONLY w1] 150/892 done, 195s, eta 966s
+[OTHER_ONLY w1] 175/892 done, 226s, eta 926s
+[OTHER_ONLY w0] 175/893 done, 227s, eta 932s
+[OTHER_ONLY w0] 200/893 done, 258s, eta 894s
+[OTHER_ONLY w1] 200/892 done, 259s, eta 897s
+[OTHER_ONLY w1] 225/892 done, 290s, eta 861s
+[OTHER_ONLY w0] 225/893 done, 291s, eta 865s
+[OTHER_ONLY w0] 250/893 done, 321s, eta 826s
+[OTHER_ONLY w1] 250/892 done, 323s, eta 830s
+[OTHER_ONLY w1] 275/892 done, 353s, eta 792s
+[OTHER_ONLY w0] 275/893 done, 356s, eta 801s
+[OTHER_ONLY w0] 300/893 done, 386s, eta 762s
+[OTHER_ONLY w1] 300/892 done, 388s, eta 765s
+[OTHER_ONLY w1] 325/892 done, 416s, eta 727s
+[OTHER_ONLY w0] 325/893 done, 421s, eta 735s
+[OTHER_ONLY w0] 350/893 done, 450s, eta 698s
+[OTHER_ONLY w1] 350/892 done, 451s, eta 699s
+[OTHER_ONLY w1] 375/892 done, 480s, eta 662s
+[OTHER_ONLY w0] 375/893 done, 485s, eta 670s
+[OTHER_ONLY w0] 400/893 done, 515s, eta 634s
+[OTHER_ONLY w1] 400/892 done, 515s, eta 633s
+[OTHER_ONLY w1] 425/892 done, 544s, eta 598s
+[OTHER_ONLY w0] 425/893 done, 550s, eta 605s
+[OTHER_ONLY w0] 450/893 done, 580s, eta 571s
+[OTHER_ONLY w1] 450/892 done, 580s, eta 570s
+[OTHER_ONLY w1] 475/892 done, 611s, eta 536s
+[OTHER_ONLY w0] 475/893 done, 616s, eta 542s
+[OTHER_ONLY w1] 500/892 done, 646s, eta 507s
+[OTHER_ONLY w0] 500/893 done, 647s, eta 508s
+[OTHER_ONLY w1] 525/892 done, 677s, eta 473s
+[OTHER_ONLY w0] 525/893 done, 682s, eta 478s
+[OTHER_ONLY w0] 550/893 done, 713s, eta 444s
+[OTHER_ONLY w1] 550/892 done, 713s, eta 444s
+[OTHER_ONLY w1] 575/892 done, 744s, eta 410s
+[OTHER_ONLY w0] 575/893 done, 748s, eta 413s
+[OTHER_ONLY w0] 600/893 done, 777s, eta 379s
+[OTHER_ONLY w1] 600/892 done, 779s, eta 379s
+[OTHER_ONLY w1] 625/892 done, 808s, eta 345s
+[OTHER_ONLY w0] 625/893 done, 811s, eta 348s
+[OTHER_ONLY w0] 650/893 done, 841s, eta 314s
+[OTHER_ONLY w1] 650/892 done, 843s, eta 314s
+[OTHER_ONLY w1] 675/892 done, 873s, eta 281s
+[OTHER_ONLY w0] 675/893 done, 875s, eta 283s
+[OTHER_ONLY w0] 700/893 done, 904s, eta 249s
+[OTHER_ONLY w1] 700/892 done, 907s, eta 249s
+[OTHER_ONLY w0] 725/893 done, 934s, eta 217s
+[OTHER_ONLY w1] 725/892 done, 936s, eta 216s
+[OTHER_ONLY w0] 750/893 done, 964s, eta 184s
+[OTHER_ONLY w1] 750/892 done, 966s, eta 183s
+[OTHER_ONLY w0] 775/893 done, 992s, eta 151s
+[OTHER_ONLY w1] 775/892 done, 997s, eta 150s
+[OTHER_ONLY w1] 800/892 done, 1024s, eta 118s
+[OTHER_ONLY w0] 800/893 done, 1028s, eta 119s
+[OTHER_ONLY w0] 825/893 done, 1058s, eta 87s
+[OTHER_ONLY w1] 825/892 done, 1059s, eta 86s
+[OTHER_ONLY w1] 850/892 done, 1089s, eta 54s
+[OTHER_ONLY w0] 850/893 done, 1093s, eta 55s
+[OTHER_ONLY w0] 875/893 done, 1123s, eta 23s
+[OTHER_ONLY w1] 875/892 done, 1124s, eta 22s
+[OTHER_ONLY w1] WORKER DONE 892 new in 1149s
+[OTHER_ONLY w0] WORKER DONE 893 new in 1154s
+=== OTHER_ONLY aggregate ===
+aggregate OTHER_ONLY: 210 rows -> /home/z/my-project/repo/vkco_robust_research_v6_1/results/stage_OTHER_ONLY
+=== STRESS_x1.5 queue ===
+queued 1785 (config,day) tasks for STRESS_x1.5
+=== STRESS_x1.5 workers ===
+[STRESS_x1.5 w1] 25/892 done, 31s, eta 1069s
+[STRESS_x1.5 w0] 25/893 done, 34s, eta 1185s
+[STRESS_x1.5 w0] 50/893 done, 65s, eta 1094s
+[STRESS_x1.5 w1] 50/892 done, 66s, eta 1105s
+[STRESS_x1.5 w1] 75/892 done, 98s, eta 1062s
+[STRESS_x1.5 w0] 75/893 done, 100s, eta 1094s
+[STRESS_x1.5 w0] 100/893 done, 131s, eta 1037s
+[STRESS_x1.5 w1] 100/892 done, 132s, eta 1049s
+[STRESS_x1.5 w1] 125/892 done, 163s, eta 998s
+[STRESS_x1.5 w0] 125/893 done, 165s, eta 1012s
+[STRESS_x1.5 w0] 150/893 done, 195s, eta 964s
+[STRESS_x1.5 w1] 150/892 done, 197s, eta 972s
+[STRESS_x1.5 w1] 175/892 done, 227s, eta 931s
+[STRESS_x1.5 w0] 175/893 done, 227s, eta 933s
+[STRESS_x1.5 w0] 200/893 done, 259s, eta 897s
+[STRESS_x1.5 w1] 200/892 done, 261s, eta 905s
+[STRESS_x1.5 w0] 225/893 done, 292s, eta 868s
+[STRESS_x1.5 w1] 225/892 done, 294s, eta 871s
+[STRESS_x1.5 w0] 250/893 done, 322s, eta 828s
+[STRESS_x1.5 w1] 250/892 done, 328s, eta 842s
+[STRESS_x1.5 w0] 275/893 done, 356s, eta 801s
+[STRESS_x1.5 w1] 275/892 done, 358s, eta 803s
+[STRESS_x1.5 w0] 300/893 done, 385s, eta 761s
+[STRESS_x1.5 w1] 300/892 done, 394s, eta 777s
+[STRESS_x1.5 w0] 325/893 done, 420s, eta 734s
+[STRESS_x1.5 w1] 325/892 done, 423s, eta 738s
+[STRESS_x1.5 w0] 350/893 done, 449s, eta 696s
+[STRESS_x1.5 w1] 350/892 done, 458s, eta 710s
+[STRESS_x1.5 w0] 375/893 done, 484s, eta 669s
+[STRESS_x1.5 w1] 375/892 done, 488s, eta 672s
+[STRESS_x1.5 w0] 400/893 done, 514s, eta 633s
+[STRESS_x1.5 w1] 400/892 done, 523s, eta 643s
+[STRESS_x1.5 w0] 425/893 done, 549s, eta 604s
+[STRESS_x1.5 w1] 425/892 done, 553s, eta 607s
+[STRESS_x1.5 w0] 450/893 done, 579s, eta 570s
+[STRESS_x1.5 w1] 450/892 done, 588s, eta 578s
+[STRESS_x1.5 w0] 475/893 done, 614s, eta 540s
+[STRESS_x1.5 w1] 475/892 done, 619s, eta 543s
+[STRESS_x1.5 w0] 500/893 done, 644s, eta 506s
+[STRESS_x1.5 w1] 500/892 done, 654s, eta 512s
+[STRESS_x1.5 w0] 525/893 done, 680s, eta 477s
+[STRESS_x1.5 w1] 525/892 done, 684s, eta 478s
+[STRESS_x1.5 w0] 550/893 done, 711s, eta 444s
+[STRESS_x1.5 w1] 550/892 done, 721s, eta 449s
+[STRESS_x1.5 w0] 575/893 done, 746s, eta 413s
+[STRESS_x1.5 w1] 575/892 done, 752s, eta 415s
+[STRESS_x1.5 w0] 600/893 done, 774s, eta 378s
+[STRESS_x1.5 w1] 600/892 done, 788s, eta 383s
+[STRESS_x1.5 w0] 625/893 done, 809s, eta 347s
+[STRESS_x1.5 w1] 625/892 done, 817s, eta 349s
+[STRESS_x1.5 w0] 650/893 done, 839s, eta 314s
+[STRESS_x1.5 w1] 650/892 done, 853s, eta 317s
+[STRESS_x1.5 w0] 675/893 done, 873s, eta 282s
+[STRESS_x1.5 w1] 675/892 done, 883s, eta 284s
+[STRESS_x1.5 w0] 700/893 done, 902s, eta 249s
+[STRESS_x1.5 w1] 700/892 done, 918s, eta 252s
+[STRESS_x1.5 w0] 725/893 done, 933s, eta 216s
+[STRESS_x1.5 w1] 725/892 done, 947s, eta 218s
+[STRESS_x1.5 w0] 750/893 done, 963s, eta 184s
+[STRESS_x1.5 w1] 750/892 done, 979s, eta 185s
+[STRESS_x1.5 w0] 775/893 done, 991s, eta 151s
+[STRESS_x1.5 w1] 775/892 done, 1010s, eta 152s
+[STRESS_x1.5 w0] 800/893 done, 1027s, eta 119s
+[STRESS_x1.5 w1] 800/892 done, 1038s, eta 119s
+[STRESS_x1.5 w0] 825/893 done, 1057s, eta 87s
+[STRESS_x1.5 w1] 825/892 done, 1073s, eta 87s
+[STRESS_x1.5 w0] 850/893 done, 1092s, eta 55s
+[STRESS_x1.5 w1] 850/892 done, 1103s, eta 55s
+[STRESS_x1.5 w0] 875/893 done, 1121s, eta 23s
+[STRESS_x1.5 w1] 875/892 done, 1138s, eta 22s
+[STRESS_x1.5 w0] WORKER DONE 893 new in 1152s
+[STRESS_x1.5 w1] WORKER DONE 892 new in 1160s
+=== STRESS_x1.5 aggregate ===
+aggregate STRESS_x1.5: 210 rows -> /home/z/my-project/repo/vkco_robust_research_v6_1/results/stage_STRESS_x1.5
+=== STRESS_x2.0 queue ===
+queued 1785 (config,day) tasks for STRESS_x2.0
+=== STRESS_x2.0 workers ===
+[STRESS_x2.0 w1] 25/892 done, 33s, eta 1139s
+[STRESS_x2.0 w0] 25/893 done, 33s, eta 1149s
+[STRESS_x2.0 w0] 50/893 done, 63s, eta 1057s
+[STRESS_x2.0 w1] 50/892 done, 68s, eta 1152s
+[STRESS_x2.0 w0] 75/893 done, 97s, eta 1061s
+[STRESS_x2.0 w1] 75/892 done, 99s, eta 1078s
+[STRESS_x2.0 w0] 100/893 done, 128s, eta 1016s
+[STRESS_x2.0 w1] 100/892 done, 133s, eta 1054s
+[STRESS_x2.0 w0] 125/893 done, 162s, eta 994s
+[STRESS_x2.0 w1] 125/892 done, 163s, eta 1002s
+[STRESS_x2.0 w0] 150/893 done, 192s, eta 950s
+[STRESS_x2.0 w1] 150/892 done, 198s, eta 978s
+[STRESS_x2.0 w0] 175/893 done, 225s, eta 924s
+[STRESS_x2.0 w1] 175/892 done, 228s, eta 934s
+[STRESS_x2.0 w0] 200/893 done, 256s, eta 889s
+[STRESS_x2.0 w1] 200/892 done, 261s, eta 903s
+[STRESS_x2.0 w0] 225/893 done, 290s, eta 862s
+[STRESS_x2.0 w1] 225/892 done, 291s, eta 864s
+[STRESS_x2.0 w0] 250/893 done, 320s, eta 823s
+[STRESS_x2.0 w1] 250/892 done, 325s, eta 834s
+[STRESS_x2.0 w1] 275/892 done, 354s, eta 795s
+[STRESS_x2.0 w0] 275/893 done, 355s, eta 798s
+[STRESS_x2.0 w0] 300/893 done, 385s, eta 761s
+[STRESS_x2.0 w1] 300/892 done, 389s, eta 767s
+[STRESS_x2.0 w1] 325/892 done, 418s, eta 729s
+[STRESS_x2.0 w0] 325/893 done, 420s, eta 734s
+[STRESS_x2.0 w0] 350/893 done, 450s, eta 698s
+[STRESS_x2.0 w1] 350/892 done, 453s, eta 701s
+[STRESS_x2.0 w1] 375/892 done, 482s, eta 664s
+[STRESS_x2.0 w0] 375/893 done, 485s, eta 670s
+[STRESS_x2.0 w0] 400/893 done, 514s, eta 633s
+[STRESS_x2.0 w1] 400/892 done, 517s, eta 636s
+[STRESS_x2.0 w1] 425/892 done, 547s, eta 601s
+[STRESS_x2.0 w0] 425/893 done, 549s, eta 604s
+[STRESS_x2.0 w0] 450/893 done, 579s, eta 570s
+[STRESS_x2.0 w1] 450/892 done, 582s, eta 572s
+[STRESS_x2.0 w1] 475/892 done, 612s, eta 537s
+[STRESS_x2.0 w0] 475/893 done, 614s, eta 540s
+[STRESS_x2.0 w0] 500/893 done, 644s, eta 506s
+[STRESS_x2.0 w1] 500/892 done, 647s, eta 508s
+[STRESS_x2.0 w1] 525/892 done, 678s, eta 474s
+[STRESS_x2.0 w0] 525/893 done, 680s, eta 477s
+[STRESS_x2.0 w0] 550/893 done, 711s, eta 443s
+[STRESS_x2.0 w1] 550/892 done, 714s, eta 444s
+[STRESS_x2.0 w1] 575/892 done, 744s, eta 410s
+[STRESS_x2.0 w0] 575/893 done, 746s, eta 413s
+[STRESS_x2.0 w0] 600/893 done, 775s, eta 378s
+[STRESS_x2.0 w1] 600/892 done, 778s, eta 379s
+[STRESS_x2.0 w1] 625/892 done, 807s, eta 345s
+[STRESS_x2.0 w0] 625/893 done, 809s, eta 347s
+[STRESS_x2.0 w0] 650/893 done, 839s, eta 314s
+[STRESS_x2.0 w1] 650/892 done, 842s, eta 314s
+[STRESS_x2.0 w1] 675/892 done, 872s, eta 280s
+[STRESS_x2.0 w0] 675/893 done, 873s, eta 282s
+[STRESS_x2.0 w0] 700/893 done, 901s, eta 248s
+[STRESS_x2.0 w1] 700/892 done, 906s, eta 248s
+[STRESS_x2.0 w0] 725/893 done, 931s, eta 216s
+[STRESS_x2.0 w1] 725/892 done, 934s, eta 215s
+[STRESS_x2.0 w0] 750/893 done, 961s, eta 183s
+[STRESS_x2.0 w1] 750/892 done, 966s, eta 183s
+[STRESS_x2.0 w0] 775/893 done, 988s, eta 150s
+[STRESS_x2.0 w1] 775/892 done, 996s, eta 150s
+[STRESS_x2.0 w0] 800/893 done, 1023s, eta 119s
+[STRESS_x2.0 w1] 800/892 done, 1023s, eta 118s
+[STRESS_x2.0 w0] 825/893 done, 1052s, eta 87s
+[STRESS_x2.0 w1] 825/892 done, 1058s, eta 86s
+[STRESS_x2.0 w0] 850/893 done, 1087s, eta 55s
+[STRESS_x2.0 w1] 850/892 done, 1088s, eta 54s
+[STRESS_x2.0 w0] 875/893 done, 1116s, eta 23s
+[STRESS_x2.0 w1] 875/892 done, 1123s, eta 22s
+[STRESS_x2.0 w0] WORKER DONE 893 new in 1147s
+[STRESS_x2.0 w1] WORKER DONE 892 new in 1147s
+=== STRESS_x2.0 aggregate ===
+aggregate STRESS_x2.0: 210 rows -> /home/z/my-project/repo/vkco_robust_research_v6_1/results/stage_STRESS_x2.0
+=== FIX02_ONLY queue ===
+queued 1785 (config,day) tasks for FIX02_ONLY
+requeued 306 subset tasks for FIX02_ONLY
+=== FIX02_ONLY workers ===
+[FIX02_ONLY w1] 25/153 done, 29s, eta 150s
+[FIX02_ONLY w0] 25/153 done, 33s, eta 170s
+[FIX02_ONLY w0] 50/153 done, 63s, eta 129s
+[FIX02_ONLY w1] 50/153 done, 63s, eta 130s
+[FIX02_ONLY w1] 75/153 done, 93s, eta 96s
+[FIX02_ONLY w0] 75/153 done, 97s, eta 101s
+[FIX02_ONLY w1] 100/153 done, 126s, eta 67s
+[FIX02_ONLY w0] 100/153 done, 126s, eta 67s
+[FIX02_ONLY w1] 125/153 done, 155s, eta 35s
+[FIX02_ONLY w0] 125/153 done, 159s, eta 36s
+[FIX02_ONLY w1] 150/153 done, 188s, eta 4s
+[FIX02_ONLY w0] 150/153 done, 189s, eta 4s
+[FIX02_ONLY w1] WORKER DONE 153 new in 190s
+[FIX02_ONLY w0] WORKER DONE 153 new in 190s
+=== FIX02_ONLY aggregate ===
+WARNING FIX02_ONLY: 1479 missing day files, e.g. ['day_CONTROL_ALWAYS__2026-10-05.json', 'day_CONTROL_ALWAYS__2026-10-06.json', 'day_CONTROL_ALWAYS__2026-10-07.json']
+aggregate FIX02_ONLY: 210 rows -> /home/z/my-project/repo/vkco_robust_research_v6_1/results/stage_FIX02_ONLY
+=== FIX03_ONLY queue ===
+queued 1785 (config,day) tasks for FIX03_ONLY
+requeued 306 subset tasks for FIX03_ONLY
+=== FIX03_ONLY workers ===
+[FIX03_ONLY w1] 25/153 done, 30s, eta 151s
+[FIX03_ONLY w0] 25/153 done, 33s, eta 171s
+[FIX03_ONLY w0] 50/153 done, 63s, eta 130s
+[FIX03_ONLY w1] 50/153 done, 65s, eta 134s
+[FIX03_ONLY w1] 75/153 done, 95s, eta 99s
+[FIX03_ONLY w0] 75/153 done, 98s, eta 102s
+[FIX03_ONLY w0] 100/153 done, 128s, eta 68s
+[FIX03_ONLY w1] 100/153 done, 129s, eta 68s
+[FIX03_ONLY w1] 125/153 done, 158s, eta 35s
+[FIX03_ONLY w0] 125/153 done, 161s, eta 36s
+[FIX03_ONLY w0] 150/153 done, 190s, eta 4s
+[FIX03_ONLY w1] 150/153 done, 192s, eta 4s
+[FIX03_ONLY w0] WORKER DONE 153 new in 192s
+[FIX03_ONLY w1] WORKER DONE 153 new in 193s
+=== FIX03_ONLY aggregate ===
+WARNING FIX03_ONLY: 1479 missing day files, e.g. ['day_CONTROL_ALWAYS__2026-10-05.json', 'day_CONTROL_ALWAYS__2026-10-06.json', 'day_CONTROL_ALWAYS__2026-10-07.json']
+aggregate FIX03_ONLY: 210 rows -> /home/z/my-project/repo/vkco_robust_research_v6_1/results/stage_FIX03_ONLY
+=== FIX04_ONLY queue ===
+queued 1785 (config,day) tasks for FIX04_ONLY
+requeued 306 subset tasks for FIX04_ONLY
+=== FIX04_ONLY workers ===
+[FIX04_ONLY w1] 25/153 done, 30s, eta 154s
+[FIX04_ONLY w0] 25/153 done, 34s, eta 172s
+[FIX04_ONLY w0] 50/153 done, 66s, eta 135s
+[FIX04_ONLY w1] 50/153 done, 67s, eta 139s

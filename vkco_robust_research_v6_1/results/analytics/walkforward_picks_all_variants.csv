@@ -1,0 +1,16 @@
+﻿variant,fold,picked_config,criterion,val_net,val_trades,val_pf,val_dd,test_net,test_trades,test_pf,test_dd,test_worst_day
+V6_SAVED,0,F6_f1_vwap_x1,argmax val net (ties->more trades),12.5399,27,1.9342,4.6514,11.5132,33,1.3271,19.9447,-6.8796
+V6_SAVED,1,F4_n60_x1,argmax val net (ties->more trades),56.7951,36,2.43,11.2316,-27.2344,59,0.6003,27.3094,-7.8541
+V6_SAVED,2,F5_macd,argmax val net (ties->more trades),0.0,0,,0.0,0.0,0,,0.0,0.0
+ORIGINAL,0,F6_f1_vwap_x1,argmax val net (ties->more trades),12.5399,27,1.9342,4.6514,11.5132,33,1.3271,19.9447,-6.8796
+ORIGINAL,1,F4_n60_x1,argmax val net (ties->more trades),56.7951,36,2.43,11.2316,-27.2344,59,0.6003,27.3094,-7.8541
+ORIGINAL,2,F5_macd,argmax val net (ties->more trades),0.0,0,,0.0,0.0,0,,0.0,0.0
+X1_ONLY,0,F3_macd_x1,argmax val net (ties->more trades),18.6516,16,3.8609,3.6421,0.333,13,1.0182,15.614,-4.6922
+X1_ONLY,1,F4_n60_x1,argmax val net (ties->more trades),45.0335,41,1.8452,13.5994,-20.1569,42,0.6806,24.8794,-7.3464
+X1_ONLY,2,F5_a_x1,argmax val net (ties->more trades),6.3166,12,1.4854,8.2449,-4.6835,2,0.0,4.6835,-4.6835
+OTHER_ONLY,0,F6_f1_vwap_x1,argmax val net (ties->more trades),12.5399,27,1.9342,4.6514,11.5132,33,1.3271,19.9447,-6.8796
+OTHER_ONLY,1,F4_n60_x1,argmax val net (ties->more trades),51.4219,18,1.7966,25.8758,-19.6917,43,0.6992,27.0428,-11.6839
+OTHER_ONLY,2,F5_macd,argmax val net (ties->more trades),0.0,0,,0.0,0.0,0,,0.0,0.0
+ALL,0,F3_macd_x1,argmax val net (ties->more trades),18.6516,16,3.8609,3.6421,0.333,13,1.0182,15.614,-4.6922
+ALL,1,F2_nomacd_x1,argmax val net (ties->more trades),22.147,40,1.417,23.9386,-32.6106,46,0.5169,38.1469,-10.5727
+ALL,2,F5_a_x1,argmax val net (ties->more trades),6.3166,12,1.4854,8.2449,-4.6835,2,0.0,4.6835,-4.6835
