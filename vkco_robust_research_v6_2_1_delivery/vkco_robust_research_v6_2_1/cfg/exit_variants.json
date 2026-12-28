@@ -1,0 +1,38 @@
+{
+  "_source": "canonical variant set per vkco_robust_research_v6_1/engine/exit_research.py (TrailMgr), with ONE documented disambiguation required by ТЗ §11: breakeven activation uses the batch CLOSE (V6.1 engine X0 semantics) in every variant, not the peak. X0 replicates v61_engine._manage_exits bit-exactly (certified by tests). C1/C2 keep the exit_research continuous-ratchet form (the ТЗ's 'step' is realised as 'every batch while the peak rises'); X0 is the genuinely stepped variant (+1% close-steps).",
+  "X0": {"kind": "X0", "be_act": 0.0050, "be_level": 0.0014,
+         "ts_act": 0.0050, "ts_step": 0.0100, "ts_off": 0.0040,
+         "description": "контрольный выход V6.1: BE при close>=+0.50% -> entry*(1+0.14%); трейлинг активируется при close>=+0.50%, поднимается шагами +1% до peak*(1-0.40%)"},
+  "C1": {"kind": "C1", "be_act": 0.0050, "be_level": 0.0014,
+         "ts_act": 0.0050, "off": 0.0040,
+         "description": "классический трейлинг 0.40% от максимума (непрерывный храп)"},
+  "C2": {"kind": "C2", "be_act": 0.0050, "be_level": 0.0014,
+         "ts_act": 0.0050, "off": 0.0080,
+         "description": "расширенный трейлинг 0.80% от максимума — проверка преждевременных закрытий сильных импульсов"},
+  "A1": {"kind": "A1", "be_act": 0.0050, "be_level": 0.0014,
+         "ts_act": 0.0050, "atr_mult": 1.5,
+         "description": "ATR-трейлинг: стоп = peak - 1.5*ATR(10) по закрёщенным 1m барам (причинно)"},
+  "A2": {"kind": "A2", "be_act": 0.0050, "be_level": 0.0014,
+         "ts_act": 0.0050, "atr_mult": 2.0,
+         "description": "адаптивный ATR-трейлинг, множитель 2.0"},
+  "A3": {"kind": "A3", "be_act": 0.0050, "be_level": 0.0014,
+         "ts_act": 0.0050, "atr_mult": 2.5,
+         "description": "сопровождение сильного импульса: широкий ATR-трейлинг 2.5; критерий силы = текущая ATR10, доступна в момент решения; будущая величина движения НЕ используется"},
+  "S1": {"kind": "S1", "be_act": 0.0050, "be_level": 0.0014,
+         "swing_bars": 5, "swing_buf": 0.0010,
+         "description": "структурный трейлинг: после BE стоп = минимум последних 5 закрытых 1m баров * (1 - 0.10%)"},
+  "X1": {"kind": "X1",
+         "description": "без сопровождения: только первоначальный стоп (протокол V6.1 X1)"},
+  "initial_stop_policies": {
+    "BST": "линия BST на момент входа (причинно)",
+    "BST_ATR": "линия BST минус ATR(10) на входе, округление вниз к шагу 0.05",
+    "FIX08": "фиксированный 0.8% от исполнения, округление вниз к шагу 0.05",
+    "PROTOCOL": "стоп семейства по протоколу V6.1: X1-конфиги -> FIX08, X0 -> BST"
+  },
+  "hard_rules": [
+    "стоп LONG никогда не снижается: new_stop = max(prev_stop, candidate)",
+    "первоначальный стоп известен в момент входа и строго ниже slipped-исполнения",
+    "исполнение стопа: fill = min(stop, batch_low) * (1 - slippage) — гэп даёт цену батча, не уровень стопа",
+    "батч входа не тестируется на стоп (до-входные экстремумы исключены)"
+  ]
+}

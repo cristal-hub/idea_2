@@ -1,0 +1,5 @@
+[freeze] F1_a: 703 signals (28s)
+[freeze] F4_n60_x1: 2150 signals (59s)
+[freeze] F5_a_x1: 55 signals (88s)
+[freeze] validity summary: [{'family': 'F1_a', 'stop_policy': 'BST', 'signals': 703, 'valid_entries': 703, 'rejected_invalid_stop': 0}, {'family': 'F1_a', 'stop_policy': 'BST_ATR', 'signals': 703, 'valid_entries': 703, 'rejected_invalid_stop': 0}, {'family': 'F1_a', 'stop_policy': 'FIX08', 'signals': 703, 'valid_entries': 703, 'rejected_invalid_stop': 0}, {'family': 'F4_n60_x1', 'stop_policy': 'BST', 'signals': 2150, 'valid_entries': 2148, 'rejected_invalid_stop': 2}, {'family': 'F4_n60_x1', 'stop_policy': 'BST_ATR', 'signals': 2150, 'valid_entries': 2150, 'rejected_invalid_stop': 0}, {'family': 'F4_n60_x1', 'stop_policy': 'FIX08', 'signals': 2150, 'valid_entries': 2150, 'rejected_invalid_stop': 0}, {'family': 'F5_a_x1', 'stop_policy': 'BST', 'signals': 55, 'valid_entries': 55, 'rejected_invalid_stop': 0}, {'family': 'F5_a_x1', 'stop_policy': 'BST_ATR', 'signals': 55, 'valid_entries': 55, 'rejected_invalid_stop': 0}, {'family': 'F5_a_x1', 'stop_policy': 'FIX08', 'signals': 55, 'valid_entries': 55, 'rejected_invalid_stop': 0}]
+freeze rc=0
