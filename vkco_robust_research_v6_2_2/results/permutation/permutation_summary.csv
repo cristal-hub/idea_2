@@ -1,0 +1,4 @@
+﻿family,stop,variant,base_net,base_trades,base_pf,base_max_dd,reversed_net,reversed_trades,reversed_entries_changed,reversed_exits_changed,rand_net_min,rand_net_median,rand_net_max,rand_pos_share,rand_trades_min,rand_trades_max,rand_entries_changed_max,rand_exits_changed_max
+F4_n60_x1,BST,X1,21.7732,274,1.096,44.017,29.2698,270,284,54,24.1238,27.3748,31.0398,1.0,268,274,222,45
+F4_n60_x1,BST_ATR,X1,22.3869,237,1.098,38.4733,27.7053,236,243,39,23.818,26.9386,28.3555,1.0,236,238,187,29
+F5_a_x1,FIX08,X1,12.7826,42,1.302,13.2224,6.7719,144,182,146,-24.2789,-6.634,18.7645,0.35,105,121,149,112

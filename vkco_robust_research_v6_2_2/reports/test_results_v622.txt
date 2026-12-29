@@ -1,0 +1,22 @@
+=== pytest tests/test_v622.py (§3 path resolution + fallback) ===
+........                                                                 [100%]
+8 passed in 4.06s
+
+=== pytest tests/test_v621.py (V6.2.1 regression suite on V6.2.2 engine) ===
+.............                                                            [100%]
+=============================== warnings summary ===============================
+projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/tests/test_v621.py::test_no_duplicate_trades
+projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/tests/test_v621.py::test_no_duplicate_trades
+projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/tests/test_v621.py::test_run_tasks_keys_are_json_strings
+projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/tests/test_v621.py::test_run_tasks_keys_are_json_strings
+projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/tests/test_v621.py::test_modeb_reproduction_of_single_days
+projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/tests/test_v621.py::test_modeb_reproduction_of_single_days
+  /home/z/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=1254) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+13 passed, 6 warnings in 14.86s
+
+=== pytest tests/test_v62.py (31 engine tests on V6.2.2) ===
+...............................                                          [100%]
+31 passed in 6.67s

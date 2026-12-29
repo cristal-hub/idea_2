@@ -1,0 +1,4 @@
+﻿config,trades,net,net_wo_best1,net_wo_best3,net_wo_best5,best1_share_of_positive,best3_share_of_positive,best5_share_of_positive,best_trade_net,best_trade_entry_ts,max_dd,max_losing_streak,n_months_positive,n_months_total
+F4_n60_x1/BST/X1,274,21.7732,-20.4076,-63.875,-89.4168,0.1703,0.3457,0.4488,42.1808,2026-11-02T03:59:38.792095+00:00,44.017,15,2,5
+F4_n60_x1/BST_ATR/X1,237,22.3869,-19.7939,-63.7617,-89.3034,0.168,0.3432,0.4449,42.1808,2026-11-02T03:59:38.792095+00:00,38.4733,12,2,5
+F5_a_x1/FIX08/X1,42,12.7826,-0.3278,-18.5031,-27.5361,0.2378,0.5674,0.7312,13.1105,2026-11-02T13:31:40.919807+00:00,13.2224,5,4,5

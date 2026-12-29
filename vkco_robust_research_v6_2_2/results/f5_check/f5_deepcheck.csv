@@ -1,0 +1,6 @@
+﻿check,status,detail
+net_recomputation,FAIL,42 trades; independent net/fees/slip recomputation mismatches: 42
+causality_invariants,PASS,exit_before_entry/stop_decreased: 0; overnight positions: 0
+concentration,CONDITIONAL,net=12.7826; best trade 13.1105 (23.8% of gross profit); net_wo_best=-0.3278; months_positive=4/5
+period_stability,CONDITIONAL,fold/segment nets: /=-1.6771; 0/val=3.2956; 1/val=11.7087; 2/test=-4.6835; 2/val=4.139
+sample_sufficiency,CONDITIONAL,"n=42 trades — small; winrate CI95 [0.27,0.555] (17/42 wins); mean net/trade bootstrap CI95 [-0.6271,1.4169]"
