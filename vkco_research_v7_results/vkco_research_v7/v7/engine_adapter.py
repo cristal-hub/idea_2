@@ -1,0 +1,194 @@
+"""V7 engine adapter: reuses the V6.2.2 engine AS IS (trading logic
+unchanged) and adds three infrastructure features required by the ТЗ:
+
+  1. entry-window restriction (§8) — implemented by subclassing DaySim and
+     suppressing entries outside the MSK window.  Exits, trailing, stop
+     rules and the 22:59 MSK session-end close are NOT touched; a position
+     opened inside the window is managed to the original rules afterwards.
+     window=None reproduces the base engine bit-for-bit (tested).
+  2. full-precision trade export (§5) — floats are exported unrounded
+     (Python repr via json/csv, round-trip exact), removing CSV-rounding
+     ambiguity from reconciliations.
+  3. checkpointed day-by-day runner (§12) — per-day JSONL chunks, resume
+     after interruption, progress display, bounded memory (one DayData at
+     a time per worker).
+"""
+from __future__ import annotations
+
+import json
+import time
+from datetime import time as dtime
+from pathlib import Path
+
+_ENG = None          # lazily imported engine namespace (per process)
+_REPO_ROOT = None
+
+
+def init_engine(repo_root: Path):
+    global _ENG, _REPO_ROOT
+    if _ENG is None:
+        from v7.paths import import_engine
+        _ENG = import_engine(Path(repo_root))
+        _REPO_ROOT = Path(repo_root)
+    return _ENG
+
+
+def _msk_time(hhmm: str) -> dtime:
+    h, m = hhmm.split(":")
+    return dtime(int(h), int(m))
+
+
+def make_sim(repo_root: Path, family_id: str, stop: str, variant: str,
+             warmup: list, cost_mult: float = 1.0, entry_window=None):
+    """Create a (possibly window-restricted) DaySim of the V6.2.2 engine."""
+    eng = init_engine(repo_root)
+    DaySim = eng.sim.DaySim
+    fam_cfg = dict(eng.sim.ENTRY_FAMILIES[family_id])
+
+    class _WindowDaySim(DaySim):
+        """DaySim with optional MSK entry-window; None == base behavior."""
+
+        def __init__(self, *a, _entry_window=None, **kw):
+            super().__init__(*a, **kw)
+            self._entry_window = _entry_window
+            if _entry_window is not None:
+                self._w_start = _msk_time(_entry_window[0])
+                self._w_end = _msk_time(_entry_window[1])
+
+        def _maybe_enter(self, batch_idx, ts_us, ts, ts_iso, b_close,
+                         b_high, b_low, bs, mst_dir, bst_dir, macd_bull,
+                         bst_flip_up):
+            if self._entry_window is not None:
+                t = ts.astimezone(eng.data_io.MSK).time()
+                if not (self._w_start <= t < self._w_end):
+                    return False          # entry suppressed; exits untouched
+            return super()._maybe_enter(batch_idx, ts_us, ts, ts_iso,
+                                        b_close, b_high, b_low, bs, mst_dir,
+                                        bst_dir, macd_bull, bst_flip_up)
+
+    return _WindowDaySim(fam_cfg, stop, variant, cost_mult=cost_mult,
+                         warmup_days=warmup, _entry_window=entry_window)
+
+
+def trade_full(pos, day: str, cfg_id: str, cost_mult: float,
+               window) -> dict:
+    """Full-precision trade record (no rounding anywhere)."""
+    return {
+        "trade_id": f"{cfg_id}__{day}__{pos.entry_ts}",
+        "config": cfg_id, "day": day,
+        "cost_mult": cost_mult,
+        "entry_window": "-".join(window) if window else "A_original",
+        "signal_ts": pos.signal_ts,
+        "entry_ts": pos.entry_ts,
+        "exit_ts": pos.exit_ts,
+        "entry_decision_price": pos.entry_decision_price,
+        "entry_price": pos.entry_price,
+        "initial_stop": pos.initial_stop, "final_stop": pos.stop,
+        "stop_type": pos.stop_type,
+        "exit_raw_price": pos.exit_raw_price, "exit_price": pos.exit_price,
+        "exit_reason": pos.exit_reason,
+        "gross_pnl": pos.gross, "net_pnl": pos.net,
+        "commission": pos.entry_commission + pos.exit_commission,
+        "entry_commission": pos.entry_commission,
+        "exit_commission": pos.exit_commission,
+        "slippage": pos.entry_slip_cost + pos.exit_slip_cost,
+        "entry_slippage": pos.entry_slip_cost,
+        "exit_slippage": pos.exit_slip_cost,
+        "mfe_pct": pos.mfe * 100.0, "mae_pct": pos.mae * 100.0,
+        "peak": pos.peak,
+        "duration_sec": pos.duration_sec,
+        "stop_path_len": len(pos.stop_path),
+    }
+
+
+def run_day(repo_root: Path, task: dict) -> list:
+    """Run one (config, day); returns full-precision trade dicts."""
+    eng = init_engine(repo_root)
+    dd = eng.data_io.get_day(task["day"])
+    if dd is None:
+        return []
+    sim = make_sim(repo_root, task["family_id"], task["stop"],
+                   task["variant"], task["warmup"],
+                   cost_mult=task.get("cost_mult", 1.0),
+                   entry_window=task.get("entry_window"))
+    sim.run_day(dd)
+    return [trade_full(pos, task["day"], task["cfg_id"],
+                       task.get("cost_mult", 1.0), task.get("entry_window"))
+            for pos in sim.trades]
+
+
+# ------------------------------------------------------- checkpointed runner
+def _worker_init(repo_root: str):
+    init_engine(Path(repo_root))
+
+
+def _worker_run(task: dict) -> tuple:
+    return task["key"], run_day(_REPO_ROOT, task)
+
+
+def run_stage(repo_root: Path, stage: str, tasks: list, out_dir: Path,
+              workers: int = 2, progress_every: int = 10, log=print) -> dict:
+    """Checkpointed execution over day-level tasks.
+
+    tasks: dicts with key=(stage, cfg_id, day) plus engine params.
+    Each (stage, cfg_id) writes chunks/<stage>__<cfg_id>.jsonl — one JSON
+    line per day; resume re-scans chunk files and skips done days.
+    """
+    out_dir = Path(out_dir)
+    chunks = out_dir / "chunks"
+    chunks.mkdir(parents=True, exist_ok=True)
+    by_cfg = {}
+    for t in tasks:
+        by_cfg.setdefault(t["cfg_id"], []).append(t)
+    t0 = time.time()
+    total_done = 0
+    for cfg_id, ts in sorted(by_cfg.items()):
+        ts = sorted(ts, key=lambda t: t["day"])
+        chunk = chunks / f"{stage}__{cfg_id}.jsonl"
+        done = set()
+        if chunk.exists():
+            with open(chunk, encoding="utf-8") as f:
+                for line in f:
+                    try:
+                        done.add(json.loads(line)["day"])
+                    except Exception:
+                        pass
+        pending = [t for t in ts if t["day"] not in done]
+        log(f"[{stage}] {cfg_id}: {len(done)} done, {len(pending)} pending "
+            f"of {len(ts)}")
+        if pending:
+            from multiprocessing import Pool
+            n = 0
+            with Pool(workers, initializer=_worker_init,
+                      initargs=(str(repo_root),)) as pool:
+                for key, trades in pool.imap_unordered(_worker_run, pending,
+                                                       chunksize=1):
+                    with open(chunk, "a", encoding="utf-8") as f:
+                        f.write(json.dumps({"day": key[2], "trades": trades},
+                                           ensure_ascii=False) + "\n")
+                    n += 1
+                    total_done += 1
+                    if n % progress_every == 0 or n == len(pending):
+                        el = time.time() - t0
+                        last_day = max(t["day"] for t in pending[:n])
+                        log(f"[{stage}] {cfg_id}: {n}/{len(pending)} days, "
+                            f"last={last_day}, elapsed={el:.0f}s")
+    log(f"[{stage}] stage complete: {total_done} day-runs in "
+        f"{time.time()-t0:.0f}s")
+    return {"stage": stage, "day_runs": total_done,
+            "elapsed_sec": round(time.time() - t0, 1)}
+
+
+def load_stage_trades(out_dir: Path, stage: str, cfg_id: str) -> list:
+    chunk = Path(out_dir) / "chunks" / f"{stage}__{cfg_id}.jsonl"
+    trades = []
+    if not chunk.exists():
+        return trades
+    with open(chunk, encoding="utf-8") as f:
+        for line in f:
+            try:
+                trades.extend(json.loads(line)["trades"])
+            except Exception:
+                pass
+    trades.sort(key=lambda t: t["entry_ts"])
+    return trades

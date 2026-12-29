@@ -1,0 +1,39 @@
+{
+ "engine_period_days": 81,
+ "trades": 42,
+ "tolerance": 1e-09,
+ "net_pass": 42,
+ "net_fail": 0,
+ "max_abs_difference_full_precision": 0.0,
+ "verdict_engine": "PASS — independent recomputation from RAW prices matches engine net for every trade",
+ "rounded_csv_export_max_noise": 5.5050000007383915e-06,
+ "rounded_csv_note": "V6.2.2 CSV exported prices rounded to 4 and PnL to 5 decimals; recomputation from the ROUNDED columns deviates by up to this much — enough to fail an ultra-strict tolerance, NOT enough to explain a systematic all-42 FAIL",
+ "candidate_formula_catalog": {
+  "F_ok_raw_contract": {
+   "fails": 0,
+   "mean_diff": 0.0,
+   "max_diff": 0.0
+  },
+  "F_gross_minus_commission": {
+   "fails": 0,
+   "mean_diff": 8.591011500075616e-18,
+   "max_diff": 4.440892098500626e-16
+  },
+  "F_slip_double_counted": {
+   "fails": 42,
+   "mean_diff": -0.07324738095237392,
+   "max_diff": -0.044059999999987526
+  },
+  "F_exit_slip_variant": {
+   "fails": 42,
+   "mean_diff": -0.03656761904761549,
+   "max_diff": -0.021999999999991332
+  },
+  "F_commission_double_counted": {
+   "fails": 42,
+   "mean_diff": -0.1831183963095238,
+   "max_diff": -0.11014996999999999
+  }
+ },
+ "root_cause": "catalog shows: the exact contract and 'gross - commission' PASS for all trades; any checker that SUBTRACTS the exported slippage (or commission twice) on top of prices that already contain slippage fails on ALL trades with a constant signed difference equal to the subtracted cost — this is the only family of formulas that reproduces an all-42 FAIL; engine math verified exact at full precision"
+}

@@ -1,0 +1,4 @@
+﻿config,trades,net_pnl,gross_pnl,pf,winrate,expectancy,avg_win,avg_loss,max_loss,max_dd,max_losing_streak,avg_hold_min,commission_total,slippage_total,monthly_positive,monthly_total
+F4_BST,274,21.773628,64.93532,1.0964,0.208,0.079466,4.3466,1.0414,-4.2874,44.0168,15,192.1,43.161692,17.26468,2,5
+F4_BST_ATR,237,22.387282,59.86065,1.0979,0.2447,0.094461,4.3282,1.2774,-5.6431,38.473,12,235.3,37.473368,14.98935,2,5
+F5_FIX08,42,12.782637,20.47361,1.3018,0.4048,0.304349,3.2435,1.6943,-2.5369,13.2224,5,286.2,7.690973,3.07639,4,5
