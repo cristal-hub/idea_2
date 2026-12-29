@@ -46,11 +46,16 @@ def make_sim(repo_root: Path, family_id: str, stop: str, variant: str,
     fam_cfg = dict(eng.sim.ENTRY_FAMILIES[family_id])
 
     class _WindowDaySim(DaySim):
-        """DaySim with optional MSK entry-window; None == base behavior."""
+        """DaySim with optional MSK entry-window; None == base behavior.
+        V7.0.1: carries per-day diagnostic counters (ТЗ §3) — entry gates
+        (= warm & in-session & flat opportunities), opened positions,
+        closed positions and rejected invalid-stop entries are collected
+        without touching any trading logic."""
 
         def __init__(self, *a, _entry_window=None, **kw):
             super().__init__(*a, **kw)
             self._entry_window = _entry_window
+            self.diag = {"entry_gates": 0, "opened": 0, "closed": 0}
             if _entry_window is not None:
                 self._w_start = _msk_time(_entry_window[0])
                 self._w_end = _msk_time(_entry_window[1])
@@ -62,9 +67,17 @@ def make_sim(repo_root: Path, family_id: str, stop: str, variant: str,
                 t = ts.astimezone(eng.data_io.MSK).time()
                 if not (self._w_start <= t < self._w_end):
                     return False          # entry suppressed; exits untouched
-            return super()._maybe_enter(batch_idx, ts_us, ts, ts_iso,
-                                        b_close, b_high, b_low, bs, mst_dir,
-                                        bst_dir, macd_bull, bst_flip_up)
+            self.diag["entry_gates"] += 1
+            ok = super()._maybe_enter(batch_idx, ts_us, ts, ts_iso,
+                                      b_close, b_high, b_low, bs, mst_dir,
+                                      bst_dir, macd_bull, bst_flip_up)
+            if ok:
+                self.diag["opened"] += 1
+            return ok
+
+        def _close_position(self, ts_us, ts_iso, raw_price, reason):
+            super()._close_position(ts_us, ts_iso, raw_price, reason)
+            self.diag["closed"] += 1
 
     return _WindowDaySim(fam_cfg, stop, variant, cost_mult=cost_mult,
                          warmup_days=warmup, _entry_window=entry_window)
@@ -102,19 +115,37 @@ def trade_full(pos, day: str, cfg_id: str, cost_mult: float,
 
 
 def run_day(repo_root: Path, task: dict) -> list:
-    """Run one (config, day); returns full-precision trade dicts."""
+    """Run one (config, day); returns (trades, diagnostics).  The
+    diagnostics block (ТЗ §3) is written next to the trades in the chunk
+    file so the FIRST divergent stage vs the V6.2.2 reference can be
+    identified on the user's machine:
+      ticks/batches -> warmed -> entry_gates -> opened -> closed."""
     eng = init_engine(repo_root)
     dd = eng.data_io.get_day(task["day"])
     if dd is None:
-        return []
+        return [], {"stage": "no_day_data", "ticks": 0, "batches": 0,
+                    "warmed": False, "entry_gates": 0, "opened": 0,
+                    "closed": 0, "rejected_invalid_stop": 0,
+                    "unclosed_at_day_end": 0, "f5_signals": None}
     sim = make_sim(repo_root, task["family_id"], task["stop"],
                    task["variant"], task["warmup"],
                    cost_mult=task.get("cost_mult", 1.0),
                    entry_window=task.get("entry_window"))
     sim.run_day(dd)
-    return [trade_full(pos, task["day"], task["cfg_id"],
-                       task.get("cost_mult", 1.0), task.get("entry_window"))
-            for pos in sim.trades]
+    warmed = (sim.mst.atr is not None
+              and sim.macd.signal_ema is not None
+              and len(sim.bar_closes) >= 26)
+    diag = {"stage": "complete", "ticks": int(len(dd.ts_us)),
+            "batches": int(dd.n_batches), "warmed": bool(warmed),
+            "entry_gates": sim.diag["entry_gates"],
+            "opened": sim.diag["opened"], "closed": sim.diag["closed"],
+            "rejected_invalid_stop": len(sim.rejected_entries),
+            "unclosed_at_day_end": 1 if sim.position is not None else 0,
+            "f5_signals": None}
+    trades = [trade_full(pos, task["day"], task["cfg_id"],
+                         task.get("cost_mult", 1.0),
+                         task.get("entry_window")) for pos in sim.trades]
+    return trades, diag
 
 
 # ------------------------------------------------------- checkpointed runner
@@ -123,7 +154,8 @@ def _worker_init(repo_root: str):
 
 
 def _worker_run(task: dict) -> tuple:
-    return task["key"], run_day(_REPO_ROOT, task)
+    trades, diag = run_day(_REPO_ROOT, task)
+    return task["key"], trades, diag
 
 
 def run_stage(repo_root: Path, stage: str, tasks: list, out_dir: Path,
@@ -161,10 +193,12 @@ def run_stage(repo_root: Path, stage: str, tasks: list, out_dir: Path,
             n = 0
             with Pool(workers, initializer=_worker_init,
                       initargs=(str(repo_root),)) as pool:
-                for key, trades in pool.imap_unordered(_worker_run, pending,
-                                                       chunksize=1):
+                for key, trades, diag in pool.imap_unordered(_worker_run,
+                                                             pending,
+                                                             chunksize=1):
                     with open(chunk, "a", encoding="utf-8") as f:
-                        f.write(json.dumps({"day": key[2], "trades": trades},
+                        f.write(json.dumps({"day": key[2], "trades": trades,
+                                            "diag": diag},
                                            ensure_ascii=False) + "\n")
                     n += 1
                     total_done += 1

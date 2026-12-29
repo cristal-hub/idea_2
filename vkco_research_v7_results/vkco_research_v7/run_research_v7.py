@@ -39,6 +39,7 @@ from v7 import daylist                                   # noqa: E402
 from v7.engine_adapter import (init_engine, run_stage,   # noqa: E402
                                load_stage_trades)
 from v7 import f5_audit, repro as repro_mod              # noqa: E402
+from v7.npz_cache import verify_and_rebuild              # noqa: E402
 from v7 import intraday as intra                         # noqa: E402
 from v7 import holdout as hold                           # noqa: E402
 from v7 import robustness as rob                         # noqa: E402
@@ -64,10 +65,13 @@ def log(msg):
 # ------------------------------------------------------------------ check
 def stage_check(cfg: dict, repo_root: Path, out: Path, refresh_qa=False):
     log("=== [check] data quality + F5 reconciliation ===")
-    dq.build_report(repo_root, cfg, out / "data_quality_report.json",
-                    refresh=refresh_qa, log=log)
+    qa = dq.build_report(repo_root, cfg, out / "data_quality_report.json",
+                         refresh=refresh_qa, log=log)
     eng = init_engine(repo_root)
     days = eng.data_io.full_session_days()
+    # V7.0.1: verify the derived NPZ cache against the CSVs BEFORE any
+    # day-run (stale/truncated cache silently produced 0 trades)
+    verify_and_rebuild(repo_root, eng, days, qa["per_day"], log=log)
     warmups = {d: eng.data_io.prior_trading_days(d, k=10) for d in days}
     summary = f5_audit.run_f5_check(repo_root, cfg, days, warmups, out, log)
     log(f"=== [check] done: F5 {summary['net_pass']}/{summary['trades']} "
@@ -99,6 +103,9 @@ def stage_full(cfg: dict, repo_root: Path, out: Path, refresh_qa=False):
     t0 = time.time()
     qa = dq.build_report(repo_root, cfg, out / "data_quality_report.json",
                          refresh=refresh_qa, log=log)
+    eng0 = init_engine(repo_root)
+    verify_and_rebuild(repo_root, eng0, list(qa["per_day"].keys()),
+                       qa["per_day"], log=log)
     days, excluded = daylist.select_days(repo_root, cfg, qa["per_day"])
     log(f"[full] selected {len(days)} trading days, {len(excluded)} "
         f"excluded (excluded_days.json)")

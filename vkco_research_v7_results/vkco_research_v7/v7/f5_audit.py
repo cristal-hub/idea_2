@@ -56,6 +56,89 @@ def _independent_net(entry_decision: float, exit_raw: float,
     return net, comm, slip
 
 
+def _read_chunk_diags(out_dir: Path, stage: str, cfg_id: str) -> dict:
+    chunk = Path(out_dir) / "chunks" / f"{stage}__{cfg_id}.jsonl"
+    diags = {}
+    if not chunk.exists():
+        return diags
+    with open(chunk, encoding="utf-8") as f:
+        for line in f:
+            try:
+                rec = json.loads(line)
+                if "diag" in rec:
+                    diags[rec["day"]] = rec["diag"]
+            except Exception:
+                pass
+    return diags
+
+
+def _record_f5_signals(repo_root, cfg, days, warmups, out_dir, log):
+    """Count the exit-independent F5 signal stream per day (record mode) —
+    the exact 'F5 signal' counter of ТЗ §3."""
+    from v7.engine_adapter import init_engine
+    eng = init_engine(Path(repo_root))
+    counts = {}
+    fam_cfg = dict(eng.sim.ENTRY_FAMILIES["F5_a_x1"])
+    for d in days:
+        try:
+            dd = eng.data_io.get_day(d)
+            sim = eng.sim.DaySim(fam_cfg, "FIX08", "X1", warmup_days=warmups[d])
+            counts[d] = len(sim.record_signals(dd))
+        except Exception as e:
+            counts[d] = None
+            log(f"[f5] signal count failed for {d}: {e}")
+    total = sum(v for v in counts.values() if v)
+    log(f"[f5] signal stream total: {total} signals over {len(days)} days "
+        f"(V6.2.1 reference: 60; V6.2.2 reference: 55)")
+    return counts
+
+
+def _first_divergent_stage(diags: dict, expected_trades: int) -> dict:
+    """Identify the FIRST stage where the machine diverges from the known
+    V6.2.2 reference chain:
+      data(ticks>0) -> batches>0 -> warmed -> signals -> entry_gates>0
+      -> opened>0 -> closed==opened."""
+    if not diags:
+        return {"first_divergent_stage": "no_diagnostics",
+                "details": "chunk files contain no diag blocks"}
+    agg = {
+        "days": len(diags),
+        "days_with_zero_ticks": sum(1 for d in diags.values()
+                                    if not d.get("ticks")),
+        "days_with_zero_batches": sum(1 for d in diags.values()
+                                      if not d.get("batches")),
+        "days_not_warmed": sum(1 for d in diags.values()
+                               if not d.get("warmed")),
+        "days_zero_signals": sum(1 for d in diags.values()
+                                 if d.get("f5_signals") == 0),
+        "days_zero_entry_gates": sum(1 for d in diags.values()
+                                     if not d.get("entry_gates")),
+        "days_zero_opened": sum(1 for d in diags.values()
+                                if not d.get("opened")),
+        "opened_total": sum(d.get("opened", 0) for d in diags.values()),
+        "closed_total": sum(d.get("closed", 0) for d in diags.values()),
+        "rejected_invalid_stop_total": sum(
+            d.get("rejected_invalid_stop", 0) for d in diags.values()),
+        "unclosed_at_day_end_total": sum(
+            d.get("unclosed_at_day_end", 0) for d in diags.values()),
+    }
+    if agg["days_with_zero_ticks"] or agg["days_with_zero_batches"]:
+        first = "data/npz-cache (0 ticks or 0 batches)"
+    elif agg["days_not_warmed"]:
+        first = "warmup (indicators never warmed)"
+    elif agg["days_zero_signals"]:
+        first = "signal stage (no F5 signals recorded)"
+    elif agg["days_zero_entry_gates"]:
+        first = "entry-gate stage"
+    elif agg["days_zero_opened"]:
+        first = "entry stage (gates>0 but nothing opened: stop/signal)"
+    elif agg["closed_total"] != agg["opened_total"]:
+        first = "exit stage (opened != closed)"
+    else:
+        first = "none (chain complete)"
+    return {"first_divergent_stage": first, "aggregate": agg}
+
+
 def run_f5_check(repo_root: Path, cfg: dict, days: list, warmups: dict,
                  out_dir: Path, log=print) -> dict:
     out_dir = Path(out_dir)
@@ -69,6 +152,25 @@ def run_f5_check(repo_root: Path, cfg: dict, days: list, warmups: dict,
               workers=cfg.get("workers", 2),
               progress_every=cfg.get("progress_every", 10), log=log)
     trades = load_stage_trades(out_dir, "f5repro", "F5_FIX08")
+
+    # ---- V7.0.1: per-day diagnostics (ТЗ §3) + first divergent stage
+    diags = _read_chunk_diags(out_dir, "f5repro", "F5_FIX08")
+    sig_counts = _record_f5_signals(repo_root, cfg, days, warmups, out_dir,
+                                    log)
+    for d, dg in diags.items():
+        dg["f5_signals"] = sig_counts.get(d)
+    stage_diag = _first_divergent_stage(diags, expected_trades=42)
+    if not trades:
+        raise RuntimeError(
+            "F5_REPRO FAIL: 0 trades on all days — an empty sample cannot "
+            "be a successful reconciliation.  First divergent stage: "
+            f"{stage_diag['first_divergent_stage']}.  "
+            f"Details: {json.dumps(stage_diag, ensure_ascii=False)}; "
+            "run python vkco_research_v7/diagnose_env.py for machine facts")
+    expected = 42
+    if len(trades) != expected:
+        log(f"[f5] WARNING: {len(trades)} trades vs {expected} expected "
+            f"on the V6.2.2 period")
 
     # ---- reconciliation table (ТЗ §5 columns)
     rows = []
@@ -131,6 +233,10 @@ def run_f5_check(repo_root: Path, cfg: dict, days: list, warmups: dict,
     summary = {
         "engine_period_days": len(days),
         "trades": len(trades),
+        "expected_trades_v622": 42,
+        "trades_match_reference": len(trades) == 42,
+        "first_divergent_stage": stage_diag,
+        "per_day_diagnostics": {d: diags[d] for d in sorted(diags)},
         "tolerance": TOL,
         "net_pass": n_pass,
         "net_fail": len(trades) - n_pass,

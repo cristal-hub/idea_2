@@ -315,3 +315,104 @@ def test_checkpoint_resume_no_duplicates(eng, tmp_path):
     t2 = load_stage_trades(tmp_path, "t", "F5_FIX08")
     assert len(t1) == len(t2) > 0
     assert [x["trade_id"] for x in t1] == [x["trade_id"] for x in t2]
+
+
+# =========================================================================
+# V7.0.1 — F5_REPRO fixes (root causes #1 and #2)
+# =========================================================================
+def test_npz_cache_rebuild_on_truncation(eng):
+    """A truncated/stale npz (built mid-download) previously produced 0
+    trades SILENTLY; verify_and_rebuild must detect the mismatch against
+    the CSV EXCHANGE count and rebuild the derived cache in place."""
+    if not HAVE_DATA:
+        pytest.skip("tick data not available")
+    from v7.npz_cache import verify_and_rebuild
+    day = "2026-08-25"
+    csv_p = REPO / "data" / "ticks_tbank" / f"VKCO_ticks_{day}.csv"
+    import pandas as pd
+    df = pd.read_csv(csv_p, usecols=["TRADE_SOURCE"], dtype=str)
+    n_csv = int((df["TRADE_SOURCE"] == "EXCHANGE").sum())
+    npz_p = Path(eng.data_io.NPZ_DIR) / f"VKCO_ticks_{day}.npz"
+    # poison: keep only the first 300 rows
+    with np.load(npz_p) as z:
+        saved = {k: z[k] for k in z.files}
+    try:
+        np.savez_compressed(npz_p, **{k: v[:300] for k, v in saved.items()})
+        dd = eng.data_io.get_day(day)
+        assert int(len(dd.ts_us)) == 300    # poisoned: truncated content
+        rep = verify_and_rebuild(REPO, eng, [day],
+                                 {day: {"exchange_rows": n_csv}})
+        assert rep["rebuilt"] == 1
+        dd2 = eng.data_io.get_day(day)      # cache refreshed
+        assert int(len(dd2.ts_us)) == n_csv
+        assert rep["rebuilt_days"][0]["rows_after"] == n_csv
+    finally:
+        np.savez_compressed(npz_p, **saved)  # restore the cache exactly
+
+
+def test_f5_empty_sample_fails_loudly(eng, tmp_path, monkeypatch):
+    """An empty sample must be an explicit FAIL with the first divergent
+    stage — never a successful reconciliation and never an IndexError."""
+    if not HAVE_DATA:
+        pytest.skip("tick data not available")
+    from v7 import f5_audit
+    days = eng.data_io.full_session_days()[:3]
+    warmups = {d: eng.data_io.prior_trading_days(d, k=10) for d in days}
+    zero_diag = {"stage": "complete", "ticks": 0, "batches": 0,
+                 "warmed": False, "entry_gates": 0, "opened": 0,
+                 "closed": 0, "rejected_invalid_stop": 0,
+                 "unclosed_at_day_end": 0, "f5_signals": 0}
+
+    def fake_run_stage(repo_root, stage, tasks, out_dir, **kw):
+        out = Path(out_dir) / "chunks"
+        out.mkdir(parents=True, exist_ok=True)
+        with open(out / "f5repro__F5_FIX08.jsonl", "w",
+                  encoding="utf-8") as f:
+            for t in tasks:
+                f.write(json.dumps({"day": t["day"], "trades": [],
+                                    "diag": zero_diag}) + "\n")
+    monkeypatch.setattr(f5_audit, "run_stage", fake_run_stage)
+    monkeypatch.setattr(f5_audit, "_record_f5_signals",
+                        lambda *a, **k: {d: 0 for d in days})
+    with pytest.raises(RuntimeError, match="0 trades"):
+        f5_audit.run_f5_check(REPO, {"configs": {"F5_FIX08": {
+            "family": "F5_a_x1", "stop": "FIX08", "variant": "X1"}},
+            "workers": 2, "progress_every": 10},
+            days, warmups, tmp_path, log=lambda m: None)
+
+
+def test_first_divergent_stage_mapping():
+    """The diagnostic chain maps aggregate symptoms to the first broken
+    stage (ТЗ §4)."""
+    from v7.f5_audit import _first_divergent_stage
+    D = lambda **kw: {"ticks": 1, "batches": 1, "warmed": True,
+                      "f5_signals": 3, "entry_gates": 5, "opened": 2,
+                      "closed": 2, "rejected_invalid_stop": 0,
+                      "unclosed_at_day_end": 0, **kw}
+    cases = [
+        (D(ticks=0, batches=0), "data/npz-cache"),
+        (D(warmed=False), "warmup"),
+        (D(f5_signals=0), "signal stage"),
+        (D(entry_gates=0), "entry-gate stage"),
+        (D(opened=0), "entry stage"),
+        (D(closed=1), "exit stage"),
+    ]
+    for diag, expect in cases:
+        r = _first_divergent_stage({"d": diag}, expected_trades=42)
+        assert r["first_divergent_stage"].startswith(expect), \
+            f"{expect}: {r}"
+    ok = _first_divergent_stage({"d": D()}, expected_trades=42)
+    assert ok["first_divergent_stage"] == "none (chain complete)"
+
+
+def test_import_engine_adds_v61_path():
+    """Root cause #1: the delivered engine must find v61_engine at any
+    layout; import_engine adds the repo-root v6.1 engine dir to sys.path."""
+    if ENGINE is None:
+        pytest.skip("engine not found")
+    from v7.paths import import_engine
+    import importlib.util as u
+    ns = import_engine(REPO)
+    assert u.find_spec("v61_engine") is not None or \
+        ns.v61_source == "v61_indicators"
+    assert ns.sim.DaySim is not None

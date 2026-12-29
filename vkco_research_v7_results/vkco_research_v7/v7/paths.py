@@ -60,10 +60,22 @@ def find_engine_dir(repo_root: Path) -> Path:
 def import_engine(repo_root: Path):
     """Import the V6.2.2 engine modules (or the delivered fallback) and
     make sure its data_io points at the detected repo root.  Returns the
-    imported modules namespace."""
+    imported modules namespace.
+
+    V7.0.1 FIX (F5_REPRO root cause #1): the delivered V6.2.1 engine's
+    sim.py imports SuperTrend/MACD/EMA from v61_engine via
+    parents[2]/vkco_robust_research_v6_1/engine, which does NOT exist in
+    the delivery layout -> ModuleNotFoundError before any day-run.  The
+    repo-root vkco_robust_research_v6_1/engine is now added to sys.path
+    first; if it is absent entirely, the sim module is patched to use the
+    engine-local v61_indicators copy (numerically identical, shipped with
+    vkco_robust_research_v6_2_2/engine/v61_indicators.py)."""
     eng = find_engine_dir(repo_root)
     if str(eng) not in sys.path:
         sys.path.insert(0, str(eng))
+    v61_dir = repo_root / "vkco_robust_research_v6_1" / "engine"
+    if v61_dir.is_dir() and str(v61_dir) not in sys.path:
+        sys.path.insert(0, str(v61_dir))
     import data_io as eng_data_io        # from the located engine dir
     import sim as eng_sim
     import exit_manager as eng_exit_manager
@@ -75,7 +87,38 @@ def import_engine(repo_root: Path):
         else:                             # delivered V6.2.1 fallback
             eng_data_io.ROOT = repo_root
             eng_data_io.NPZ_DIR = repo_root / "data" / "ticks_npz"
+    if not _v61_importable():
+        _patch_sim_indicators(eng_sim)
     from types import SimpleNamespace
     return SimpleNamespace(engine_dir=eng, data_io=eng_data_io, sim=eng_sim,
                            exit_manager=eng_exit_manager,
-                           metrics=eng_metrics)
+                           metrics=eng_metrics,
+                           v61_source=getattr(eng_sim, "V61_INDICATORS_SOURCE",
+                                              "v61_engine"))
+
+
+def _v61_importable() -> bool:
+    try:
+        import importlib.util as _u
+        return _u.find_spec("v61_engine") is not None
+    except Exception:
+        return False
+
+
+def _patch_sim_indicators(eng_sim) -> None:
+    """Delivered V6.2.1 layout without vkco_robust_research_v6_1: patch the
+    engine's sim module to use the local verbatim indicator copy (V6.2.2
+    ships engine/v61_indicators.py for exactly this case)."""
+    cand = Path(eng_sim.__file__).resolve().parent / "v61_indicators.py"
+    if cand.exists():
+        if str(cand.parent) not in sys.path:
+            sys.path.insert(0, str(cand.parent))
+        import v61_indicators as ind
+        eng_sim.SuperTrend = ind.SuperTrend
+        eng_sim.MACD = ind.MACD
+        eng_sim.EMA = ind.EMA
+        eng_sim.V61_INDICATORS_SOURCE = "v61_indicators"
+    else:
+        raise RuntimeError(
+            "v61_engine is not importable and no v61_indicators.py copy "
+            f"found next to {eng_sim.__file__} — cannot build the engine")

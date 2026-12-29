@@ -93,7 +93,8 @@ def build_report(data_root: Path, cfg: dict, out_path: Path,
                  refresh: bool = False, log=print) -> dict:
     if out_path.exists() and not refresh:
         rep = json.loads(out_path.read_text(encoding="utf-8"))
-        log(f"[qa] cached report loaded ({rep['summary']['main_files']} files)")
+        log(f"[qa] cached report loaded "
+            f"({rep['summary'].get('tick_files_main', '?')} files)")
         return rep
     t0 = time.time()
     tick_days = []
