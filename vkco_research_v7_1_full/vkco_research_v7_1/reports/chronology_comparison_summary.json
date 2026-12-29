@@ -1,0 +1,6 @@
+{
+ "policy_A": "NORMALIZED: all 509 valid days; stable sort by timestamp at load (file order kept within equal timestamps; no invented market order)",
+ "policy_B": "STRICT: exclude the days with chronology violations",
+ "ambiguous_note": "same-timestamp groups with >1 distinct price are irreducible: neither policy can restore the true market order; file order is kept",
+ "interpretation": "chronology_comparison.csv compares per-config outcomes under both policies; conclusions must hold under BOTH to be robust"
+}

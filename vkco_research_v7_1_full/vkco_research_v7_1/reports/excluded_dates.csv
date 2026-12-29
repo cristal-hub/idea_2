@@ -1,0 +1,50 @@
+﻿date,category,reason,action
+2024-12-31,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2025-01-01,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2025-01-02,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2025-01-07,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2025-05-01,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2025-05-09,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2025-06-12,DEALER_ONLY,"tick file has 0 EXCHANGE rows (DEALER only), no candles",excluded from NORMALIZED and STRICT runs
+2025-11-04,DEALER_ONLY,"tick file has 0 EXCHANGE rows (DEALER only), no candles",excluded from NORMALIZED and STRICT runs
+2025-12-31,DEALER_ONLY,"tick file has 0 EXCHANGE rows (DEALER only), no candles",excluded from NORMALIZED and STRICT runs
+2026-01-01,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2026-01-02,DEALER_ONLY,"tick file has 0 EXCHANGE rows (DEALER only), no candles",excluded from NORMALIZED and STRICT runs
+2026-01-07,DEALER_ONLY,"tick file has 0 EXCHANGE rows (DEALER only), no candles",excluded from NORMALIZED and STRICT runs
+2026-10-25,DEALER_ONLY,"tick file has 0 EXCHANGE rows (DEALER only), no candles",excluded from NORMALIZED and STRICT runs
+2026-10-26,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-10-27,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-10-28,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-10-29,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-10-30.partial,PARTIAL,partial download file; superseded by the MAIN file where present; not mixed into runs,excluded; MAIN file used instead
+2026-11-02,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-04,NO_TICK_FILE,weekend-adjusted weekday without a tick file (exchange holiday),not a trading day; not an exclusion
+2026-11-05,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-06.partial,PARTIAL,partial download file; superseded by the MAIN file where present; not mixed into runs,excluded; MAIN file used instead
+2026-11-09,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-10,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-11,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-12,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-13.partial,PARTIAL,partial download file; superseded by the MAIN file where present; not mixed into runs,excluded; MAIN file used instead
+2026-11-17,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-18,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-19,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-20.partial,PARTIAL,partial download file; superseded by the MAIN file where present; not mixed into runs,excluded; MAIN file used instead
+2026-11-23,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-24,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-25,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-26,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-11-30,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-01,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-03,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-07,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-08,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-09,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-10,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-15,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-16,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-17,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-18.partial,PARTIAL,partial download file; superseded by the MAIN file where present; not mixed into runs,excluded; MAIN file used instead
+2026-12-21,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-22,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT
+2026-12-23,CHRONOLOGY_FLAGS,timestamp-order violations (large prints interleaved out of file order),kept in NORMALIZED (stable sort); excluded in STRICT

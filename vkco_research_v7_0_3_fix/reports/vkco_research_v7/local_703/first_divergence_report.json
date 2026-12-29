@@ -1,0 +1,191 @@
+{
+ "day": "2026-08-25",
+ "reference_dataset_note": "the V6.2.2 control (F5 signals=55, F5_FIX08 trades=42) was produced on the GLM sandbox dataset: ticks 36 HEAD blobs (fa7608f) + 59 restored from git history def02e9, candles 90 restored from def02e9; if the original path below does not reproduce the control on THIS machine, the local dataset or engine copy differs — compare reference_dataset_manifest.json",
+ "original_v622_path": {
+  "path": "original_v622_engine",
+  "engine_dir": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\vkco_robust_research_v6_2_2\\engine",
+  "data_io_file": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\vkco_robust_research_v6_2_2\\engine\\data_io.py",
+  "sim_file": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\vkco_robust_research_v6_2_2\\engine\\sim.py",
+  "indicator_source": "v61_engine",
+  "data_io_ROOT": "C:\\Users\\Cristal\\Desktop\\idea_2-git",
+  "npz_dir": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\data\\ticks_npz",
+  "csv_path": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\data\\ticks_tbank\\VKCO_ticks_2026-08-25.csv",
+  "csv_rows": 56820,
+  "npz_path": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\data\\ticks_npz\\VKCO_ticks_2026-08-25.npz",
+  "npz_rows": 56820,
+  "npz_sha": "ea6149039541c9ed3a205f8c57b434714989f2b0147318c654d58f1a7b95758d",
+  "csv_converted_sha": "ea6149039541c9ed3a205f8c57b434714989f2b0147318c654d58f1a7b95758d",
+  "csv_vs_npz": {
+   "rows_equal": true,
+   "sha_equal": true,
+   "n_rows_diff": null,
+   "first_diff_idx": null,
+   "max_price_diff": null,
+   "max_ts_diff_us": null
+  },
+  "price_stats": {
+   "min": 118.2,
+   "max": 124.95,
+   "mean": 121.28800510383667,
+   "qty_total": 14843841
+  },
+  "candle_rows_warmup_total": 10047,
+  "warmup_days": [
+   "2026-08-11",
+   "2026-08-12",
+   "2026-08-13",
+   "2026-08-14",
+   "2026-08-17",
+   "2026-08-18",
+   "2026-08-19",
+   "2026-08-20",
+   "2026-08-21",
+   "2026-08-24"
+  ],
+  "warmup_days_count": 10,
+  "batches": 27830,
+  "ticks": 56820,
+  "mst_up_flips": 1,
+  "mst_down_flips": 0,
+  "bst_up_flips": 1,
+  "bst_down_flips": 0,
+  "macd_crosses": 142,
+  "f5_conditions": {
+   "mst_up_30min": 0,
+   "bst_up": 20112,
+   "touch": 7724,
+   "reclaim": 20112,
+   "all_four": 0
+  },
+  "indicator_samples": [
+   {
+    "kind": "first_signal",
+    "minute_msk": 1173,
+    "mst_dir": 1,
+    "mst_line": 120.21573331237016,
+    "bst_dir": 1,
+    "bst_line": 120.27102415088116,
+    "macd": 0.07340791534966229,
+    "macd_signal": 0.03030604429061527
+   }
+  ],
+  "signals": [],
+  "signal_count": 0,
+  "trades": [],
+  "trade_count": 0,
+  "opened": 0,
+  "closed": 0,
+  "unclosed_at_day_end": 0,
+  "final_indicator_state": {
+   "mst_dir": 1,
+   "mst_atr": 0.5522633383120853,
+   "bst_dir": 1,
+   "macd_signal_ema": 0.06991052162471942,
+   "bar_closes": 400
+  },
+  "seq_final_indicator_state": {
+   "mst_dir": 1,
+   "mst_atr": 0.5522633383120853,
+   "bst_dir": 1,
+   "macd_signal_ema": 0.06991052162471942,
+   "bar_closes": 400
+  }
+ },
+ "v7_path": {
+  "path": "v7_engine_adapter",
+  "engine_dir": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\vkco_robust_research_v6_2_2\\engine",
+  "data_io_file": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\vkco_robust_research_v6_2_2\\engine\\data_io.py",
+  "sim_file": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\vkco_robust_research_v6_2_2\\engine\\sim.py",
+  "indicator_source": "v61_engine",
+  "data_io_ROOT": "C:\\Users\\Cristal\\Desktop\\idea_2-git",
+  "npz_dir": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\data\\ticks_npz",
+  "csv_path": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\data\\ticks_tbank\\VKCO_ticks_2026-08-25.csv",
+  "csv_rows": 56820,
+  "npz_path": "C:\\Users\\Cristal\\Desktop\\idea_2-git\\data\\ticks_npz\\VKCO_ticks_2026-08-25.npz",
+  "npz_rows": 56820,
+  "npz_sha": "ea6149039541c9ed3a205f8c57b434714989f2b0147318c654d58f1a7b95758d",
+  "csv_vs_npz": {
+   "rows_equal": true,
+   "sha_equal": true,
+   "n_rows_diff": null,
+   "first_diff_idx": null,
+   "max_price_diff": null,
+   "max_ts_diff_us": null
+  },
+  "candle_rows_warmup_total": 10047,
+  "warmup_days": [
+   "2026-08-11",
+   "2026-08-12",
+   "2026-08-13",
+   "2026-08-14",
+   "2026-08-17",
+   "2026-08-18",
+   "2026-08-19",
+   "2026-08-20",
+   "2026-08-21",
+   "2026-08-24"
+  ],
+  "warmup_days_count": 10,
+  "batches": 27830,
+  "ticks": 56820,
+  "mst_up_flips": 1,
+  "bst_up_flips": 1,
+  "macd_crosses": 142,
+  "f5_conditions": {
+   "mst_up_30min": 0,
+   "bst_up": 20112,
+   "touch": 7724,
+   "reclaim": 20112,
+   "all_four": 0
+  },
+  "indicator_samples": [
+   {
+    "kind": "first_signal",
+    "minute_msk": 1173,
+    "mst_dir": 1,
+    "mst_line": 120.21573331237016,
+    "bst_dir": 1,
+    "bst_line": 120.27102415088116,
+    "macd": 0.07340791534966229,
+    "macd_signal": 0.03030604429061527
+   }
+  ],
+  "signals": [],
+  "signal_count": 0,
+  "trades": [],
+  "trade_count": 0,
+  "opened": 0,
+  "closed": 0,
+  "unclosed_at_day_end": 0
+ },
+ "first_divergence": {
+  "first_divergent_stage": "none",
+  "field": null,
+  "reference_v622": null,
+  "actual_v7": null
+ },
+ "reference_dataset_comparison": {
+  "fields": [
+   "csv_exchange_rows",
+   "npz_rows",
+   "batches",
+   "candle_rows",
+   "npz_arrays_sha256"
+  ],
+  "reference_manifest": [
+   56820,
+   56820,
+   29097,
+   1006,
+   "0e9819da107a839fd5de3c277ae6e25adf627636338974e40b5e65c96a33566a"
+  ],
+  "this_machine": [
+   56820,
+   56820,
+   27830,
+   1006,
+   "ea6149039541c9ed3a205f8c57b434714989f2b0147318c654d58f1a7b95758d"
+  ],
+  "identical": false
+ }
+}

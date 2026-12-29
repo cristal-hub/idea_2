@@ -1,0 +1,9 @@
+{
+ "summary": {
+  "days_checked": 81,
+  "npz_vs_csv_content_mismatches": 0,
+  "npz_vs_reference_manifest_mismatches": 0,
+  "conclusion": "npz cache content is IDENTICAL to the current CSVs",
+  "provenance": "the local dataset is byte-identical to the dataset that produced the V6.2.2 control (55 signals / 42 trades)"
+ }
+}

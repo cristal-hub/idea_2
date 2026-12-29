@@ -1,0 +1,97 @@
+{
+  "research": "VKCO V7 — two-year F4/F5 study on the V6.2.2 engine",
+  "mode": "historical simulation only; virtual trades; no live orders",
+  "data_root": null,
+  "period": {
+    "start": "2024-12-26",
+    "end": "2026-12-25"
+  },
+  "diagnostic_days_excluded": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "dealer_only_days_excluded": [
+    "2025-06-12",
+    "2025-11-04",
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-07",
+    "2026-10-25"
+  ],
+  "exclude_partial_files": true,
+  "require_candles_for_day": true,
+  "exclude_days_with_chronology_violations": false,
+  "warmup": {
+    "days": 10,
+    "earliest": "2024-11-01"
+  },
+  "costs": {
+    "commission_per_side": 0.0005,
+    "slippage_per_side": 0.0002,
+    "stress_multipliers": [
+      1.0,
+      1.5,
+      2.0
+    ]
+  },
+  "configs": {
+    "F4_BST": {
+      "family": "F4_n60_x1",
+      "stop": "BST",
+      "variant": "X1"
+    },
+    "F4_BST_ATR": {
+      "family": "F4_n60_x1",
+      "stop": "BST_ATR",
+      "variant": "X1"
+    },
+    "F5_FIX08": {
+      "family": "F5_a_x1",
+      "stop": "FIX08",
+      "variant": "X1"
+    }
+  },
+  "priority": [
+    "F4_BST",
+    "F4_BST_ATR"
+  ],
+  "sessions": {
+    "A": null,
+    "B": [
+      "09:15",
+      "19:00"
+    ],
+    "C": [
+      "10:00",
+      "19:00"
+    ],
+    "D": [
+      "09:15",
+      "20:00"
+    ]
+  },
+  "window_rule_frozen": "the trade window for the holdout check is chosen on the TRAIN part only by the rule fixed BEFORE any analysis: argmax Net among B/C/D, tie -> higher PF; the holdout part is never used for selection",
+  "split": {
+    "train_end": "2026-06-30",
+    "holdout_start": "2026-07-01",
+    "note": "fixed chronologically BEFORE any two-year results existed (a priori boundary, see README)"
+  },
+  "impulse_threshold_rub": 5.0,
+  "reconciliation_tolerance": 1e-09,
+  "export_precision": "full (Python float repr, round-trip exact)",
+  "workers": 2,
+  "progress_every": 10,
+  "trade_journal_zip_threshold_mb": 20,
+  "repro_reference": [
+    "vkco_robust_research_v6_2_2/results/modeB",
+    "vkco_robust_research_v6_2_1_delivery/vkco_robust_research_v6_2_1/results/modeB",
+    "vkco_robust_research_v6_2_1/results/modeB"
+  ],
+  "chronology_policy": "violations are REPORTED per day in data_quality_report.json; days are kept because the engine load path performs a documented stable sort by timestamp (file order preserved within equal timestamps, original files untouched); set exclude_days_with_chronology_violations=true for a strict variant. NOTE: the user verified 0 violations in MAIN files for 2026-10-30/11-06/11-13/11-20/12-18; the GLM sandbox copies of 2026-10-26..2026-12-23 contain interleave artifacts (large prints inserted out of file order) that the stable sort corrects."
+}

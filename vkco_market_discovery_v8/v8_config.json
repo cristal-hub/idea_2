@@ -1,0 +1,26 @@
+{
+  "research": "VKCO V8 — market discovery study (episodes, precursors, predictability)",
+  "mode": "historical research only; virtual; no live trading",
+  "period": {"start": "2024-12-26", "end": "2026-12-25"},
+  "session_msk": {"main_open": "07:00", "analyze_from": "07:05", "analyze_to": "22:45", "session_end_close": "22:59"},
+  "zigzag_thresholds_pct": [0.3, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0],
+  "forward_horizons_sec": [30, 60, 180, 300, 600, 900, 1800, 3600],
+  "prediction": {
+    "sample_step_sec": 10,
+    "targets_pct": [0.5, 1.0, 2.0, 3.0],
+    "horizons_min": [15, 30],
+    "adverse_stop_pct": 0.5,
+    "feature_window_sec": 300,
+    "models": ["logreg", "histgb"]
+  },
+  "splits": {
+    "train_end": "2025-08-31",
+    "validation_end": "2026-04-30",
+    "holdout_start": "2026-05-01",
+    "note": "fixed a priori before any V8 result existed; holdout overlaps the calendar of previous studies - NOT fully independent, disclosed"
+  },
+  "costs": {"commission_per_side": 0.0005, "slippage_per_side": 0.0002, "stress_multipliers": [1.0, 1.5, 2.0]},
+  "chronology": {"strict_exclude_violating_days": true, "stable_sort_note": "documented load-time stable sort; within-timestamp order is file order, never invented"},
+  "microstructure_note": "DIRECTION (BUY/SELL) taken as reported by the source export; treated as aggressor side with caveat; no order book reconstruction",
+  "tod_baseline_source": "TRAIN split only (no lookahead)"
+}
