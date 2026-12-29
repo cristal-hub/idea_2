@@ -1,4 +1,5344 @@
 {
+  "2024-12-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 42176
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 809
+    }
+  },
+  "2024-12-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 58837
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 810
+    }
+  },
+  "2024-12-28": {
+    "skipped": "weekend"
+  },
+  "2024-12-29": {
+    "skipped": "weekend"
+  },
+  "2024-12-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40122
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 812
+    }
+  },
+  "2024-12-31": {
+    "ticks": {
+      "status": "unavailable",
+      "rows": 0
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-01-01": {
+    "ticks": {
+      "status": "unavailable",
+      "rows": 0
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-01-02": {
+    "ticks": {
+      "status": "unavailable",
+      "rows": 0
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-01-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23821
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 787
+    }
+  },
+  "2025-01-04": {
+    "skipped": "weekend"
+  },
+  "2025-01-05": {
+    "skipped": "weekend"
+  },
+  "2025-01-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21494
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 784
+    }
+  },
+  "2025-01-07": {
+    "ticks": {
+      "status": "unavailable",
+      "rows": 0
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-01-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20590
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 801
+    }
+  },
+  "2025-01-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25710
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 804
+    }
+  },
+  "2025-01-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35784
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 809
+    }
+  },
+  "2025-01-11": {
+    "skipped": "weekend"
+  },
+  "2025-01-12": {
+    "skipped": "weekend"
+  },
+  "2025-01-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 47982
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 810
+    }
+  },
+  "2025-01-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23588
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 802
+    }
+  },
+  "2025-01-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 203582
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 812
+    }
+  },
+  "2025-01-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 95937
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 811
+    }
+  },
+  "2025-01-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 95296
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 812
+    }
+  },
+  "2025-01-18": {
+    "skipped": "weekend"
+  },
+  "2025-01-19": {
+    "skipped": "weekend"
+  },
+  "2025-01-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 101998
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 812
+    }
+  },
+  "2025-01-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 49864
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 811
+    }
+  },
+  "2025-01-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 73404
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 812
+    }
+  },
+  "2025-01-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31458
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 809
+    }
+  },
+  "2025-01-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 37800
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 807
+    }
+  },
+  "2025-01-25": {
+    "skipped": "weekend"
+  },
+  "2025-01-26": {
+    "skipped": "weekend"
+  },
+  "2025-01-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35601
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-01-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33529
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-01-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29501
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-01-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21761
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 967
+    }
+  },
+  "2025-01-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39322
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-02-01": {
+    "skipped": "weekend"
+  },
+  "2025-02-02": {
+    "skipped": "weekend"
+  },
+  "2025-02-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 61462
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-02-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 67249
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-02-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 74100
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-02-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38965
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-02-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 55805
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-02-08": {
+    "skipped": "weekend"
+  },
+  "2025-02-09": {
+    "skipped": "weekend"
+  },
+  "2025-02-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 85028
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-02-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52531
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-02-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 102115
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-02-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 96720
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 802
+    }
+  },
+  "2025-02-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 69264
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-02-15": {
+    "skipped": "weekend"
+  },
+  "2025-02-16": {
+    "skipped": "weekend"
+  },
+  "2025-02-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52412
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-02-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 46412
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-02-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 44079
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2025-02-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 50725
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-02-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25941
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 970
+    }
+  },
+  "2025-02-22": {
+    "skipped": "weekend"
+  },
+  "2025-02-23": {
+    "skipped": "weekend"
+  },
+  "2025-02-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 56523
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-02-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 62143
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-02-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 87510
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-02-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 37632
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-02-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 46312
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-03-01": {
+    "skipped": "weekend"
+  },
+  "2025-03-02": {
+    "skipped": "weekend"
+  },
+  "2025-03-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38487
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-03-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 54107
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-03-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 44761
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-03-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24033
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-03-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28466
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2025-03-08": {
+    "skipped": "weekend"
+  },
+  "2025-03-09": {
+    "skipped": "weekend"
+  },
+  "2025-03-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19097
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 978
+    }
+  },
+  "2025-03-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24247
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2025-03-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24515
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 953
+    }
+  },
+  "2025-03-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33492
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2025-03-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28935
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-03-15": {
+    "skipped": "weekend"
+  },
+  "2025-03-16": {
+    "skipped": "weekend"
+  },
+  "2025-03-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27440
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 978
+    }
+  },
+  "2025-03-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35543
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2025-03-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25114
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 970
+    }
+  },
+  "2025-03-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 249413
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-03-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 142694
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-03-22": {
+    "skipped": "weekend"
+  },
+  "2025-03-23": {
+    "skipped": "weekend"
+  },
+  "2025-03-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 47766
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-03-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33575
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-03-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18409
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-03-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 36384
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-03-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41273
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2025-03-29": {
+    "skipped": "weekend"
+  },
+  "2025-03-30": {
+    "skipped": "weekend"
+  },
+  "2025-03-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31851
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 970
+    }
+  },
+  "2025-04-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40851
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-04-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21256
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2025-04-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26743
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 974
+    }
+  },
+  "2025-04-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31026
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-04-05": {
+    "skipped": "weekend"
+  },
+  "2025-04-06": {
+    "skipped": "weekend"
+  },
+  "2025-04-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 81625
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-04-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32656
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-04-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 45381
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-04-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23209
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2025-04-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20916
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 943
+    }
+  },
+  "2025-04-12": {
+    "skipped": "weekend"
+  },
+  "2025-04-13": {
+    "skipped": "weekend"
+  },
+  "2025-04-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19112
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 945
+    }
+  },
+  "2025-04-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16002
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 927
+    }
+  },
+  "2025-04-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29362
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 924
+    }
+  },
+  "2025-04-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15107
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 941
+    }
+  },
+  "2025-04-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15956
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 922
+    }
+  },
+  "2025-04-19": {
+    "skipped": "weekend"
+  },
+  "2025-04-20": {
+    "skipped": "weekend"
+  },
+  "2025-04-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14780
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 936
+    }
+  },
+  "2025-04-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 54624
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-04-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30480
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2025-04-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25714
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 966
+    }
+  },
+  "2025-04-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 82227
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2025-04-26": {
+    "skipped": "weekend"
+  },
+  "2025-04-27": {
+    "skipped": "weekend"
+  },
+  "2025-04-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34178
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2025-04-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31209
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 953
+    }
+  },
+  "2025-04-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26370
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 954
+    }
+  },
+  "2025-05-01": {
+    "ticks": {
+      "status": "error",
+      "error": "Unexpected tick archive format"
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-05-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15325
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 945
+    }
+  },
+  "2025-05-03": {
+    "skipped": "weekend"
+  },
+  "2025-05-04": {
+    "skipped": "weekend"
+  },
+  "2025-05-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39435
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-05-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 37139
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-05-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27036
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-05-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15934
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 888
+    }
+  },
+  "2025-05-09": {
+    "ticks": {
+      "status": "error",
+      "error": "Unexpected tick archive format"
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-05-10": {
+    "skipped": "weekend"
+  },
+  "2025-05-11": {
+    "skipped": "weekend"
+  },
+  "2025-05-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40997
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2025-05-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31528
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 951
+    }
+  },
+  "2025-05-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20838
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 902
+    }
+  },
+  "2025-05-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20211
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 891
+    }
+  },
+  "2025-05-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22782
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 857
+    }
+  },
+  "2025-05-17": {
+    "skipped": "weekend"
+  },
+  "2025-05-18": {
+    "skipped": "weekend"
+  },
+  "2025-05-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17683
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 908
+    }
+  },
+  "2025-05-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15175
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 869
+    }
+  },
+  "2025-05-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 10802
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 862
+    }
+  },
+  "2025-05-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17089
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 911
+    }
+  },
+  "2025-05-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11154
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 890
+    }
+  },
+  "2025-05-24": {
+    "skipped": "weekend"
+  },
+  "2025-05-25": {
+    "skipped": "weekend"
+  },
+  "2025-05-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33728
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-05-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52210
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-05-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 45703
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-05-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23908
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 975
+    }
+  },
+  "2025-05-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27799
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 955
+    }
+  },
+  "2025-05-31": {
+    "skipped": "weekend"
+  },
+  "2025-06-01": {
+    "skipped": "weekend"
+  },
+  "2025-06-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22776
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2025-06-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33147
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-06-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 43454
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-06-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35623
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-06-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 51171
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-06-07": {
+    "skipped": "weekend"
+  },
+  "2025-06-08": {
+    "skipped": "weekend"
+  },
+  "2025-06-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28544
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-06-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22507
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2025-06-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39170
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-06-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 1222
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-06-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14740
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 966
+    }
+  },
+  "2025-06-14": {
+    "skipped": "weekend"
+  },
+  "2025-06-15": {
+    "skipped": "weekend"
+  },
+  "2025-06-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19850
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2025-06-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27297
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2025-06-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 44831
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-06-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23292
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 974
+    }
+  },
+  "2025-06-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27831
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 978
+    }
+  },
+  "2025-06-21": {
+    "skipped": "weekend"
+  },
+  "2025-06-22": {
+    "skipped": "weekend"
+  },
+  "2025-06-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27159
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-06-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52120
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-06-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52097
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-06-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25985
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-06-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29360
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2025-06-28": {
+    "skipped": "weekend"
+  },
+  "2025-06-29": {
+    "skipped": "weekend"
+  },
+  "2025-06-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41506
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-07-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 60390
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-07-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40611
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-07-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 57705
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-07-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31479
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2025-07-05": {
+    "skipped": "weekend"
+  },
+  "2025-07-06": {
+    "skipped": "weekend"
+  },
+  "2025-07-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29026
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2025-07-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 59573
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-07-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 96158
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-07-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 141864
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-07-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 127989
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2025-07-12": {
+    "skipped": "weekend"
+  },
+  "2025-07-13": {
+    "skipped": "weekend"
+  },
+  "2025-07-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 80377
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-07-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 73784
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-07-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30639
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-07-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39542
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2025-07-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 56007
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-07-19": {
+    "skipped": "weekend"
+  },
+  "2025-07-20": {
+    "skipped": "weekend"
+  },
+  "2025-07-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 67907
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-07-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 79300
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-07-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39264
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-07-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22728
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-07-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 44640
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-07-26": {
+    "skipped": "weekend"
+  },
+  "2025-07-27": {
+    "skipped": "weekend"
+  },
+  "2025-07-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 49395
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-07-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33823
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-07-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 60386
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-07-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24667
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 976
+    }
+  },
+  "2025-08-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32220
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2025-08-02": {
+    "skipped": "weekend"
+  },
+  "2025-08-03": {
+    "skipped": "weekend"
+  },
+  "2025-08-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29311
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2025-08-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22717
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2025-08-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 45887
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2025-08-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27569
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-08-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25037
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2025-08-09": {
+    "skipped": "weekend"
+  },
+  "2025-08-10": {
+    "skipped": "weekend"
+  },
+  "2025-08-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32776
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-08-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 92206
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2025-08-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 97052
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-08-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35149
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2025-08-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33656
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-08-16": {
+    "skipped": "weekend"
+  },
+  "2025-08-17": {
+    "skipped": "weekend"
+  },
+  "2025-08-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29610
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2025-08-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25727
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2025-08-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17421
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2025-08-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29484
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-08-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14051
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 969
+    }
+  },
+  "2025-08-23": {
+    "skipped": "weekend"
+  },
+  "2025-08-24": {
+    "skipped": "weekend"
+  },
+  "2025-08-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18795
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 956
+    }
+  },
+  "2025-08-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16979
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2025-08-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32052
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-08-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17962
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-08-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13750
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 944
+    }
+  },
+  "2025-08-30": {
+    "skipped": "weekend"
+  },
+  "2025-08-31": {
+    "skipped": "weekend"
+  },
+  "2025-09-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21351
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 965
+    }
+  },
+  "2025-09-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28034
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2025-09-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22610
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 964
+    }
+  },
+  "2025-09-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17522
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 965
+    }
+  },
+  "2025-09-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14454
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 941
+    }
+  },
+  "2025-09-06": {
+    "skipped": "weekend"
+  },
+  "2025-09-07": {
+    "skipped": "weekend"
+  },
+  "2025-09-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18080
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 941
+    }
+  },
+  "2025-09-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22577
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 948
+    }
+  },
+  "2025-09-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25437
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2025-09-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21023
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 968
+    }
+  },
+  "2025-09-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 51660
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 957
+    }
+  },
+  "2025-09-13": {
+    "skipped": "weekend"
+  },
+  "2025-09-14": {
+    "skipped": "weekend"
+  },
+  "2025-09-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35735
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 969
+    }
+  },
+  "2025-09-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22147
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 975
+    }
+  },
+  "2025-09-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27668
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 969
+    }
+  },
+  "2025-09-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28327
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 969
+    }
+  },
+  "2025-09-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22869
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-09-20": {
+    "skipped": "weekend"
+  },
+  "2025-09-21": {
+    "skipped": "weekend"
+  },
+  "2025-09-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33945
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-09-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32942
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2025-09-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22753
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 969
+    }
+  },
+  "2025-09-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11184
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 967
+    }
+  },
+  "2025-09-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18974
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2025-09-27": {
+    "skipped": "weekend"
+  },
+  "2025-09-28": {
+    "skipped": "weekend"
+  },
+  "2025-09-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30945
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 974
+    }
+  },
+  "2025-09-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34975
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2025-10-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24052
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-10-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 42089
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2025-10-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34349
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2025-10-04": {
+    "skipped": "weekend"
+  },
+  "2025-10-05": {
+    "skipped": "weekend"
+  },
+  "2025-10-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34926
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2025-10-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28743
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-10-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29224
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2025-10-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 58826
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2025-10-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29162
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-10-11": {
+    "skipped": "weekend"
+  },
+  "2025-10-12": {
+    "skipped": "weekend"
+  },
+  "2025-10-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31942
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 965
+    }
+  },
+  "2025-10-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24836
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 939
+    }
+  },
+  "2025-10-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38835
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 968
+    }
+  },
+  "2025-10-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41725
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 971
+    }
+  },
+  "2025-10-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31158
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2025-10-18": {
+    "skipped": "weekend"
+  },
+  "2025-10-19": {
+    "skipped": "weekend"
+  },
+  "2025-10-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29226
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2025-10-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34834
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2025-10-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22669
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 943
+    }
+  },
+  "2025-10-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16985
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 954
+    }
+  },
+  "2025-10-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20952
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 933
+    }
+  },
+  "2025-10-25": {
+    "skipped": "weekend"
+  },
+  "2025-10-26": {
+    "skipped": "weekend"
+  },
+  "2025-10-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22095
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 954
+    }
+  },
+  "2025-10-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28588
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2025-10-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23504
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 932
+    }
+  },
+  "2025-10-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12159
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 898
+    }
+  },
+  "2025-10-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11332
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 904
+    }
+  },
+  "2025-11-01": {
+    "skipped": "weekend"
+  },
+  "2025-11-02": {
+    "skipped": "weekend"
+  },
+  "2025-11-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13595
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 857
+    }
+  },
+  "2025-11-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 783
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2025-11-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27387
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 971
+    }
+  },
+  "2025-11-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 10175
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 894
+    }
+  },
+  "2025-11-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14603
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 889
+    }
+  },
+  "2025-11-08": {
+    "skipped": "weekend"
+  },
+  "2025-11-09": {
+    "skipped": "weekend"
+  },
+  "2025-11-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15534
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 922
+    }
+  },
+  "2025-11-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 10336
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 904
+    }
+  },
+  "2025-11-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27744
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 952
+    }
+  },
+  "2025-11-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 10958
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 905
+    }
+  },
+  "2025-11-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16392
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 929
+    }
+  },
+  "2025-11-15": {
+    "skipped": "weekend"
+  },
+  "2025-11-16": {
+    "skipped": "weekend"
+  },
+  "2025-11-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14362
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 908
+    }
+  },
+  "2025-11-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18135
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 917
+    }
+  },
+  "2025-11-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31062
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 957
+    }
+  },
+  "2025-11-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22326
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 955
+    }
+  },
+  "2025-11-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17227
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 928
+    }
+  },
+  "2025-11-22": {
+    "skipped": "weekend"
+  },
+  "2025-11-23": {
+    "skipped": "weekend"
+  },
+  "2025-11-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22082
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 949
+    }
+  },
+  "2025-11-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19524
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 908
+    }
+  },
+  "2025-11-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 8581
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 883
+    }
+  },
+  "2025-11-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12847
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 882
+    }
+  },
+  "2025-11-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14082
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 898
+    }
+  },
+  "2025-11-29": {
+    "skipped": "weekend"
+  },
+  "2025-11-30": {
+    "skipped": "weekend"
+  },
+  "2025-12-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25868
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 943
+    }
+  },
+  "2025-12-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16734
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 925
+    }
+  },
+  "2025-12-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14633
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 946
+    }
+  },
+  "2025-12-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 55084
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 960
+    }
+  },
+  "2025-12-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30211
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2025-12-06": {
+    "skipped": "weekend"
+  },
+  "2025-12-07": {
+    "skipped": "weekend"
+  },
+  "2025-12-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 46390
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 995
+    }
+  },
+  "2025-12-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29082
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 959
+    }
+  },
+  "2025-12-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19525
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 941
+    }
+  },
+  "2025-12-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16755
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 940
+    }
+  },
+  "2025-12-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28496
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 971
+    }
+  },
+  "2025-12-13": {
+    "skipped": "weekend"
+  },
+  "2025-12-14": {
+    "skipped": "weekend"
+  },
+  "2025-12-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11894
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 913
+    }
+  },
+  "2025-12-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16866
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 906
+    }
+  },
+  "2025-12-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20602
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 941
+    }
+  },
+  "2025-12-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21405
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 931
+    }
+  },
+  "2025-12-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27007
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 939
+    }
+  },
+  "2025-12-20": {
+    "skipped": "weekend"
+  },
+  "2025-12-21": {
+    "skipped": "weekend"
+  },
+  "2025-12-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16137
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 908
+    }
+  },
+  "2025-12-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25385
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 948
+    }
+  },
+  "2025-12-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14806
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 890
+    }
+  },
+  "2025-12-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23548
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 930
+    }
+  },
+  "2025-12-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 101132
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2025-12-27": {
+    "skipped": "weekend"
+  },
+  "2025-12-28": {
+    "skipped": "weekend"
+  },
+  "2025-12-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 69719
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2025-12-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18185
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 926
+    }
+  },
+  "2025-12-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 760
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2026-01-01": {
+    "ticks": {
+      "status": "unavailable",
+      "rows": 0
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2026-01-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 719
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2026-01-03": {
+    "skipped": "weekend"
+  },
+  "2026-01-04": {
+    "skipped": "weekend"
+  },
+  "2026-01-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12666
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 909
+    }
+  },
+  "2026-01-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 9574
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 815
+    }
+  },
+  "2026-01-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 701
+    },
+    "candles": {
+      "status": "unavailable",
+      "rows": 0
+    }
+  },
+  "2026-01-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 6746
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 807
+    }
+  },
+  "2026-01-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 5739
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 823
+    }
+  },
+  "2026-01-10": {
+    "skipped": "weekend"
+  },
+  "2026-01-11": {
+    "skipped": "weekend"
+  },
+  "2026-01-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15505
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 915
+    }
+  },
+  "2026-01-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12358
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 894
+    }
+  },
+  "2026-01-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22711
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 952
+    }
+  },
+  "2026-01-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26041
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 917
+    }
+  },
+  "2026-01-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28508
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 959
+    }
+  },
+  "2026-01-17": {
+    "skipped": "weekend"
+  },
+  "2026-01-18": {
+    "skipped": "weekend"
+  },
+  "2026-01-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20880
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 910
+    }
+  },
+  "2026-01-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16807
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 909
+    }
+  },
+  "2026-01-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17971
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 936
+    }
+  },
+  "2026-01-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34845
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 979
+    }
+  },
+  "2026-01-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18257
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2026-01-24": {
+    "skipped": "weekend"
+  },
+  "2026-01-25": {
+    "skipped": "weekend"
+  },
+  "2026-01-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25859
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 965
+    }
+  },
+  "2026-01-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29458
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 968
+    }
+  },
+  "2026-01-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23961
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2026-01-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27858
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2026-01-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18691
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 962
+    }
+  },
+  "2026-01-31": {
+    "skipped": "weekend"
+  },
+  "2026-02-01": {
+    "skipped": "weekend"
+  },
+  "2026-02-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19468
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2026-02-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 49873
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 979
+    }
+  },
+  "2026-02-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 36578
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2026-02-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28461
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2026-02-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15985
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 958
+    }
+  },
+  "2026-02-07": {
+    "skipped": "weekend"
+  },
+  "2026-02-08": {
+    "skipped": "weekend"
+  },
+  "2026-02-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21581
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 930
+    }
+  },
+  "2026-02-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 159070
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2026-02-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 57968
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 995
+    }
+  },
+  "2026-02-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22479
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2026-02-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21367
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 967
+    }
+  },
+  "2026-02-14": {
+    "skipped": "weekend"
+  },
+  "2026-02-15": {
+    "skipped": "weekend"
+  },
+  "2026-02-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25119
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2026-02-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 49359
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 978
+    }
+  },
+  "2026-02-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 47782
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2026-02-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19770
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 965
+    }
+  },
+  "2026-02-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11849
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 957
+    }
+  },
+  "2026-02-21": {
+    "skipped": "weekend"
+  },
+  "2026-02-22": {
+    "skipped": "weekend"
+  },
+  "2026-02-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 1960
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 437
+    }
+  },
+  "2026-02-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32875
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 987
+    }
+  },
+  "2026-02-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21878
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2026-02-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16012
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 960
+    }
+  },
+  "2026-02-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11049
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 951
+    }
+  },
+  "2026-02-28": {
+    "skipped": "weekend"
+  },
+  "2026-03-01": {
+    "skipped": "weekend"
+  },
+  "2026-03-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26548
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2026-03-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22645
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2026-03-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16338
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2026-03-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14464
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 963
+    }
+  },
+  "2026-03-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13477
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 963
+    }
+  },
+  "2026-03-07": {
+    "skipped": "weekend"
+  },
+  "2026-03-08": {
+    "skipped": "weekend"
+  },
+  "2026-03-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30182
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2026-03-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21072
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 973
+    }
+  },
+  "2026-03-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21058
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 955
+    }
+  },
+  "2026-03-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13501
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 908
+    }
+  },
+  "2026-03-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13798
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 951
+    }
+  },
+  "2026-03-14": {
+    "skipped": "weekend"
+  },
+  "2026-03-15": {
+    "skipped": "weekend"
+  },
+  "2026-03-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 65445
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2026-03-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25740
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 975
+    }
+  },
+  "2026-03-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32063
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2026-03-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41267
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2026-03-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24864
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2026-03-21": {
+    "skipped": "weekend"
+  },
+  "2026-03-22": {
+    "skipped": "weekend"
+  },
+  "2026-03-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 37369
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1000
+    }
+  },
+  "2026-03-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13082
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 964
+    }
+  },
+  "2026-03-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17957
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 968
+    }
+  },
+  "2026-03-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15009
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 965
+    }
+  },
+  "2026-03-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33571
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2026-03-28": {
+    "skipped": "weekend"
+  },
+  "2026-03-29": {
+    "skipped": "weekend"
+  },
+  "2026-03-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 37392
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 998
+    }
+  },
+  "2026-03-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13257
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 968
+    }
+  },
+  "2026-04-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11853
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 969
+    }
+  },
+  "2026-04-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 15286
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 920
+    }
+  },
+  "2026-04-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12974
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 959
+    }
+  },
+  "2026-04-04": {
+    "skipped": "weekend"
+  },
+  "2026-04-05": {
+    "skipped": "weekend"
+  },
+  "2026-04-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26553
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-04-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29074
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2026-04-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39653
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 998
+    }
+  },
+  "2026-04-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26504
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2026-04-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29229
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 979
+    }
+  },
+  "2026-04-11": {
+    "skipped": "weekend"
+  },
+  "2026-04-12": {
+    "skipped": "weekend"
+  },
+  "2026-04-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27039
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2026-04-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14957
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 974
+    }
+  },
+  "2026-04-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23393
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 979
+    }
+  },
+  "2026-04-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40912
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 986
+    }
+  },
+  "2026-04-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29460
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 962
+    }
+  },
+  "2026-04-18": {
+    "skipped": "weekend"
+  },
+  "2026-04-19": {
+    "skipped": "weekend"
+  },
+  "2026-04-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17924
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 956
+    }
+  },
+  "2026-04-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 11384
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 926
+    }
+  },
+  "2026-04-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12906
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 917
+    }
+  },
+  "2026-04-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 9864
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 927
+    }
+  },
+  "2026-04-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21879
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 954
+    }
+  },
+  "2026-04-25": {
+    "skipped": "weekend"
+  },
+  "2026-04-26": {
+    "skipped": "weekend"
+  },
+  "2026-04-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23785
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2026-04-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22830
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2026-04-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 42985
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 994
+    }
+  },
+  "2026-04-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 50542
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1004
+    }
+  },
+  "2026-05-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 1768
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 440
+    }
+  },
+  "2026-05-02": {
+    "skipped": "weekend"
+  },
+  "2026-05-03": {
+    "skipped": "weekend"
+  },
+  "2026-05-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35263
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1003
+    }
+  },
+  "2026-05-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41748
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2026-05-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25991
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2026-05-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12446
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 954
+    }
+  },
+  "2026-05-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 17175
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 967
+    }
+  },
+  "2026-05-09": {
+    "skipped": "weekend"
+  },
+  "2026-05-10": {
+    "skipped": "weekend"
+  },
+  "2026-05-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 10999
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 899
+    }
+  },
+  "2026-05-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16805
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 971
+    }
+  },
+  "2026-05-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23241
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2026-05-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23113
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2026-05-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 16147
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 961
+    }
+  },
+  "2026-05-16": {
+    "skipped": "weekend"
+  },
+  "2026-05-17": {
+    "skipped": "weekend"
+  },
+  "2026-05-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 19390
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 944
+    }
+  },
+  "2026-05-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12952
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 958
+    }
+  },
+  "2026-05-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22209
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 985
+    }
+  },
+  "2026-05-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 49900
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 998
+    }
+  },
+  "2026-05-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26600
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 998
+    }
+  },
+  "2026-05-23": {
+    "skipped": "weekend"
+  },
+  "2026-05-24": {
+    "skipped": "weekend"
+  },
+  "2026-05-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29348
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 988
+    }
+  },
+  "2026-05-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28065
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2026-05-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 28966
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 997
+    }
+  },
+  "2026-05-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26613
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1002
+    }
+  },
+  "2026-05-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26062
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2026-05-30": {
+    "skipped": "weekend"
+  },
+  "2026-05-31": {
+    "skipped": "weekend"
+  },
+  "2026-06-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30043
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 994
+    }
+  },
+  "2026-06-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23307
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2026-06-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26341
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2026-06-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 43896
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-06-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26947
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-06-06": {
+    "skipped": "weekend"
+  },
+  "2026-06-07": {
+    "skipped": "weekend"
+  },
+  "2026-06-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38624
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2026-06-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38229
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2026-06-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30787
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2026-06-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 13974
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 906
+    }
+  },
+  "2026-06-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 1158
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 313
+    }
+  },
+  "2026-06-13": {
+    "skipped": "weekend"
+  },
+  "2026-06-14": {
+    "skipped": "weekend"
+  },
+  "2026-06-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29057
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2026-06-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29720
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 956
+    }
+  },
+  "2026-06-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34993
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 972
+    }
+  },
+  "2026-06-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 30310
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 968
+    }
+  },
+  "2026-06-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 49822
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 963
+    }
+  },
+  "2026-06-20": {
+    "skipped": "weekend"
+  },
+  "2026-06-21": {
+    "skipped": "weekend"
+  },
+  "2026-06-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 73715
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-06-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32258
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2026-06-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 54689
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1000
+    }
+  },
+  "2026-06-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 59567
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1002
+    }
+  },
+  "2026-06-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 66640
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 996
+    }
+  },
+  "2026-06-27": {
+    "skipped": "weekend"
+  },
+  "2026-06-28": {
+    "skipped": "weekend"
+  },
+  "2026-06-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 50368
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 997
+    }
+  },
+  "2026-06-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 33285
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 998
+    }
+  },
+  "2026-07-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25422
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 983
+    }
+  },
+  "2026-07-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40483
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-07-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41337
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2026-07-04": {
+    "skipped": "weekend"
+  },
+  "2026-07-05": {
+    "skipped": "weekend"
+  },
+  "2026-07-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 35948
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 992
+    }
+  },
+  "2026-07-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 45389
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 995
+    }
+  },
+  "2026-07-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25962
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 966
+    }
+  },
+  "2026-07-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14291
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 947
+    }
+  },
+  "2026-07-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18954
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 970
+    }
+  },
+  "2026-07-11": {
+    "skipped": "weekend"
+  },
+  "2026-07-12": {
+    "skipped": "weekend"
+  },
+  "2026-07-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40488
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 971
+    }
+  },
+  "2026-07-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 44613
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 995
+    }
+  },
+  "2026-07-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 90277
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-07-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 198795
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-07-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 113974
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-07-18": {
+    "skipped": "weekend"
+  },
+  "2026-07-19": {
+    "skipped": "weekend"
+  },
+  "2026-07-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 165157
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-07-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 139964
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-07-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 62040
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-07-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 55916
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-07-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 78046
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-07-25": {
+    "skipped": "weekend"
+  },
+  "2026-07-26": {
+    "skipped": "weekend"
+  },
+  "2026-07-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 51757
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1005
+    }
+  },
+  "2026-07-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 67402
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 995
+    }
+  },
+  "2026-07-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 105759
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-07-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 92721
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-07-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38655
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-08-01": {
+    "skipped": "weekend"
+  },
+  "2026-08-02": {
+    "skipped": "weekend"
+  },
+  "2026-08-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 36026
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1005
+    }
+  },
+  "2026-08-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52107
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1005
+    }
+  },
+  "2026-08-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 45130
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1004
+    }
+  },
+  "2026-08-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39223
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2026-08-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26494
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 990
+    }
+  },
+  "2026-08-08": {
+    "skipped": "weekend"
+  },
+  "2026-08-09": {
+    "skipped": "weekend"
+  },
+  "2026-08-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 43917
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1004
+    }
+  },
+  "2026-08-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38281
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1003
+    }
+  },
+  "2026-08-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 82682
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-08-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 75617
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-08-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 69055
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-08-15": {
+    "skipped": "weekend"
+  },
+  "2026-08-16": {
+    "skipped": "weekend"
+  },
+  "2026-08-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 66531
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-08-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 51353
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1002
+    }
+  },
+  "2026-08-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 32408
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-08-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 52668
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1004
+    }
+  },
+  "2026-08-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34651
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1002
+    }
+  },
+  "2026-08-22": {
+    "skipped": "weekend"
+  },
+  "2026-08-23": {
+    "skipped": "weekend"
+  },
+  "2026-08-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 77262
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-08-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 56820
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-08-26": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 79300
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-08-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 54046
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-08-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 41360
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1002
+    }
+  },
+  "2026-08-29": {
+    "skipped": "weekend"
+  },
+  "2026-08-30": {
+    "skipped": "weekend"
+  },
+  "2026-08-31": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 43494
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-09-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34305
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1003
+    }
+  },
+  "2026-09-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 18123
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2026-09-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 44527
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-09-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 43792
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 998
+    }
+  },
+  "2026-09-05": {
+    "skipped": "weekend"
+  },
+  "2026-09-06": {
+    "skipped": "weekend"
+  },
+  "2026-09-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20056
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-09-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 23798
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 978
+    }
+  },
+  "2026-09-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 21615
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 991
+    }
+  },
+  "2026-09-10": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25089
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1001
+    }
+  },
+  "2026-09-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 31433
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2026-09-12": {
+    "skipped": "weekend"
+  },
+  "2026-09-13": {
+    "skipped": "weekend"
+  },
+  "2026-09-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34771
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-09-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22173
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2026-09-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 81202
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1002
+    }
+  },
+  "2026-09-17": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 57810
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1003
+    }
+  },
+  "2026-09-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27895
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 996
+    }
+  },
+  "2026-09-19": {
+    "skipped": "weekend"
+  },
+  "2026-09-20": {
+    "skipped": "weekend"
+  },
+  "2026-09-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 27474
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 996
+    }
+  },
+  "2026-09-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26406
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1000
+    }
+  },
+  "2026-09-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38331
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-09-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22089
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 982
+    }
+  },
+  "2026-09-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14007
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 980
+    }
+  },
+  "2026-09-26": {
+    "skipped": "weekend"
+  },
+  "2026-09-27": {
+    "skipped": "weekend"
+  },
+  "2026-09-28": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 20700
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 984
+    }
+  },
+  "2026-09-29": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14038
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 977
+    }
+  },
+  "2026-09-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 14253
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 956
+    }
+  },
+  "2026-10-01": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 9116
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 952
+    }
+  },
+  "2026-10-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 12374
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 935
+    }
+  },
+  "2026-10-03": {
+    "skipped": "weekend"
+  },
+  "2026-10-04": {
+    "skipped": "weekend"
+  },
+  "2026-10-05": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26029
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 997
+    }
+  },
+  "2026-10-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 54602
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-10-07": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 37859
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 995
+    }
+  },
+  "2026-10-08": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 22140
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 989
+    }
+  },
+  "2026-10-09": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26726
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 993
+    }
+  },
+  "2026-10-10": {
+    "skipped": "weekend"
+  },
+  "2026-10-11": {
+    "skipped": "weekend"
+  },
+  "2026-10-12": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 123157
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-10-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 73277
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-10-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 64281
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-10-15": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 40677
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1001
+    }
+  },
+  "2026-10-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38228
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-10-17": {
+    "skipped": "weekend"
+  },
+  "2026-10-18": {
+    "skipped": "weekend"
+  },
+  "2026-10-19": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 55533
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-10-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 26899
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1004
+    }
+  },
+  "2026-10-21": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29194
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1004
+    }
+  },
+  "2026-10-22": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 29077
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1000
+    }
+  },
+  "2026-10-23": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 25993
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1001
+    }
+  },
   "2026-10-24": {
     "skipped": "weekend"
   },
@@ -6,27 +5346,494 @@
     "skipped": "weekend"
   },
   "2026-10-26": {
+    "ticks": {
+      "status": "cached",
+      "rows": 27120
+    },
     "candles": {
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "downloaded",
+      "rows": 1004
     }
   },
   "2026-10-27": {
+    "ticks": {
+      "status": "cached",
+      "rows": 108272
+    },
     "candles": {
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "downloaded",
+      "rows": 1009
     }
   },
   "2026-10-28": {
+    "ticks": {
+      "status": "cached",
+      "rows": 99279
+    },
     "candles": {
       "status": "cached",
       "rows": 1007
     }
   },
   "2026-10-29": {
+    "ticks": {
+      "status": "cached",
+      "rows": 38826
+    },
     "candles": {
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "downloaded",
+      "rows": 1005
+    }
+  },
+  "2026-10-30": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 232952
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-10-31": {
+    "skipped": "weekend"
+  },
+  "2026-11-01": {
+    "skipped": "weekend"
+  },
+  "2026-11-02": {
+    "ticks": {
+      "status": "cached",
+      "rows": 751812
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 981
+    }
+  },
+  "2026-11-03": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 450468
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-11-04": {
+    "skipped": "holiday"
+  },
+  "2026-11-05": {
+    "ticks": {
+      "status": "cached",
+      "rows": 574824
+    },
+    "candles": {
+      "status": "cached",
+      "rows": 981
+    }
+  },
+  "2026-11-06": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 255070
+    },
+    "candles": {
+      "status": "cached",
+      "rows": 1009
+    }
+  },
+  "2026-11-07": {
+    "skipped": "weekend"
+  },
+  "2026-11-08": {
+    "skipped": "weekend"
+  },
+  "2026-11-09": {
+    "ticks": {
+      "status": "cached",
+      "rows": 140462
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-11-10": {
+    "ticks": {
+      "status": "cached",
+      "rows": 83640
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-11-11": {
+    "ticks": {
+      "status": "cached",
+      "rows": 161453
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-11-12": {
+    "ticks": {
+      "status": "cached",
+      "rows": 170550
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-11-13": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 100829
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-11-14": {
+    "skipped": "weekend"
+  },
+  "2026-11-15": {
+    "skipped": "weekend"
+  },
+  "2026-11-16": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 63125
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-11-17": {
+    "ticks": {
+      "status": "cached",
+      "rows": 40177
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-11-18": {
+    "ticks": {
+      "status": "cached",
+      "rows": 34228
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-11-19": {
+    "ticks": {
+      "status": "cached",
+      "rows": 70214
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-11-20": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 104972
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-11-21": {
+    "skipped": "weekend"
+  },
+  "2026-11-22": {
+    "skipped": "weekend"
+  },
+  "2026-11-23": {
+    "ticks": {
+      "status": "cached",
+      "rows": 106098
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-11-24": {
+    "ticks": {
+      "status": "cached",
+      "rows": 73202
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-11-25": {
+    "ticks": {
+      "status": "cached",
+      "rows": 95629
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-11-26": {
+    "ticks": {
+      "status": "cached",
+      "rows": 44187
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-11-27": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 39924
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 997
+    }
+  },
+  "2026-11-28": {
+    "skipped": "weekend"
+  },
+  "2026-11-29": {
+    "skipped": "weekend"
+  },
+  "2026-11-30": {
+    "ticks": {
+      "status": "cached",
+      "rows": 87700
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-12-01": {
+    "ticks": {
+      "status": "cached",
+      "rows": 78801
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-12-02": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 91611
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-12-03": {
+    "ticks": {
+      "status": "cached",
+      "rows": 73008
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-12-04": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 38528
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-12-05": {
+    "skipped": "weekend"
+  },
+  "2026-12-06": {
+    "skipped": "weekend"
+  },
+  "2026-12-07": {
+    "ticks": {
+      "status": "cached",
+      "rows": 53600
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-12-08": {
+    "ticks": {
+      "status": "cached",
+      "rows": 60674
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1008
+    }
+  },
+  "2026-12-09": {
+    "ticks": {
+      "status": "cached",
+      "rows": 63982
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-12-10": {
+    "ticks": {
+      "status": "cached",
+      "rows": 58603
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1001
+    }
+  },
+  "2026-12-11": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 46689
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 999
+    }
+  },
+  "2026-12-12": {
+    "skipped": "weekend"
+  },
+  "2026-12-13": {
+    "skipped": "weekend"
+  },
+  "2026-12-14": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 202468
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-12-15": {
+    "ticks": {
+      "status": "cached",
+      "rows": 83449
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-12-16": {
+    "ticks": {
+      "status": "cached",
+      "rows": 59534
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1007
+    }
+  },
+  "2026-12-17": {
+    "ticks": {
+      "status": "cached",
+      "rows": 111344
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1009
+    }
+  },
+  "2026-12-18": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 66734
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1003
+    }
+  },
+  "2026-12-19": {
+    "skipped": "weekend"
+  },
+  "2026-12-20": {
+    "skipped": "weekend"
+  },
+  "2026-12-21": {
+    "ticks": {
+      "status": "cached",
+      "rows": 84330
+    },
+    "candles": {
+      "status": "cached",
+      "rows": 1004
+    }
+  },
+  "2026-12-22": {
+    "ticks": {
+      "status": "cached",
+      "rows": 52733
+    },
+    "candles": {
+      "status": "cached",
+      "rows": 1005
+    }
+  },
+  "2026-12-23": {
+    "ticks": {
+      "status": "cached",
+      "rows": 36472
+    },
+    "candles": {
+      "status": "cached",
+      "rows": 995
+    }
+  },
+  "2026-12-24": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 24297
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
+    }
+  },
+  "2026-12-25": {
+    "ticks": {
+      "status": "downloaded",
+      "rows": 34183
+    },
+    "candles": {
+      "status": "downloaded",
+      "rows": 1006
     }
   }
 }

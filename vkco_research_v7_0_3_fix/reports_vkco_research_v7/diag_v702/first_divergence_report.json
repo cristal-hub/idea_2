@@ -1,0 +1,152 @@
+{
+ "day": "2026-09-15",
+ "reference_dataset_note": "the V6.2.2 control (F5 signals=55, F5_FIX08 trades=42) was produced on the GLM sandbox dataset: ticks 36 HEAD blobs (fa7608f) + 59 restored from git history def02e9, candles 90 restored from def02e9; if the original path below does not reproduce the control on THIS machine, the local dataset or engine copy differs — compare reference_dataset_manifest.json",
+ "original_v622_path": {
+  "path": "original_v622_engine",
+  "engine_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/engine",
+  "data_io_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/engine/data_io.py",
+  "sim_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/engine/sim.py",
+  "data_io_ROOT": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2",
+  "npz_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/data/ticks_npz",
+  "csv_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/data/ticks_tbank/VKCO_ticks_2026-09-15.csv",
+  "csv_rows": 22173,
+  "npz_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/data/ticks_npz/VKCO_ticks_2026-09-15.npz",
+  "npz_rows": 22173,
+  "npz_sha": "af20eafe337d6f0e8e16a42cecbac34702f72410dc4ea91fc4d7808ab5ce9d4d",
+  "candle_rows_warmup_total": 9952,
+  "warmup_days": [
+   "2026-09-01",
+   "2026-09-02",
+   "2026-09-03",
+   "2026-09-04",
+   "2026-09-07",
+   "2026-09-08",
+   "2026-09-09",
+   "2026-09-10",
+   "2026-09-11",
+   "2026-09-14"
+  ],
+  "warmup_days_count": 10,
+  "batches": 12786,
+  "ticks": 22173,
+  "mst_up_flips": 22,
+  "mst_down_flips": 22,
+  "bst_up_flips": 27,
+  "bst_down_flips": 27,
+  "macd_crosses": 554,
+  "f5_conditions": {
+   "mst_up_30min": 2529,
+   "bst_up": 8097,
+   "touch": 13778,
+   "reclaim": 8097,
+   "all_four": 2
+  },
+  "signals": [
+   {
+    "batch_idx": 873,
+    "ts": "2026-09-15T05:06:02.922742+00:00",
+    "ts_us": 1789448762922742,
+    "signal_price": 120.8,
+    "bst_line": 120.75874575349958,
+    "bst_atr10": 0.1853886465551128,
+    "mst_atr20": 0.14810157514068292
+   }
+  ],
+  "signal_count": 1,
+  "trades": [
+   {
+    "signal_ts": "2026-09-15T05:06:02.922742+00:00",
+    "entry_ts": "2026-09-15T05:06:02.922742+00:00",
+    "entry_price": 120.8242,
+    "entry_decision_price": 120.8,
+    "initial_stop": 119.85,
+    "final_stop": 119.85,
+    "exit_ts": "2026-09-15T08:04:58.187760+00:00",
+    "exit_price": 119.826,
+    "exit_raw_price": 119.85,
+    "exit_reason": "FIXED_SL_X1",
+    "first_stop_activation_ts": null,
+    "be_ts": null,
+    "trail_ts": null,
+    "mfe_pct": 0.4766,
+    "mae_pct": -0.7235,
+    "mfe_ts": "2026-09-15T07:09:12.335233+00:00",
+    "mae_ts": "2026-09-15T08:04:53.798426+00:00",
+    "gross": -0.99813,
+    "net": -1.11846,
+    "commission": 0.12033,
+    "entry_commission": 0.06041,
+    "exit_commission": 0.05991,
+    "entry_slip": 0.02416,
+    "exit_slip": 0.02397,
+    "duration_sec": 10735.265018
+   }
+  ],
+  "trade_count": 1,
+  "final_indicator_state": {
+   "mst_atr": 0.07109942688909744,
+   "macd_signal_ema": 0.010413806286255708,
+   "bar_closes": 400,
+   "bst_direction": 1,
+   "mst_direction": 1
+  }
+ },
+ "v7_path": {
+  "path": "v7_engine_adapter",
+  "engine_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/engine",
+  "data_io_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/engine/data_io.py",
+  "sim_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/vkco_robust_research_v6_2_2/engine/sim.py",
+  "data_io_ROOT": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2",
+  "npz_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/data/ticks_npz",
+  "csv_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/data/ticks_tbank/VKCO_ticks_2026-09-15.csv",
+  "csv_rows": 22173,
+  "npz_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2/data/ticks_npz/VKCO_ticks_2026-09-15.npz",
+  "npz_rows": 22173,
+  "npz_sha": "af20eafe337d6f0e8e16a42cecbac34702f72410dc4ea91fc4d7808ab5ce9d4d",
+  "candle_rows_warmup_total": 9952,
+  "warmup_days": [
+   "2026-09-01",
+   "2026-09-02",
+   "2026-09-03",
+   "2026-09-04",
+   "2026-09-07",
+   "2026-09-08",
+   "2026-09-09",
+   "2026-09-10",
+   "2026-09-11",
+   "2026-09-14"
+  ],
+  "warmup_days_count": 10,
+  "batches": 12786,
+  "ticks": 22173,
+  "signals": [
+   {
+    "batch_idx": 873,
+    "ts": "2026-09-15T05:06:02.922742+00:00",
+    "ts_us": 1789448762922742,
+    "signal_price": 120.8,
+    "bst_line": 120.75874575349958,
+    "bst_atr10": 0.1853886465551128,
+    "mst_atr20": 0.14810157514068292
+   }
+  ],
+  "signal_count": 1,
+  "trades": [
+   {
+    "entry_ts": "2026-09-15T05:06:02.922742+00:00",
+    "exit_ts": "2026-09-15T08:04:58.187760+00:00",
+    "entry_price": 120.82415999999999,
+    "exit_price": 119.82603,
+    "exit_reason": "FIXED_SL_X1",
+    "net": -1.1184550949999892
+   }
+  ],
+  "trade_count": 1
+ },
+ "first_divergence": {
+  "first_divergent_stage": "none",
+  "field": null,
+  "reference_v622": null,
+  "actual_v7": null
+ }
+}

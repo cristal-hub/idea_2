@@ -1,0 +1,58 @@
+[
+ {
+  "day": "2026-10-25",
+  "reason": "no_candles"
+ },
+ {
+  "day": "2026-12-01",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-02",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-03",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-04",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-07",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-08",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-09",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2026-12-10",
+  "reason": "diagnostic_day"
+ },
+ {
+  "day": "2025-06-12",
+  "reason": "dealer_only(config)"
+ },
+ {
+  "day": "2025-11-04",
+  "reason": "dealer_only(config)"
+ },
+ {
+  "day": "2025-12-31",
+  "reason": "dealer_only(config)"
+ },
+ {
+  "day": "2026-01-02",
+  "reason": "dealer_only(config)"
+ },
+ {
+  "day": "2026-01-07",
+  "reason": "dealer_only(config)"
+ }
+]

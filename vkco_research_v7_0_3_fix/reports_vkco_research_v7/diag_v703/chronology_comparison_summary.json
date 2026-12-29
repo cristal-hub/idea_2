@@ -1,0 +1,32 @@
+{
+ "policy_A": "stable sort (current default, documented)",
+ "policy_B": "exclude days with violations",
+ "violating_days": [
+  "2026-10-26",
+  "2026-10-27",
+  "2026-10-28",
+  "2026-10-29",
+  "2026-11-02",
+  "2026-11-05",
+  "2026-11-09",
+  "2026-11-10",
+  "2026-11-11",
+  "2026-11-12",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-30",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23"
+ ],
+ "ambiguous_note": "same-timestamp groups with >1 distinct price are irreducible: neither policy can restore the true market order; file order is kept",
+ "interpretation": "net_delta_A_minus_B shows how much the result depends on keeping vs excluding the violating days; large deltas mean the conclusions are sensitive to the data-quality policy"
+}
