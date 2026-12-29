@@ -1,0 +1,30 @@
+{
+ "all_identical": true,
+ "period_days": 81,
+ "configs": {
+  "F4_BST": {
+   "status": "IDENTICAL",
+   "reference_trades": 274,
+   "v7_trades": 274,
+   "mismatched": 0,
+   "first_mismatch": null,
+   "reference": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/results/modeB/trades_F4_n60_x1_BST_X1.csv"
+  },
+  "F4_BST_ATR": {
+   "status": "IDENTICAL",
+   "reference_trades": 237,
+   "v7_trades": 237,
+   "mismatched": 0,
+   "first_mismatch": null,
+   "reference": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/results/modeB/trades_F4_n60_x1_BST_ATR_X1.csv"
+  },
+  "F5_FIX08": {
+   "status": "IDENTICAL",
+   "reference_trades": 42,
+   "v7_trades": 42,
+   "mismatched": 0,
+   "first_mismatch": null,
+   "reference": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/results/modeB/trades_F5_a_x1_FIX08_X1.csv"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "split_v71": {
+    "train_end": "2025-12-31",
+    "validation_start": "2026-01-01",
+    "holdout_start": "2026-07-01",
+    "note": "three-way chronological split fixed a priori; preserves the V7.0 holdout boundary at 2026-07-01 and subdivides the earlier TRAIN at year end"
+  },
+  "configs": {
+    "F4_BST":     {"family": "F4_n60_x1", "stop": "BST", "variant": "X1"},
+    "F4_BST_ATR": {"family": "F4_n60_x1", "stop": "BST_ATR", "variant": "X1"},
+    "F5_FIX08":   {"family": "F5_a_x1", "stop": "FIX08", "variant": "X1"}
+  }
+}

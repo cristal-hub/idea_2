@@ -1,0 +1,412 @@
+{
+ "day": "2026-08-25",
+ "reference_dataset_note": "the V6.2.2 control (F5 signals=55, F5_FIX08 trades=42) was produced on the GLM sandbox dataset: ticks 36 HEAD blobs (fa7608f) + 59 restored from git history def02e9, candles 90 restored from def02e9; if the original path below does not reproduce the control on THIS machine, the local dataset or engine copy differs — compare reference_dataset_manifest.json",
+ "original_v622_path": {
+  "path": "original_v622_engine",
+  "engine_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/engine",
+  "data_io_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/engine/data_io.py",
+  "sim_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/engine/sim.py",
+  "indicator_source": "v61_engine",
+  "data_io_ROOT": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71",
+  "npz_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/data/ticks_npz",
+  "csv_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/data/ticks_tbank/VKCO_ticks_2026-08-25.csv",
+  "csv_rows": 56820,
+  "npz_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/data/ticks_npz/VKCO_ticks_2026-08-25.npz",
+  "npz_rows": 56820,
+  "npz_sha": "0e9819da107a839fd5de3c277ae6e25adf627636338974e40b5e65c96a33566a",
+  "csv_converted_sha": "0e9819da107a839fd5de3c277ae6e25adf627636338974e40b5e65c96a33566a",
+  "csv_vs_npz": {
+   "rows_equal": true,
+   "sha_equal": true,
+   "n_rows_diff": null,
+   "first_diff_idx": null,
+   "max_price_diff": null,
+   "max_ts_diff_us": null
+  },
+  "price_stats": {
+   "min": 118.2,
+   "max": 124.95,
+   "mean": 121.28800510383668,
+   "qty_total": 14843841
+  },
+  "candle_rows_warmup_total": 10047,
+  "warmup_days": [
+   "2026-08-11",
+   "2026-08-12",
+   "2026-08-13",
+   "2026-08-14",
+   "2026-08-17",
+   "2026-08-18",
+   "2026-08-19",
+   "2026-08-20",
+   "2026-08-21",
+   "2026-08-24"
+  ],
+  "warmup_days_count": 10,
+  "batches": 29097,
+  "ticks": 56820,
+  "mst_up_flips": 10,
+  "mst_down_flips": 9,
+  "bst_up_flips": 14,
+  "bst_down_flips": 13,
+  "macd_crosses": 384,
+  "f5_conditions": {
+   "mst_up_30min": 8393,
+   "bst_up": 17118,
+   "touch": 11408,
+   "reclaim": 17118,
+   "all_four": 4
+  },
+  "indicator_samples": [
+   {
+    "kind": "first_signal",
+    "minute_msk": 419,
+    "mst_dir": 1,
+    "mst_line": 120.21573331237016,
+    "bst_dir": 1,
+    "bst_line": 120.27102415088116,
+    "macd": 0.07340791534966229,
+    "macd_signal": 0.03030604429061527
+   },
+   {
+    "kind": "checkpoint_12:00",
+    "minute_msk": 720,
+    "mst_dir": 1,
+    "mst_line": 118.88024626609786,
+    "bst_dir": 1,
+    "bst_line": 119.07591386398468,
+    "macd": 0.171076291192378,
+    "macd_signal": 0.04901618274602789
+   },
+   {
+    "kind": "checkpoint_15:00",
+    "minute_msk": 900,
+    "mst_dir": -1,
+    "mst_line": 120.23918466246681,
+    "bst_dir": -1,
+    "bst_line": 120.06645258083405,
+    "macd": -0.001692131432463384,
+    "macd_signal": -0.020699725405970135
+   },
+   {
+    "kind": "checkpoint_18:00",
+    "minute_msk": 1080,
+    "mst_dir": 1,
+    "mst_line": 122.91092314968394,
+    "bst_dir": 1,
+    "bst_line": 123.14851778224346,
+    "macd": 0.24472704094729636,
+    "macd_signal": 0.2759645309598787
+   }
+  ],
+  "signals": [
+   {
+    "batch_idx": 4778,
+    "ts": "2026-08-25T07:23:45.311093+00:00",
+    "ts_us": 1787642625311093,
+    "signal_price": 121.75,
+    "bst_line": 121.68099864709457,
+    "bst_atr10": 0.3046998353364303,
+    "mst_atr20": 0.2751023000417991
+   },
+   {
+    "batch_idx": 10796,
+    "ts": "2026-08-25T09:38:03.721675+00:00",
+    "ts_us": 1787650683721675,
+    "signal_price": 119.4,
+    "bst_line": 119.27452766013613,
+    "bst_atr10": 0.1789914497534612,
+    "mst_atr20": 0.20895524568363005
+   },
+   {
+    "batch_idx": 16852,
+    "ts": "2026-08-25T13:07:42.040440+00:00",
+    "ts_us": 1787663262040440,
+    "signal_price": 121.1,
+    "bst_line": 121.05758552406239,
+    "bst_atr10": 0.18719016419704698,
+    "mst_atr20": 0.19157877224467318
+   }
+  ],
+  "signal_count": 3,
+  "trades": [
+   {
+    "signal_ts": "2026-08-25T07:23:45.311093+00:00",
+    "entry_ts": "2026-08-25T07:23:45.311093+00:00",
+    "entry_price": 121.7743,
+    "entry_decision_price": 121.75,
+    "initial_stop": 120.8,
+    "final_stop": 120.8,
+    "exit_ts": "2026-08-25T08:08:29.660508+00:00",
+    "exit_price": 120.7259,
+    "exit_raw_price": 120.75,
+    "exit_reason": "FIXED_SL_X1",
+    "first_stop_activation_ts": null,
+    "be_ts": null,
+    "trail_ts": null,
+    "mfe_pct": 0.2264,
+    "mae_pct": -0.7591,
+    "mfe_ts": "2026-08-25T07:24:02.414220+00:00",
+    "mae_ts": "2026-08-25T08:08:29.002867+00:00",
+    "gross": -1.0485,
+    "net": -1.16975,
+    "commission": 0.12125,
+    "entry_commission": 0.06089,
+    "exit_commission": 0.06036,
+    "entry_slip": 0.02435,
+    "exit_slip": 0.02415,
+    "duration_sec": 2684.349415
+   },
+   {
+    "signal_ts": "2026-08-25T09:38:03.721675+00:00",
+    "entry_ts": "2026-08-25T09:38:03.721675+00:00",
+    "entry_price": 119.4239,
+    "entry_decision_price": 119.4,
+    "initial_stop": 118.45,
+    "final_stop": 118.45,
+    "exit_ts": "2026-08-25T09:43:31.863310+00:00",
+    "exit_price": 118.4263,
+    "exit_raw_price": 118.45,
+    "exit_reason": "FIXED_SL_X1",
+    "first_stop_activation_ts": null,
+    "be_ts": null,
+    "trail_ts": null,
+    "mfe_pct": 0.0637,
+    "mae_pct": -0.7736,
+    "mfe_ts": "2026-08-25T09:39:45.860396+00:00",
+    "mae_ts": "2026-08-25T09:43:29.839902+00:00",
+    "gross": -0.99757,
+    "net": -1.1165,
+    "commission": 0.11893,
+    "entry_commission": 0.05971,
+    "exit_commission": 0.05921,
+    "entry_slip": 0.02388,
+    "exit_slip": 0.02369,
+    "duration_sec": 328.141635
+   },
+   {
+    "signal_ts": "2026-08-25T13:07:42.040440+00:00",
+    "entry_ts": "2026-08-25T13:07:42.040440+00:00",
+    "entry_price": 121.1242,
+    "entry_decision_price": 121.1,
+    "initial_stop": 120.15,
+    "final_stop": 120.15,
+    "exit_ts": "2026-08-25T17:01:14.170513+00:00",
+    "exit_price": 120.076,
+    "exit_raw_price": 120.1,
+    "exit_reason": "FIXED_SL_X1",
+    "first_stop_activation_ts": null,
+    "be_ts": null,
+    "trail_ts": null,
+    "mfe_pct": 3.1586,
+    "mae_pct": -0.5154,
+    "mfe_ts": "2026-08-25T15:02:10.862707+00:00",
+    "mae_ts": "2026-08-25T17:01:07.842948+00:00",
+    "gross": -1.04824,
+    "net": -1.16884,
+    "commission": 0.1206,
+    "entry_commission": 0.06056,
+    "exit_commission": 0.06004,
+    "entry_slip": 0.02422,
+    "exit_slip": 0.02402,
+    "duration_sec": 14012.130073
+   }
+  ],
+  "trade_count": 3,
+  "opened": 3,
+  "closed": 3,
+  "unclosed_at_day_end": 0,
+  "final_indicator_state": {
+   "mst_dir": 1,
+   "mst_atr": 0.15797629839118715,
+   "bst_dir": 1,
+   "macd_signal_ema": -0.009461965215873069,
+   "bar_closes": 400
+  },
+  "seq_final_indicator_state": {
+   "mst_dir": 1,
+   "mst_atr": 0.15797629839118715,
+   "bst_dir": 1,
+   "macd_signal_ema": -0.009461965215873069,
+   "bar_closes": 400
+  }
+ },
+ "v7_path": {
+  "path": "v7_engine_adapter",
+  "engine_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/engine",
+  "data_io_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/engine/data_io.py",
+  "sim_file": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/vkco_robust_research_v6_2_2/engine/sim.py",
+  "indicator_source": "v61_engine",
+  "data_io_ROOT": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71",
+  "npz_dir": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/data/ticks_npz",
+  "csv_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/data/ticks_tbank/VKCO_ticks_2026-08-25.csv",
+  "csv_rows": 56820,
+  "npz_path": "/home/z/projects/draft-619c999c-3a54-47af-bdda-65c71526461e/idea_2_v71/data/ticks_npz/VKCO_ticks_2026-08-25.npz",
+  "npz_rows": 56820,
+  "npz_sha": "0e9819da107a839fd5de3c277ae6e25adf627636338974e40b5e65c96a33566a",
+  "csv_vs_npz": {
+   "rows_equal": true,
+   "sha_equal": true,
+   "n_rows_diff": null,
+   "first_diff_idx": null,
+   "max_price_diff": null,
+   "max_ts_diff_us": null
+  },
+  "candle_rows_warmup_total": 10047,
+  "warmup_days": [
+   "2026-08-11",
+   "2026-08-12",
+   "2026-08-13",
+   "2026-08-14",
+   "2026-08-17",
+   "2026-08-18",
+   "2026-08-19",
+   "2026-08-20",
+   "2026-08-21",
+   "2026-08-24"
+  ],
+  "warmup_days_count": 10,
+  "batches": 29097,
+  "ticks": 56820,
+  "mst_up_flips": 10,
+  "bst_up_flips": 14,
+  "macd_crosses": 384,
+  "f5_conditions": {
+   "mst_up_30min": 8393,
+   "bst_up": 17118,
+   "touch": 11408,
+   "reclaim": 17118,
+   "all_four": 4
+  },
+  "indicator_samples": [
+   {
+    "kind": "first_signal",
+    "minute_msk": 419,
+    "mst_dir": 1,
+    "mst_line": 120.21573331237016,
+    "bst_dir": 1,
+    "bst_line": 120.27102415088116,
+    "macd": 0.07340791534966229,
+    "macd_signal": 0.03030604429061527
+   },
+   {
+    "kind": "checkpoint_12:00",
+    "minute_msk": 720,
+    "mst_dir": 1,
+    "mst_line": 118.88024626609786,
+    "bst_dir": 1,
+    "bst_line": 119.07591386398468,
+    "macd": 0.171076291192378,
+    "macd_signal": 0.04901618274602789
+   },
+   {
+    "kind": "checkpoint_15:00",
+    "minute_msk": 900,
+    "mst_dir": -1,
+    "mst_line": 120.23918466246681,
+    "bst_dir": -1,
+    "bst_line": 120.06645258083405,
+    "macd": -0.001692131432463384,
+    "macd_signal": -0.020699725405970135
+   },
+   {
+    "kind": "checkpoint_18:00",
+    "minute_msk": 1080,
+    "mst_dir": 1,
+    "mst_line": 122.91092314968394,
+    "bst_dir": 1,
+    "bst_line": 123.14851778224346,
+    "macd": 0.24472704094729636,
+    "macd_signal": 0.2759645309598787
+   }
+  ],
+  "signals": [
+   {
+    "batch_idx": 4778,
+    "ts": "2026-08-25T07:23:45.311093+00:00",
+    "ts_us": 1787642625311093,
+    "signal_price": 121.75,
+    "bst_line": 121.68099864709457,
+    "bst_atr10": 0.3046998353364303,
+    "mst_atr20": 0.2751023000417991
+   },
+   {
+    "batch_idx": 10796,
+    "ts": "2026-08-25T09:38:03.721675+00:00",
+    "ts_us": 1787650683721675,
+    "signal_price": 119.4,
+    "bst_line": 119.27452766013613,
+    "bst_atr10": 0.1789914497534612,
+    "mst_atr20": 0.20895524568363005
+   },
+   {
+    "batch_idx": 16852,
+    "ts": "2026-08-25T13:07:42.040440+00:00",
+    "ts_us": 1787663262040440,
+    "signal_price": 121.1,
+    "bst_line": 121.05758552406239,
+    "bst_atr10": 0.18719016419704698,
+    "mst_atr20": 0.19157877224467318
+   }
+  ],
+  "signal_count": 3,
+  "trades": [
+   {
+    "entry_ts": "2026-08-25T07:23:45.311093+00:00",
+    "exit_ts": "2026-08-25T08:08:29.660508+00:00",
+    "entry_price": 121.77435,
+    "exit_price": 120.72585000000001,
+    "exit_reason": "FIXED_SL_X1",
+    "net": -1.16975009999999
+   },
+   {
+    "entry_ts": "2026-08-25T09:38:03.721675+00:00",
+    "exit_ts": "2026-08-25T09:43:31.863310+00:00",
+    "entry_price": 119.42388,
+    "exit_price": 118.42631,
+    "exit_reason": "FIXED_SL_X1",
+    "net": -1.1164950949999959
+   },
+   {
+    "entry_ts": "2026-08-25T13:07:42.040440+00:00",
+    "exit_ts": "2026-08-25T17:01:14.170513+00:00",
+    "entry_price": 121.12422,
+    "exit_price": 120.07598,
+    "exit_reason": "FIXED_SL_X1",
+    "net": -1.1688400999999928
+   }
+  ],
+  "trade_count": 3,
+  "opened": 3,
+  "closed": 3,
+  "unclosed_at_day_end": 0
+ },
+ "first_divergence": {
+  "first_divergent_stage": "none",
+  "field": null,
+  "reference_v622": null,
+  "actual_v7": null
+ },
+ "validation_levels": {
+  "engine_match": {
+   "status": "MATCH",
+   "note": "V7 path == original V6.2.2 path on this machine (same data); not independent evidence by itself"
+  },
+  "data_match": {
+   "status": "REFERENCE DATA UNAVAILABLE",
+   "note": "this machine's dataset vs the reference dataset fingerprint"
+  },
+  "reference_reproduction": {
+   "status": "MATCH",
+   "detail": {
+    "control_trades": 3,
+    "this_machine_trades": 3,
+    "diffs": []
+   },
+   "note": "original-path trades vs the committed V6.2.2 control CSV"
+  },
+  "full_validation": {
+   "status": "PARTIAL — see levels above"
+  }
+ }
+}

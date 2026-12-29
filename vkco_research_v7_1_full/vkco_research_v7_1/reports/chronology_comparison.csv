@@ -1,0 +1,7 @@
+﻿config,policy,days,ticks_days_source,trades,net_pnl,pf,max_dd
+F4_BST,NORMALIZED,509,stable sort,1805,-925.405723,0.562,982.4325
+F4_BST,STRICT,479,excluded violating days,1713,-975.751046,0.5151,991.8621
+F4_BST_ATR,NORMALIZED,509,stable sort,1551,-816.464651,0.5975,860.5968
+F4_BST_ATR,STRICT,479,excluded violating days,1473,-873.018979,0.5486,879.7522
+F5_FIX08,NORMALIZED,509,stable sort,181,-32.548722,0.8645,53.9613
+F5_FIX08,STRICT,479,excluded violating days,159,-29.719482,0.8582,53.9613
