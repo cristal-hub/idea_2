@@ -1,0 +1,11 @@
+movement_id,day,manual_entry_msk,manual_entry_price,note,protocol,F4_BST_mst_dir_at_entry,F4_BST_bst_dir_at_entry,F4_BST_nearest_signal_sec,F4_BST_nearest_signal_price,F5_FIX08_mst_dir_at_entry,F5_FIX08_bst_dir_at_entry,F5_FIX08_nearest_signal_sec,F5_FIX08_nearest_signal_price
+M1,2026-12-01,07:16,218.40,Движение №1; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,-1,37.1,219.05,-1,-1,,
+M2,2026-12-01,13:09,215.50,Движение №2; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,-1,1203.4,217.0,-1,-1,,
+M3,2026-12-02,09:05,217.60,Движение №3; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,-1,451.8,219.35,-1,-1,,
+M4,2026-12-02,10:07,219.90,Движение №4 — самое крупное; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,-1,774.8,220.85,-1,-1,,
+M5,2026-12-02,15:59,224.85,Движение №5; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,1,757.1,225.55,-1,1,,
+M6,2026-12-03,16:31,218.65,Движение №6; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,1,-1,249.0,219.45,1,-1,,
+M7,2026-12-08,10:31,209.30,Движение №7; выход в оригинале записан как 21.35,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,-1,353.0,211.8,-1,-1,,
+M8,2026-12-08,21:18,207.50,Движение №8; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,1,1,11.0,207.3,1,1,,
+M9,2026-12-09,19:54,218.00,Движение №9; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,1,-1,48.7,218.45,1,-1,,
+M10,2026-12-10,10:35,218.80,Движение №10; предполагаемый выход TS,DIAG day: engine does not simulate trades (protocol); causal timeline only,-1,-1,472.7,220.7,-1,-1,,

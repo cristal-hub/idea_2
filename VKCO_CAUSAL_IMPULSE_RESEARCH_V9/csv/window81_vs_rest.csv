@@ -1,0 +1,4 @@
+config,n_W_days,n_R_days,mean_daily_net_W,mean_daily_net_R,median_daily_net_W,median_daily_net_R,share_positive_days_W,share_positive_days_R,boot_diff_W_minus_R,ci95_low,ci95_high,note
+F4_BST,81,410,0.2688,-2.2497,-0.7155,-3.1594,0.4444,0.2683,2.5185,0.9081,4.3264,exact reference nets (delivery 2026-12-30); R re-simulation impossible in this environment (tick files absent)
+F4_BST_ATR,81,410,0.2764,-1.9092,-0.6334,-2.7237,0.4198,0.3,2.1856,0.5867,4.039,exact reference nets (delivery 2026-12-30); R re-simulation impossible in this environment (tick files absent)
+F5_FIX08,81,410,0.1578,-0.1172,0.0,0.0,0.1975,0.1122,0.275,-0.2586,0.9062,exact reference nets (delivery 2026-12-30); R re-simulation impossible in this environment (tick files absent)
