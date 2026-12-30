@@ -1,0 +1,24 @@
+{
+  "research": "VKCO V8.1 — corrected market discovery",
+  "splits": {
+    "train_end": "2025-08-31",
+    "validation_end": "2026-04-30",
+    "holdout_start": "2026-05-01",
+    "purge_days": 1,
+    "embargo_days": 1,
+    "note": "holdout overlaps previous studies' calendar - NOT independent"
+  },
+  "prediction": {
+    "sample_step_sec": 30,
+    "targets_pct": [0.5, 1.0, 2.0],
+    "horizons_min": [15, 30],
+    "adverse_stop_pct": 0.5,
+    "models": ["logreg", "histgb"],
+    "thresholds_quantile": [0.50, 0.70, 0.80, 0.90, 0.95],
+    "block_bootstrap_days": 1,
+    "n_bootstrap": 500,
+    "seed": 42
+  },
+  "costs": {"commission_per_side": 0.0005, "slippage_per_side": 0.0002,
+            "stress_multipliers": [1.0, 1.5, 2.0]}
+}

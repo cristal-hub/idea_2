@@ -1,0 +1,11 @@
+﻿id,description,economic_basis,features,params,n_variants,result,reason
+H01,Volume surge (rel vol 60s vs trailing 300s) precedes impulses,informed trading arrives as volume,['vol_60s/vol_300s'],"th=0.5,1.0,2.0%",6,tested in prediction dataset (feature in models),included in model panel
+H02,Buy/sell aggressor imbalance precedes up-moves,aggressive buying shifts price,['imb_60s'],"th=0.5,1.0%",4,tested in model panel,included
+H03,Volatility compression precedes expansion (range squeeze),volatility clustering / squeeze-breakout,['range_ratio_60_300'],"th=0.5,1.0%",4,tested in model panel,included
+H04,Momentum (ret_60s) predicts continuation vs reversal,intraday momentum vs mean-reversion,"['ret_10s', 'ret_30s', 'ret_60s', 'ret_300s']",th=0.5..3.0%,8,tested in model panel,included
+H05,Time of day: impulses cluster at open/close,liquidity/flow patterns,['minute_of_day'],hour buckets,16,tested in intraday distribution,descriptive
+H06,Large trades (max_trade share) precede impulses,institutional activity,['max_trade_share_60s'],"th=0.5,1.0%",4,tested in model panel,included
+H07,Sequences of higher highs (consec_higher_10s) precede up-moves,breakout persistence,['consec_higher_10s'],"th=0.5,1.0%",4,tested in model panel,included
+H08,Combined features (logreg panel) detect impulses earlier than single features,multivariate signal,['all'],2 models x 4 targets x 2 horizons x 2 directions,32,predictability_results.csv,primary study
+H09,"F4 losses are caused by stop-outs (too-tight initial stop), not by bad entry direction",V7.1 autopsy,"['exit_reason', 'mfe_pct', 'mae_pct']",none,3,loss_autopsy_summary.csv,"accepted - stop_out_share 0.51-0.79, session_end_net positive for survivors"
+H10,STRICT vs NORMALIZED data policy changes strategy conclusions,data quality sensitivity,['chronology flags'],2 policies,2,chronology_comparison.csv (V7.1): small differences on two-year set,rejected as material driver on two years

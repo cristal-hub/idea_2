@@ -1,0 +1,1 @@
+EQUIVALENCE-FINAL (20 days x 11 variants x 3 stops): compared 8415, mismatches 0 — vectorized Mode A replay == scalar reference

@@ -1,0 +1,58 @@
+tf,hyp,family,description,n,mean,baseline,delta,t_stat,p_up
+H1,H-BRK10-F1,breakout,close>max(high of prev 10 bars) -> fwd1 return vs same-hour baseline,182,-0.0003520868486253362,-6.38825277325508e-05,-0.0003657566665803025,-0.5485798688841825,0.35714285714285715
+H1,H-BRK10-F3,breakout,close>max(high of prev 10 bars) -> fwd3 return vs same-hour baseline,182,-0.00043959138004836786,-0.0002410792277584666,-0.000654816454673204,-0.738588724224172,0.3131868131868132
+H1,H-BRK10-F6,breakout,close>max(high of prev 10 bars) -> fwd6 return vs same-hour baseline,182,0.00042957007924945503,-0.0004538652105341473,9.847504776056744e-06,0.006514803949783022,0.18681318681318682
+H1,H-BRK10-F12,breakout,close>max(high of prev 10 bars) -> fwd12 return vs same-hour baseline,182,,-0.0008496600040520437,,,0.0
+H1,H-BRK10-FALSE,breakout,false breakout share (close back below level within 3 bars),182,0.4835164835164835,,,,
+H1,H-BRK20-F1,breakout,close>max(high of prev 20 bars) -> fwd1 return vs same-hour baseline,0,,-6.38825277325508e-05,,,
+H1,H-BRK20-F3,breakout,close>max(high of prev 20 bars) -> fwd3 return vs same-hour baseline,0,,-0.0002410792277584666,,,
+H1,H-BRK20-F6,breakout,close>max(high of prev 20 bars) -> fwd6 return vs same-hour baseline,0,,-0.0004538652105341473,,,
+H1,H-BRK20-F12,breakout,close>max(high of prev 20 bars) -> fwd12 return vs same-hour baseline,0,,-0.0008496600040520437,,,
+H1,H-BRK20-FALSE,breakout,false breakout share (close back below level within 3 bars),0,,,,,
+H1,H-BRK60-F1,breakout,close>max(high of prev 60 bars) -> fwd1 return vs same-hour baseline,0,,-6.38825277325508e-05,,,
+H1,H-BRK60-F3,breakout,close>max(high of prev 60 bars) -> fwd3 return vs same-hour baseline,0,,-0.0002410792277584666,,,
+H1,H-BRK60-F6,breakout,close>max(high of prev 60 bars) -> fwd6 return vs same-hour baseline,0,,-0.0004538652105341473,,,
+H1,H-BRK60-F12,breakout,close>max(high of prev 60 bars) -> fwd12 return vs same-hour baseline,0,,-0.0008496600040520437,,,
+H1,H-BRK60-FALSE,breakout,false breakout share (close back below level within 3 bars),0,,,,,
+H1,H-RUN3-F1,momentum,3 consecutive up closes -> fwd1 return (continuation?),0,,-6.38825277325508e-05,,,
+H1,H-RUN3-F3,momentum,3 consecutive up closes -> fwd3 return (continuation?),0,,-0.0002410792277584666,,,
+H1,H-RUN5-F1,momentum,5 consecutive up closes -> fwd1 return (continuation?),0,,-6.38825277325508e-05,,,
+H1,H-RUN5-F3,momentum,5 consecutive up closes -> fwd3 return (continuation?),0,,-0.0002410792277584666,,,
+H1,H-MR-1.5,mean_reversion,|z-score vs EMA20 (ATR-scaled)|>1.5 -> next-bar return (reversion?),2708,5.019631467392307e-06,-6.38825277325508e-05,6.89021591999431e-05,0.03340069829978838,
+H1,H-MR-2.0,mean_reversion,|z-score vs EMA20 (ATR-scaled)|>2.0 -> next-bar return (reversion?),1677,-0.00014611276506747202,-6.38825277325508e-05,-8.223023733492122e-05,-0.791384506708627,
+H1,H-COMP-F1,volatility,range compression (pct<0.20) -> |fwd1| expansion,0,,0.004480497058580806,,,
+H1,H-COMP-F3,volatility,range compression (pct<0.20) -> |fwd3| expansion,0,,0.007892982447751537,,,
+H1,H-COMP-F6,volatility,range compression (pct<0.20) -> |fwd6| expansion,0,,0.011591171222516187,,,
+H1,H-VOL-rv<q25,volume,relative volume rv<q25 -> next-bar |return|,1,,0.004480497058580806,,,
+H1,H-VOL-q25-75,volume,relative volume q25-75 -> next-bar |return|,2,0.011612470944959208,0.004480497058580806,,,
+H1,H-VOL-q75-95,volume,relative volume q75-95 -> next-bar |return|,1,0.0027855153203342198,0.004480497058580806,,,
+H1,H-VOL-rv>=q95,volume,relative volume rv>=q95 -> next-bar |return|,1,0.0013908205841447474,0.004480497058580806,,,
+H1,H-CLIMAX-REV,volume,"volume climax without direction (rv>=q95, body<0.3) -> fwd3 return",0,,-0.0002410792277584666,,,
+H1,H-CAND-BULL-ENG,candles,BULL-ENG engulfing -> next-bar return,218,0.0003308230059138955,-6.38825277325508e-05,0.00039470553364644634,0.645344527332823,
+H1,H-CAND-BEAR-ENG,candles,BEAR-ENG engulfing -> next-bar return,198,-0.00019759138626623208,-6.38825277325508e-05,-0.00013370885853368128,-0.4066672646837493,
+H1,H-CAND-INSIDE,candles,INSIDE -> next-bar return,0,,-6.38825277325508e-05,,,
+H1,H-CAND-PHBRK,candles,PHBRK -> next-bar return,1886,-0.0002010867032648029,-6.38825277325508e-05,-0.0001372041755322521,-1.1329901855824385,
+H1,H-CAND-PLBRK,candles,PLBRK -> next-bar return,2022,0.00014471449588585806,-6.38825277325508e-05,0.00020859702361840886,0.8972196523093231,
+H1,H-REGIME-QUIETBIG,volatility,P(|fwd1| in top decile | ATR below median) vs unconditional,4285,0.05507584597432905,0.09439365568895253,-0.039317809714623474,,
+H1,H-RSI-RSI<30,indicators,RSI<30 -> next-bar return (reversion vs continuation),201,-0.0004288515723975416,-6.38825277325508e-05,-0.0003649690446649908,-0.6371099316194938,
+H1,H-RSI-RSI>70,indicators,RSI>70 -> next-bar return (reversion vs continuation),174,0.0013944720073161725,-6.38825277325508e-05,0.0014583545350487232,3.032383245136776,
+H1,H-VWAP-VWAP+2sig,indicators,VWAP+2sig -> next-bar return,862,0.0004994299817618211,-6.38825277325508e-05,0.0005633125094943719,1.235082241037543,
+H1,H-VWAP-VWAP-2sig,indicators,VWAP-2sig -> next-bar return,1015,0.0004563768197847644,-6.38825277325508e-05,0.0005202593475173152,1.5956368241816996,
+H1,H-TOD-06,time_of_day,hour 06 MSK: mean ret / std / mean |fwd1|,0,,-6.38825277325508e-05,,,0.005990511533514329
+H1,H-TOD-07,time_of_day,hour 07 MSK: mean ret / std / mean |fwd1|,486,-0.00012368919487761837,-6.38825277325508e-05,-5.980666714506757e-05,-0.30195445875783683,0.0034078597449200463
+H1,H-TOD-08,time_of_day,hour 08 MSK: mean ret / std / mean |fwd1|,488,-0.0004621586624137812,-6.38825277325508e-05,-0.0003982761346812304,-1.977733800883801,0.004693463360002836
+H1,H-TOD-09,time_of_day,hour 09 MSK: mean ret / std / mean |fwd1|,488,0.00021395134465180553,-6.38825277325508e-05,0.00027783387238435633,0.49519381764077797,0.0064638803963969205
+H1,H-TOD-10,time_of_day,hour 10 MSK: mean ret / std / mean |fwd1|,509,-0.0010440268894555188,-6.38825277325508e-05,-0.000980144361722968,-2.424342259577445,0.005654811334532747
+H1,H-TOD-11,time_of_day,hour 11 MSK: mean ret / std / mean |fwd1|,509,-0.0006212250614725534,-6.38825277325508e-05,-0.0005573425337400026,-1.652730915869477,0.0049863727994199185
+H1,H-TOD-12,time_of_day,hour 12 MSK: mean ret / std / mean |fwd1|,509,0.00019920439646122228,-6.38825277325508e-05,0.0002630869241937731,0.6433582168398292,0.004799394161811896
+H1,H-TOD-13,time_of_day,hour 13 MSK: mean ret / std / mean |fwd1|,509,-0.00028554474677596744,-6.38825277325508e-05,-0.00022166221904341664,-0.9269559477794574,0.004643475684577056
+H1,H-TOD-14,time_of_day,hour 14 MSK: mean ret / std / mean |fwd1|,509,0.00033721952341375964,-6.38825277325508e-05,0.00040110205114631046,1.1412255240546965,0.0047156119904878365
+H1,H-TOD-15,time_of_day,hour 15 MSK: mean ret / std / mean |fwd1|,509,-2.5121930507921673e-05,-6.38825277325508e-05,3.876059722462913e-05,-0.07973325130098348,0.005319290330277881
+H1,H-TOD-16,time_of_day,hour 16 MSK: mean ret / std / mean |fwd1|,509,0.0001407466825570404,-6.38825277325508e-05,0.0002046292102895912,0.34281364286676175,0.005273685206580221
+H1,H-TOD-17,time_of_day,hour 17 MSK: mean ret / std / mean |fwd1|,509,1.841860524955225e-05,-6.38825277325508e-05,8.230113298210304e-05,0.05432787934129418,0.004140142852240886
+H1,H-TOD-18,time_of_day,hour 18 MSK: mean ret / std / mean |fwd1|,509,-0.0004515947154814989,-6.38825277325508e-05,-0.00038771218774894813,-1.6619498087443783,0.0037303947550395068
+H1,H-TOD-19,time_of_day,hour 19 MSK: mean ret / std / mean |fwd1|,506,0.00020846882834442673,-6.38825277325508e-05,0.0002723513560769775,0.7803319073960048,0.003487658737565225
+H1,H-TOD-20,time_of_day,hour 20 MSK: mean ret / std / mean |fwd1|,506,0.0005141514923990796,-6.38825277325508e-05,0.0005780340201316305,2.0300924542652536,0.002963626128929363
+H1,H-TOD-21,time_of_day,hour 21 MSK: mean ret / std / mean |fwd1|,505,-0.00013885758759547178,-6.38825277325508e-05,-7.497505986292098e-05,-0.6636669031281176,0.0028554759146451735
+H1,H-TOD-22,time_of_day,hour 22 MSK: mean ret / std / mean |fwd1|,505,0.0001269700281379489,-6.38825277325508e-05,0.0001908525558704997,0.642183776398951,0.0030291911907216326
+H1,H-TOD-23,time_of_day,hour 23 MSK: mean ret / std / mean |fwd1|,505,0.00030826054964414046,-6.38825277325508e-05,0.0003721430773766912,1.3151307876407259,
