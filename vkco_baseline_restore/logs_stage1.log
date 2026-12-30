@@ -1,0 +1,11 @@
+[stage1] protocol days: 81 (2026-08-24..2026-12-25)
+[stage1] A) priority Mode B (X1) fresh run...
+[modeB-priority] F4_n60_x1/BST/X1: trades=274 net=21.7732 pf=1.096 dd=44.017
+[modeB-priority] F4_n60_x1/BST_ATR/X1: trades=237 net=22.3869 pf=1.098 dd=38.4733
+[modeB-priority] F5_a_x1/FIX08/X1: trades=42 net=12.7826 pf=1.302 dd=13.2224
+[modeB-priority] DONE
+[stage1] B) X0 full accompaniment Mode B...
+[stage1] F4_n60_x1/BST/X0: trades=575 net=-175.6683 pf=0.516 dd=175.6683
+[stage1] F4_n60_x1/BST_ATR/X0: trades=525 net=-179.9289 pf=0.515 dd=179.9289
+[stage1] F5_a_x1/FIX08/X0: trades=50 net=-19.8852 pf=0.536 dd=19.8852
+[stage1] DONE

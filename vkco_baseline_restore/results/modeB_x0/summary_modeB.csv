@@ -1,0 +1,4 @@
+﻿family,stop_policy,variant,trades,net_pnl,pf_str,max_dd,winrate,expectancy,max_losing_streak,avg_hold_min,total_commission,total_slippage
+F4_n60_x1,BST,X0,575,-175.6683,0.516,175.6683,0.2922,-0.30551,22,47.1,95.3702,38.148
+F4_n60_x1,BST_ATR,X0,525,-179.9289,0.515,179.9289,0.3219,-0.34272,15,60.5,87.3779,34.9511
+F5_a_x1,FIX08,X0,50,-19.8852,0.536,19.8852,0.38,-0.3977,6,78.8,9.3108,3.7243

@@ -1,0 +1,56 @@
+{
+  "research": "VKCO Robust Research V6.2",
+  "repo_commit_v61": "333db4232d11d6fd60d378ddcef243cc345f94ac",
+  "mode": "historical simulation only",
+  "use_sandbox": true,
+  "no_live_trading": true,
+  "no_force_trade": true,
+  "session_end_msk": "22:59",
+  "no_overnight": true,
+  "costs": {
+    "commission_per_side": 0.0005,
+    "slippage_per_side": 0.0002,
+    "charged_once_per_side": true,
+    "stress_multipliers": [0.5, 1.0, 1.5, 2.0]
+  },
+  "data": {
+    "ticks_dir": "data/ticks_tbank",
+    "candles_dir": "data/candles",
+    "npz_cache": "data/ticks_npz",
+    "session_days": 81,
+    "date_range": "2026-08-24..2026-12-25",
+    "diagnostic_days_excluded": [
+      "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04",
+      "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"
+    ],
+    "note_data_restoration": "commit 1b6ca8a deleted 54 tick files and 84 candle files; the full dataset required by the V6.1 protocol was restored from git history (commit 1b6ca8a^) into the working tree; V6.1 code was not modified"
+  },
+  "walk_forward": {
+    "folds": 3,
+    "train_days": 30,
+    "val_days": 15,
+    "test_days": 16,
+    "step": 16,
+    "selection_criterion": "argmax val net, ties -> more trades (frozen V6.1 criterion)",
+    "test_overlap_disclosure": "fold k test days appear in fold k+1 val (V6.1 F-10); test periods were previously viewed - not a fresh OOS"
+  },
+  "look_ahead_protection": [
+    "indicators preview on the current partial bar, commit on minute close",
+    "stop tested BEFORE management updates",
+    "new stop applies from the NEXT batch, never retroactively",
+    "MFE/MAE from post-entry batches only (entry-batch pre-entry extremes excluded)",
+    "decision prices are batch closes; fills include slippage",
+    "stop execution: fill = min(stop, batch_low) * (1 - slippage)",
+    "same-timestamp batches keep file order (no invented order); duplicate rows preserved"
+  ],
+  "modes": {
+    "A_independent": "virtual positions per recorded signal; overlap allowed; never an executable equity",
+    "B_sequential": "single position, signals while open are skipped, cooldown after exit, session end close"
+  },
+  "families": {
+    "F1_a": {"family": "F1", "mid": "prov", "exit_kind": "X0", "cooldown_sec": 60},
+    "F4_n60_x1": {"family": "F4", "lookback": 60, "exit_kind": "X1", "cooldown_sec": 60},
+    "F5_a_x1": {"family": "F5", "exit_kind": "X1", "cooldown_sec": 60}
+  },
+  "random_seeds": {"perm_shuffles": "1..20, fixed", "everything_else": "deterministic, no RNG"}
+}

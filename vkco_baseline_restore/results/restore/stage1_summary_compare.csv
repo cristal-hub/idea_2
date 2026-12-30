@@ -1,0 +1,4 @@
+config,trades_tz_control,trades_reference,trades_reproduction,net_tz_control,net_reference,net_reproduction,pf_reference,pf_reproduction,max_dd_reproduction,winrate_reproduction,expectancy_reproduction,total_commission_reproduction,total_slippage_reproduction,verdict
+F4_n60_x1_BST_X1,274,274,274,21.7732,21.7732,21.7732,1.096,1.096,44.017,0.208,0.07946,43.1617,17.2647,OK
+F4_n60_x1_BST_ATR_X1,237,237,237,22.3869,22.3869,22.3869,1.098,1.098,38.4733,0.2447,0.09446,37.4734,14.9893,OK
+F5_a_x1_FIX08_X1,42,42,42,12.7826,12.7826,12.7826,1.302,1.302,13.2224,0.4048,0.30435,7.691,3.0764,OK
