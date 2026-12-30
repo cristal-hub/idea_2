@@ -1,0 +1,43 @@
+{
+ "days:F4_BST": {
+  "orig": 509,
+  "repro": 509,
+  "sym_diff": []
+ },
+ "diag:F4_BST": [],
+ "days:F4_BST_ATR": {
+  "orig": 509,
+  "repro": 509,
+  "sym_diff": []
+ },
+ "diag:F4_BST_ATR": [],
+ "days:F5_FIX08": {
+  "orig": 509,
+  "repro": 509,
+  "sym_diff": []
+ },
+ "diag:F5_FIX08": [],
+ "totals": {
+  "F4_BST": {
+   "orig": 1805,
+   "repro": 1805,
+   "first_div": null,
+   "field_diffs": {},
+   "max_rel": 0.0
+  },
+  "F4_BST_ATR": {
+   "orig": 1551,
+   "repro": 1551,
+   "first_div": null,
+   "field_diffs": {},
+   "max_rel": 0.0
+  },
+  "F5_FIX08": {
+   "orig": 181,
+   "repro": 181,
+   "first_div": null,
+   "field_diffs": {},
+   "max_rel": 0.0
+  }
+ }
+}
