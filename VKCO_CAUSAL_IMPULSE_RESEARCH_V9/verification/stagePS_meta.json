@@ -1,0 +1,10 @@
+{
+ "f4_fix08_cf": {
+  "trades": 226,
+  "net_pnl": -20.8708,
+  "pf_str": "0.919",
+  "max_dd": 48.6918
+ },
+ "walk_forward_folds": 3,
+ "n_hypotheses_tested": 29
+}

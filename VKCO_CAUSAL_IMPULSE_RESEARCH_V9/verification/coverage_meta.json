@@ -1,0 +1,13 @@
+{
+ "n_impulse_rows": 52119,
+ "class_counts": {
+  "C4_missed": 34437,
+  "C6_early_exit": 815,
+  "C1_early": 894,
+  "C5_blocked": 7443,
+  "C7_held": 2052,
+  "C2_delayed": 2677,
+  "C3_late": 3801
+ },
+ "classification": "C7>C6>C1(<=1/3)>C2(<=2/3)>C3>C5>C4; W=tick, R=candle proxy"
+}

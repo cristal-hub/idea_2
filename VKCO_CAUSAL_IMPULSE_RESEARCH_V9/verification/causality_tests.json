@@ -1,0 +1,130 @@
+{
+ "tests": {
+  "T1_future_perturbation": {
+   "n": 48,
+   "passed": 48,
+   "days": [
+    "2026-08-24",
+    "2026-09-07",
+    "2026-09-21",
+    "2026-10-05",
+    "2026-10-26",
+    "2026-11-17",
+    "2026-12-18",
+    "2026-12-25"
+   ],
+   "perturbation": "prices after cutoff x1.03"
+  },
+  "T2_future_truncation": {
+   "n": 24,
+   "passed": 24
+  },
+  "T3_stop_invariants": {
+   "n_trades_checked": 1703,
+   "violations": [],
+   "n_violations": 0
+  },
+  "T5_no_overnight": {
+   "n_trades_checked": 1703,
+   "n_overnight": 0
+  },
+  "T4_fill_identity": {
+   "n_trades_checked": 1703,
+   "violations": 0,
+   "rule": "entry_price == entry_decision_price * (1 + 0.0002) (tol 6e-5 = 4-decimal rounding of stored prices)"
+  },
+  "T6_same_timestamp": {
+   "multi_tick_batches": 36280,
+   "total_batches": 161818,
+   "share_multi": 0.2242,
+   "protocol": "file order preserved; close = last tick in file order; no intra-batch sequence is invented",
+   "reverse_sensitivity_days": [
+    {
+     "config": "F4_n60_x1_BST",
+     "day": "2026-08-24",
+     "same_prefix_ok": false,
+     "n_trades": 4,
+     "n_changed": 1
+    },
+    {
+     "config": "F4_n60_x1_BST",
+     "day": "2026-09-07",
+     "same_prefix_ok": false,
+     "n_trades": 3,
+     "n_changed": 2
+    },
+    {
+     "config": "F4_n60_x1_BST",
+     "day": "2026-09-21",
+     "same_prefix_ok": false,
+     "n_trades": 5,
+     "n_changed": 4
+    },
+    {
+     "config": "F4_n60_x1_BST",
+     "day": "2026-10-05",
+     "same_prefix_ok": true,
+     "n_trades": 2,
+     "n_changed": 0
+    },
+    {
+     "config": "F4_n60_x1_BST_ATR",
+     "day": "2026-08-24",
+     "same_prefix_ok": false,
+     "n_trades": 4,
+     "n_changed": 2
+    },
+    {
+     "config": "F4_n60_x1_BST_ATR",
+     "day": "2026-09-07",
+     "same_prefix_ok": false,
+     "n_trades": 2,
+     "n_changed": 2
+    },
+    {
+     "config": "F4_n60_x1_BST_ATR",
+     "day": "2026-09-21",
+     "same_prefix_ok": false,
+     "n_trades": 3,
+     "n_changed": 3
+    },
+    {
+     "config": "F4_n60_x1_BST_ATR",
+     "day": "2026-10-05",
+     "same_prefix_ok": true,
+     "n_trades": 1,
+     "n_changed": 0
+    },
+    {
+     "config": "F5_a_x1_FIX08",
+     "day": "2026-08-24",
+     "same_prefix_ok": true,
+     "n_trades": 0,
+     "n_changed": 0
+    },
+    {
+     "config": "F5_a_x1_FIX08",
+     "day": "2026-09-07",
+     "same_prefix_ok": false,
+     "n_trades": 0,
+     "n_changed": 0
+    },
+    {
+     "config": "F5_a_x1_FIX08",
+     "day": "2026-09-21",
+     "same_prefix_ok": true,
+     "n_trades": 1,
+     "n_changed": 1
+    },
+    {
+     "config": "F5_a_x1_FIX08",
+     "day": "2026-10-05",
+     "same_prefix_ok": false,
+     "n_trades": 0,
+     "n_changed": 0
+    }
+   ]
+  }
+ },
+ "details": []
+}

@@ -1,0 +1,10 @@
+{
+ "n_cards": 17,
+ "verdicts": {
+  "REVERSED_WINDOW": 1,
+  "NOT_SUPPORTED": 12,
+  "CONFIRMED_WINDOW": 3,
+  "PARTIALLY_SUPPORTED": 1
+ },
+ "note": "CONFIRMED_WINDOW = подтверждено только внутри известного прибыльного окна W; НЕ считать независимым OOS"
+}

@@ -1,0 +1,85 @@
+{
+ "generated": "2026-12-30T15:32:19.279398",
+ "repo": "/home/z/my-project/repo_idea_2",
+ "candle_days_total": 509,
+ "candle_range": [
+  "2024-12-26",
+  "2026-12-25"
+ ],
+ "prehistory_2024_12_12_25_present": [],
+ "first_10_trading_days": [
+  "2024-12-26",
+  "2024-12-27",
+  "2024-12-30",
+  "2025-01-03",
+  "2025-01-06",
+  "2025-01-08",
+  "2025-01-09",
+  "2025-01-10",
+  "2025-01-13",
+  "2025-01-14"
+ ],
+ "first10_matches_protocol": true,
+ "diagram_days": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10"
+ ],
+ "simulated_days_total": 501,
+ "evaluated_candle_days": 499,
+ "evaluated_days_expected": 499,
+ "evaluated_simulated_days": 491,
+ "evaluated_simulated_expected": 491,
+ "window_days": 81,
+ "rest_days": 410,
+ "eval_sample": [
+  "2025-01-15",
+  "2026-12-25"
+ ],
+ "window_sample": [
+  "2026-08-24",
+  "2026-12-25"
+ ],
+ "warm_floor": "2024-11-01",
+ "tick_days_total": 89,
+ "tick_days_window": 81,
+ "tick_days_diag_extra": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10"
+ ],
+ "simulation_domain": "tick-level exact: W (81 days) + DIAG diagnostics; R (410 days): candles only (candle-resolution diagnostics, labeled) - tick files absent in sandbox, git history and GitHub (checked)",
+ "warmup_lt10_eval": [],
+ "warmup_lt10_w": [],
+ "warmup_first_evaluated_day": [
+  "2024-12-26",
+  "2024-12-27",
+  "2024-12-30",
+  "2025-01-03",
+  "2025-01-06",
+  "2025-01-08",
+  "2025-01-09",
+  "2025-01-10",
+  "2025-01-13",
+  "2025-01-14"
+ ],
+ "warmup_arm_equality_first_w_day": true,
+ "engine_fingerprint_sha256": {
+  "data_io.py": "6ccba97d270befdc50c0e342bfef2857a611bd60c5df20fb43e02b8eb0b13c1f",
+  "sim.py": "03d5f0bbe939d0c6c5f634a53efb2bd89d38843cf35b3a708f2216f4edaf328a",
+  "exit_manager.py": "4f47320714a6c0a91177656355b5ccff11a467bffccd811c13bd57c053cdca33",
+  "metrics.py": "4666532d5ead043761627236e7aa11c0aee446aedee2c4aa9990f41098d1bc9d",
+  "v61_indicators.py": "0e28da4845f3d92fe63e2490dd2dd38bb5107029bebda53708063b04d4147dd4"
+ },
+ "status": "PASS"
+}

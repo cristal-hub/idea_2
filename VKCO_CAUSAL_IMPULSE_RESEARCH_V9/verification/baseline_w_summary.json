@@ -1,0 +1,92 @@
+{
+ "reconciliation": [
+  {
+   "config": "F4_BST",
+   "window_trades": 274,
+   "reference_trades": 274,
+   "trades_match": "OK",
+   "field_mismatches": 0,
+   "field_mismatch_detail": "{}",
+   "net": 21.77323,
+   "reference_net": 21.77323,
+   "net_match": true,
+   "pf": 1.0963,
+   "reference_pf": 1.096,
+   "max_dd": 44.017,
+   "winrate": 0.208,
+   "total_commission": 43.1617,
+   "total_slippage": 17.2647,
+   "verdict": "OK"
+  },
+  {
+   "config": "F4_BST_ATR",
+   "window_trades": 237,
+   "reference_trades": 237,
+   "trades_match": "OK",
+   "field_mismatches": 0,
+   "field_mismatch_detail": "{}",
+   "net": 22.38693,
+   "reference_net": 22.38693,
+   "net_match": true,
+   "pf": 1.0979,
+   "reference_pf": 1.098,
+   "max_dd": 38.4733,
+   "winrate": 0.2447,
+   "total_commission": 37.4734,
+   "total_slippage": 14.9893,
+   "verdict": "OK"
+  },
+  {
+   "config": "F5_FIX08",
+   "window_trades": 42,
+   "reference_trades": 42,
+   "trades_match": "OK",
+   "field_mismatches": 0,
+   "field_mismatch_detail": "{}",
+   "net": 12.78264,
+   "reference_net": 12.78264,
+   "net_match": true,
+   "pf": 1.3018,
+   "reference_pf": 1.302,
+   "max_dd": 13.2224,
+   "winrate": 0.4048,
+   "total_commission": 7.691,
+   "total_slippage": 3.0764,
+   "verdict": "OK"
+  }
+ ],
+ "x0_control": [
+  {
+   "config": "F4_BST_X0",
+   "trades": 575,
+   "net_pnl": -175.6683,
+   "pf_str": "0.516",
+   "max_dd": 175.6683,
+   "winrate": 0.2922,
+   "expectancy": -0.30551
+  },
+  {
+   "config": "F4_BST_ATR_X0",
+   "trades": 525,
+   "net_pnl": -179.9289,
+   "pf_str": "0.515",
+   "max_dd": 179.9289,
+   "winrate": 0.3219,
+   "expectancy": -0.34272
+  },
+  {
+   "config": "F5_FIX08_X0",
+   "trades": 50,
+   "net_pnl": -19.8852,
+   "pf_str": "0.536",
+   "max_dd": 19.8852,
+   "winrate": 0.38,
+   "expectancy": -0.3977
+  }
+ ],
+ "journal_parity_bad": [],
+ "journal_parity_ok": true,
+ "warmup_arm_lists_equal_on_W": true,
+ "warmup_arm_spot_sim_equal": true,
+ "n_w_days": 81
+}

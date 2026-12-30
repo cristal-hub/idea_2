@@ -1,0 +1,4 @@
+config,window_trades,reference_trades,trades_match,field_mismatches,field_mismatch_detail,net,reference_net,net_match,pf,reference_pf,max_dd,winrate,total_commission,total_slippage,verdict
+F4_BST,274,274,OK,0,{},21.77323,21.77323,True,1.0963,1.096,44.017,0.208,43.1617,17.2647,OK
+F4_BST_ATR,237,237,OK,0,{},22.38693,22.38693,True,1.0979,1.098,38.4733,0.2447,37.4734,14.9893,OK
+F5_FIX08,42,42,OK,0,{},12.78264,12.78264,True,1.3018,1.302,13.2224,0.4048,7.691,3.0764,OK

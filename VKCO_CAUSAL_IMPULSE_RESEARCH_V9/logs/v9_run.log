@@ -1,0 +1,155 @@
+[15:31:51] preflight: candles=509 eval=491 W=81 R=410 ticksW=89 first10_ok=True warmup_gaps=0 -> FAIL
+[15:32:19] preflight: candles=509 eval_candle=499 eval_sim=491 W=81 R=410 ticksW=81 first10_ok=True warmup_gaps=0 warm_arm_eq=True -> PASS
+[15:34:52] s02: 486 day-tasks on W (81 days)
+[15:35:21]   progress 81/486
+[15:35:50]   progress 162/486
+[15:36:12]   progress 243/486
+[15:36:37]   progress 324/486
+[15:37:03]   progress 405/486
+[15:37:23]   progress 486/486
+[15:37:26] journal parity: OK
+[15:37:28] recon F4_BST: 274/274 trades, net 21.77323 vs 21.77323, field_bad=0 -> OK
+[15:37:28] recon F4_BST_ATR: 237/237 trades, net 22.38693 vs 22.38693, field_bad=0 -> OK
+[15:37:28] recon F5_FIX08: 42/42 trades, net 12.78264 vs 12.78264, field_bad=0 -> OK
+[15:37:28] s02 PASS
+[15:43:01] T1/T2 perturbation+truncation: 29/48 passed
+[15:43:06] s03 causality: FAIL (T1T2=29/48, T3=0 viol, T4=1477, T5=0 overnight)
+[15:43:10]   catalog 100/491 days, waves so far 4077
+[15:43:13]   catalog 200/491 days, waves so far 7114
+[15:43:16]   catalog 300/491 days, waves so far 8763
+[15:43:19]   catalog 400/491 days, waves so far 13006
+[15:44:29] T1/T2 perturbation+truncation: 29/48 passed
+[15:44:34] s03 causality: FAIL (T1T2=29/48, T3=0 viol, T4=0, T5=0 overnight)
+[15:44:38]   catalog 100/491 days, waves so far 4077
+[15:44:41]   catalog 200/491 days, waves so far 7114
+[15:44:44]   catalog 300/491 days, waves so far 8763
+[15:44:47]   catalog 400/491 days, waves so far 13006
+[15:44:53] s04 catalog: 17373 waves on 491 days, 80 m2 aggregate rows, 49465 tick-refined
+[15:47:38] T1/T2 perturbation+truncation: 48/48 passed
+[15:48:05] T1/T2 perturbation+truncation: 48/48 passed
+[15:48:10] s03 causality: PASS (T1T2=48/48, T3=0 viol, T4=0, T5=0 overnight)
+[15:50:04] s05: 3006 tasks
+[15:51:12]   300/3006 (cached 0)
+[15:51:33]   600/3006 (cached 0)
+[15:51:53]   900/3006 (cached 0)
+[15:53:00]   1200/3006 (cached 0)
+[15:53:22]   1500/3006 (cached 0)
+[15:53:41]   1800/3006 (cached 0)
+[15:54:18]   2100/3006 (cached 0)
+[15:54:56]   2400/3006 (cached 0)
+[15:55:15]   2700/3006 (cached 0)
+[15:55:35]   3000/3006 (cached 0)
+[15:55:35] s05 done: cached=0/3006
+[15:55:37] s05 csv: 364299 W signal rows (tick), 16910 R signal rows (candle), 3300 proxy trades
+[15:57:12] catalog rows: 17373
+[15:57:19] catalog rows: 17373
+[15:57:37] catalog rows: 17373
+[15:57:38]   coverage 2000/17373
+[15:57:38]   coverage 4000/17373
+[15:57:38]   coverage 6000/17373
+[15:57:38]   coverage 8000/17373
+[15:57:38]   coverage 10000/17373
+[15:57:38]   coverage 12000/17373
+[15:57:38]   coverage 14000/17373
+[15:57:48]   coverage 16000/17373
+[15:57:52] s06 coverage: 52119 rows, 48504 missed, 48504 reason rows
+[15:58:38] catalog rows: 17373
+[15:58:39]   coverage 2000/17373
+[15:58:39]   coverage 4000/17373
+[15:58:40]   coverage 6000/17373
+[15:58:40]   coverage 8000/17373
+[15:58:40]   coverage 10000/17373
+[15:58:41]   coverage 12000/17373
+[15:58:42]   coverage 14000/17373
+[15:59:03]   coverage 16000/17373
+[15:59:13] s06 coverage: 52119 rows, 48504 missed, 48504 reason rows
+[16:00:52] E delays: 531 caught-impulse rows
+[16:00:52] F: 553 trade rows categorized
+[16:00:53] G: 553 mfe rows, 553 post-exit rows, 1106 counterfactual rows
+[16:01:24] E delays: 531 caught-impulse rows
+[16:01:24] F: 553 trade rows categorized
+[16:01:25] G: 553 mfe rows, 553 post-exit rows, 1106 counterfactual rows
+[16:02:41] features: 3853 rows
+[16:02:46] feature comparison: 81 rows
+[16:04:36] s09: 21 regime rows, 98 hourly rows, 553 sequence rows, 813 rolling rows
+[16:06:17] s10: 405 arm-day tasks
+[16:08:50]   arms done
+[16:08:50]   M1 parity vs engine baseline: OK
+[16:08:51]   M1: n=274 net=21.7732 pf=1.0963 added=0(good 0/bad 0) lost=0 catch+=0
+[16:08:51]   M2: n=356 net=-33.8215 pf=0.8893 added=306(good 56/bad 250) lost=224 catch+=0
+[16:08:51]   M3: n=241 net=-23.0332 pf=0.9168 added=214(good 59/bad 155) lost=247 catch+=0
+[16:08:51]   M4: n=282 net=-91.3376 pf=0.7388 added=254(good 64/bad 190) lost=246 catch+=0
+[16:08:51]   M5: n=762 net=-225.3488 pf=0.4992 added=706(good 138/bad 568) lost=218 catch+=0
+[16:10:35]   catalog 100/491 days, waves so far 4077
+[16:10:38]   catalog 200/491 days, waves so far 7114
+[16:10:41]   catalog 300/491 days, waves so far 8763
+[16:10:44]   catalog 400/491 days, waves so far 13006
+[16:10:50] s04 catalog: 17373 waves on 491 days, 80 m2 aggregate rows, 60020 tick-refined
+[16:10:51] catalog rows: 17373
+[16:10:52]   coverage 2000/17373
+[16:10:53]   coverage 4000/17373
+[16:10:53]   coverage 6000/17373
+[16:10:53]   coverage 8000/17373
+[16:10:54]   coverage 10000/17373
+[16:10:54]   coverage 12000/17373
+[16:10:55]   coverage 14000/17373
+[16:11:13]   coverage 16000/17373
+[16:11:20] s06 coverage: 52119 rows, 41880 missed, 41880 reason rows
+[16:11:22] E delays: 1580 caught-impulse rows
+[16:11:22] F: 553 trade rows categorized
+[16:11:24] G: 553 mfe rows, 553 post-exit rows, 1106 counterfactual rows
+[16:11:25] s10: 405 arm-day tasks
+[16:11:25]   arms done
+[16:11:25]   M1 parity vs engine baseline: OK
+[16:11:25]   M1: n=274 net=21.7732 pf=1.0963 added=0(good 0/bad 0) lost=0 catch+=0
+[16:11:25]   M2: n=356 net=-33.8215 pf=0.8893 added=306(good 56/bad 250) lost=224 catch+=65
+[16:11:25]   M3: n=241 net=-23.0332 pf=0.9168 added=214(good 59/bad 155) lost=247 catch+=31
+[16:11:25]   M4: n=282 net=-91.3376 pf=0.7388 added=254(good 64/bad 190) lost=246 catch+=88
+[16:11:25]   M5: n=762 net=-225.3488 pf=0.4992 added=706(good 138/bad 568) lost=218 catch+=269
+[16:13:48]   F4_BST A3: net=-70.4112 pf=0.5202 wr=0.3832
+[16:13:48]   F4_BST HOLD_EOD: net=33.9157 pf=1.1492 wr=0.2117
+[16:13:48]   F4_BST S1: net=-82.6026 pf=0.442 wr=0.3321
+[16:13:48]   F4_BST X0: net=-71.1607 pf=0.5243 wr=0.2664
+[16:13:48]   F4_BST X1: net=33.9157 pf=1.1492 wr=0.2117
+[16:13:48]   F4_BST_ATR A3: net=-66.2499 pf=0.5384 wr=0.4262
+[16:13:48]   F4_BST_ATR HOLD_EOD: net=33.6301 pf=1.1457 wr=0.2532
+[16:13:48]   F4_BST_ATR S1: net=-77.3921 pf=0.4655 wr=0.3629
+[16:13:48]   F4_BST_ATR X0: net=-71.2464 pf=0.5135 wr=0.2869
+[16:13:48]   F4_BST_ATR X1: net=33.6301 pf=1.1457 wr=0.2532
+[16:13:48]   F5_FIX08 A3: net=-6.6038 pf=0.7944 wr=0.5238
+[16:13:48]   F5_FIX08 HOLD_EOD: net=11.9332 pf=1.2819 wr=0.4048
+[16:13:48]   F5_FIX08 S1: net=-7.3034 pf=0.7736 wr=0.5
+[16:13:48]   F5_FIX08 X0: net=-9.8516 pf=0.6987 wr=0.381
+[16:13:48]   F5_FIX08 X1: net=11.9332 pf=1.2819 wr=0.4048
+[16:16:03]   F4_BST A3: net=-72.4598 pf=0.5078 wr=0.3759
+[16:16:03]   F4_BST HOLD_EOD: net=21.7742 pf=1.0964 wr=0.208
+[16:16:03]   F4_BST S1: net=-83.3022 pf=0.439 wr=0.3248
+[16:16:03]   F4_BST X0: net=-72.5097 pf=0.5163 wr=0.2664
+[16:16:03]   F4_BST X1: net=21.7742 pf=1.0964 wr=0.208
+[16:16:03]   F4_BST_ATR A3: net=-67.3991 pf=0.5288 wr=0.4177
+[16:16:03]   F4_BST_ATR HOLD_EOD: net=22.388 pf=1.0979 wr=0.2447
+[16:16:03]   F4_BST_ATR S1: net=-77.1923 pf=0.4651 wr=0.3544
+[16:16:03]   F4_BST_ATR X0: net=-70.3471 pf=0.5176 wr=0.2869
+[16:16:03]   F4_BST_ATR X1: net=22.388 pf=1.0979 wr=0.2447
+[16:16:03]   F5_FIX08 A3: net=-6.5539 pf=0.7956 wr=0.5238
+[16:16:03]   F5_FIX08 HOLD_EOD: net=12.7826 pf=1.3018 wr=0.4048
+[16:16:03]   F5_FIX08 S1: net=-7.0535 pf=0.781 wr=0.5
+[16:16:03]   F5_FIX08 X0: net=-9.7516 pf=0.7013 wr=0.381
+[16:16:03]   F5_FIX08 X1: net=12.7826 pf=1.3018 wr=0.4048
+[16:16:05] E delays: 1580 caught-impulse rows
+[16:16:05] F: 553 trade rows categorized
+[16:16:07] G: 553 mfe rows, 553 post-exit rows, 1106 counterfactual rows
+[16:18:01]   decomp 0_baseline_F4_BST_W: net=21.7732 delta=
+[16:18:01]   decomp 1_remove_costs: net=82.2 delta=60.4268
+[16:18:01]   decomp 2_stop_FIX08_instead_BST: net=-20.8708 delta=-42.644
+[16:18:01]   decomp 3_management_X0_on_fixed_entries: net=-72.5097 delta=-94.2839
+[16:18:01]   decomp 4_early_entry_M2: net=-33.8215 delta=-55.5947
+[16:18:01]   decomp 5_early_entry_M4: net=-91.3376 delta=-113.1109
+[16:18:01] s12 done: robustness 27 rows, wf 12 rows
+[16:19:09] lists: impulses 100, missed 89, latest 100, losers 100, givebacks 100
+[16:19:45] case charts: 16
+[16:19:51] manual: 10 movements compared, charts saved
+[16:22:10] s14: charts + 17 hypothesis cards
+[16:25:02] s15: reports written (11 MD)
+[16:26:22] s14: charts + 17 hypothesis cards
+[16:26:24] s15: reports written (11 MD)

@@ -1,0 +1,60 @@
+{
+ "research": "VKCO V9 CAUSAL IMPULSE & ENTRY FORENSIC RESEARCH",
+ "engine": "vkco_baseline_restore/engine (V6.2.2, read-only; sha256 in verification/preflight_v9.json)",
+ "arms": {
+  "main": "V6.2.2 X1 (full 10-day warmup)",
+  "control_v71": "V7.1-effective warmup (== V622 on W)",
+  "control_x0": "X0 accompaniment",
+  "diagnostic_proxy": "candle-resolution proxy for R (labeled, never baseline)"
+ },
+ "sample": {
+  "calendar": "2024-12-26..2026-12-25",
+  "candle_days": 509,
+  "first10_warmup_only": true,
+  "diagram_days": 8,
+  "evaluated": "2025-01-15..2026-12-25 (499 candle days, 491 simulated)",
+  "window_W": 81,
+  "rest_R": 410
+ },
+ "costs": {
+  "commission_per_side": 0.0005,
+  "slippage_per_side": 0.0002
+ },
+ "impulse_scales_pct": [
+  0.3,
+  0.5,
+  0.8,
+  1.0,
+  1.5,
+  2.0,
+  3.0,
+  4.0
+ ],
+ "method2": {
+  "targets_pct": [
+   0.5,
+   1.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "adverse_gate_pct": 0.3,
+  "horizons_min": [
+   1,
+   3,
+   5,
+   10,
+   15,
+   30,
+   60,
+   0
+  ]
+ },
+ "classification": {
+  "catch_early_frac": 0.3333333333333333,
+  "catch_late_frac": 0.6666666666666666,
+  "held_capture_frac": 0.5,
+  "early_exit_continuation_frac": 0.3
+ },
+ "tz_note": "candle begin = MSK wall clock (naive); engine stamps = UTC ISO; parsers separated in v9_common (msk_ts_us / utc_ts_us)"
+}
