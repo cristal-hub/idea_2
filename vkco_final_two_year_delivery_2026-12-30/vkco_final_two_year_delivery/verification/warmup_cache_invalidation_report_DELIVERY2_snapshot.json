@@ -1,0 +1,42 @@
+{
+ "generated_utc": "2026-12-30T13:38:50.512230+00:00",
+ "ws": "/home/z/my-project/idea_2_main",
+ "mode": "dry-run",
+ "prehistory_expected_days": [
+  "2024-12-12",
+  "2024-12-13",
+  "2024-12-16",
+  "2024-12-17",
+  "2024-12-18",
+  "2024-12-19",
+  "2024-12-20",
+  "2024-12-23",
+  "2024-12-24",
+  "2024-12-25"
+ ],
+ "prehistory_present": [],
+ "prehistory_complete": false,
+ "stale_chunks": [],
+ "stale_count": 0,
+ "stale_days": [],
+ "prehistory_independence_v71_repro": {
+  "days_checked": 509,
+  "engine_earliest": "2026-08-01",
+  "independent": true,
+  "diffs": []
+ },
+ "derived_files": [
+  {
+   "file": "/home/z/my-project/idea_2_main/v71_repro_out/ab_v622_warmup.json",
+   "note": "depends on cached day chunks"
+  },
+  {
+   "file": "/home/z/my-project/idea_2_main/v71_repro_out/ab_analysis.json",
+   "note": "depends on cached day chunks"
+  },
+  {
+   "file": "/home/z/my-project/idea_2_main/v71_repro_out/comparison_summary.json",
+   "note": "depends on cached day chunks"
+  }
+ ]
+}

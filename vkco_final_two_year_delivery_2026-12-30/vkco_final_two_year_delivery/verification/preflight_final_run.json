@@ -1,0 +1,213 @@
+{
+ "generated_utc": "2026-12-30T14:08:44Z",
+ "repo": "/home/z/my-project/idea_2_main",
+ "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+ "python": "3.12.16",
+ "p1_repo_root": {
+  "repo": "/home/z/my-project/idea_2_main",
+  "ok": true
+ },
+ "p2_data": {
+  "candle_files_total": 509,
+  "candle_days_with_rows": 509,
+  "candle_range": [
+   "2024-12-26",
+   "2026-12-25"
+  ],
+  "candle_files_empty": [],
+  "prehistory_2024_12_12_25_present": [],
+  "ticks_tbank_csv_count": 2,
+  "ticks_npz_count": 509,
+  "npz_range": [
+   "2024-12-26",
+   "2026-12-25"
+  ]
+ },
+ "p3_tree_inventory": {
+  "inventory": "/home/z/my-project/scripts/inv/full_tree.json",
+  "checked": 822,
+  "absent": 0,
+  "mismatched": 0,
+  "delivery_changed_delegated_to_cdn": [
+   "vkco_baseline_restore/scripts/run_two_year.py"
+  ],
+  "ticks_absent_documented": 518,
+  "bad": []
+ },
+ "p4_engine_fingerprint": {
+  "data_io": "MATCH",
+  "sim": "MATCH",
+  "exit_manager": "MATCH",
+  "metrics": "MATCH",
+  "config": "MATCH"
+ },
+ "p5_dataset_manifest": {
+  "manifest_rows": 1029,
+  "candles_checked": 509,
+  "candles_sha_bad": 0,
+  "candles_absent": 0,
+  "ticks_manifest": 520,
+  "ticks_present_locally": 2,
+  "ticks_sha_ok": 2,
+  "ticks_absent_note": "raw tick CSVs are absent in the sandbox; their integrity is proven via the full V7.1 journal reproduction (repro_control_full.py)",
+  "bad": []
+ },
+ "p6_cdn_841b657": {
+  "ref": "841b657",
+  "ok": 20,
+  "bad": 0,
+  "bad_list": []
+ },
+ "p7_sample": {
+  "first_10_trading_days": [
+   "2024-12-26",
+   "2024-12-27",
+   "2024-12-30",
+   "2025-01-03",
+   "2025-01-06",
+   "2025-01-08",
+   "2025-01-09",
+   "2025-01-10",
+   "2025-01-13",
+   "2025-01-14"
+  ],
+  "matches_tz_list": true,
+  "evaluated_candle_days": 499,
+  "evaluated_expected": 499,
+  "diagram_days": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10"
+  ],
+  "diagram_in_evaluated": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10"
+  ],
+  "simulated_days_total": 501,
+  "evaluated_simulated_days": 491,
+  "window_days": 81,
+  "rest_days": 410,
+  "evaluated_days_warmup_lt10": [],
+  "first_evaluated_day_warmup": [
+   "2024-12-26",
+   "2024-12-27",
+   "2024-12-30",
+   "2025-01-03",
+   "2025-01-06",
+   "2025-01-08",
+   "2025-01-09",
+   "2025-01-10",
+   "2025-01-13",
+   "2025-01-14"
+  ]
+ },
+ "p8_v71_engine_warmup": {
+  "ramp_days": [
+   {
+    "day": "2026-08-03",
+    "n": 0
+   },
+   {
+    "day": "2026-08-04",
+    "n": 1
+   },
+   {
+    "day": "2026-08-05",
+    "n": 2
+   },
+   {
+    "day": "2026-08-06",
+    "n": 3
+   },
+   {
+    "day": "2026-08-07",
+    "n": 4
+   },
+   {
+    "day": "2026-08-10",
+    "n": 5
+   },
+   {
+    "day": "2026-08-11",
+    "n": 6
+   },
+   {
+    "day": "2026-08-12",
+    "n": 7
+   },
+   {
+    "day": "2026-08-13",
+    "n": 8
+   },
+   {
+    "day": "2026-08-14",
+    "n": 9
+   }
+  ],
+  "expected_ramp": [
+   {
+    "day": "2026-08-03",
+    "n": 0
+   },
+   {
+    "day": "2026-08-04",
+    "n": 1
+   },
+   {
+    "day": "2026-08-05",
+    "n": 2
+   },
+   {
+    "day": "2026-08-06",
+    "n": 3
+   },
+   {
+    "day": "2026-08-07",
+    "n": 4
+   },
+   {
+    "day": "2026-08-10",
+    "n": 5
+   },
+   {
+    "day": "2026-08-11",
+    "n": 6
+   },
+   {
+    "day": "2026-08-12",
+    "n": 7
+   },
+   {
+    "day": "2026-08-13",
+    "n": 8
+   },
+   {
+    "day": "2026-08-14",
+    "n": 9
+   }
+  ],
+  "full_from": "2026-08-17",
+  "empty_warmup_days_count": 406
+ },
+ "p9_smoke_sim": {
+  "day": "2025-01-15",
+  "n_trades": 1,
+  "daydata_seconds": 0.014,
+  "sim_seconds": 1.421,
+  "est_total_tasks": 4509,
+  "est_run_minutes_upper": 107.9
+ },
+ "failures": [],
+ "status": "PASS"
+}

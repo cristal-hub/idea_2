@@ -1,0 +1,13 @@
+arm,config,segment,what,trades,net_pnl,pf_str,top5_net,net_all,pf_all
+v622,F4_BST,W,without_top5_trades,269,-89.4168,0.604,111.19,21.7732,1.096
+v622,F4_BST,W,without_top5_days,267,-87.508,0.609,109.2813,21.7732,1.096
+v622,F4_BST,R,without_top5_trades,1580,-1217.0918,0.418,100.3986,-1116.6932,0.466
+v622,F4_BST,R,without_top5_days,1577,-1208.0329,0.421,91.3396,-1116.6932,0.466
+v622,F4_BST_ATR,W,without_top5_trades,232,-89.3034,0.609,111.6903,22.3869,1.098
+v622,F4_BST_ATR,W,without_top5_days,231,-88.3,0.612,110.6869,22.3869,1.098
+v622,F4_BST_ATR,R,without_top5_trades,1347,-1083.2389,0.453,100.3986,-982.8403,0.503
+v622,F4_BST_ATR,R,without_top5_days,1345,-1074.7382,0.456,91.8979,-982.8403,0.503
+v622,F5_FIX08,W,without_top5_trades,37,-27.5361,0.350,40.3188,12.7826,1.302
+v622,F5_FIX08,W,without_top5_days,37,-27.5361,0.350,40.3188,12.7826,1.302
+v622,F5_FIX08,R,without_top5_trades,130,-108.0251,0.455,52.7346,-55.2905,0.721
+v622,F5_FIX08,R,without_top5_days,130,-108.0251,0.455,52.7346,-55.2905,0.721

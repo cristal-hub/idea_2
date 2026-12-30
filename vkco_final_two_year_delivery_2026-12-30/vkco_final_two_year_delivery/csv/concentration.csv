@@ -1,0 +1,13 @@
+arm,config,segment,kind,share,n_items
+v622,F4_BST,W,wins_by_trades,50%,7
+v622,F4_BST,W,wins_by_trades,80%,21
+v622,F4_BST,R,wins_by_trades,50%,41
+v622,F4_BST,R,wins_by_trades,80%,100
+v622,F4_BST_ATR,W,wins_by_trades,50%,7
+v622,F4_BST_ATR,W,wins_by_trades,80%,22
+v622,F4_BST_ATR,R,wins_by_trades,50%,42
+v622,F4_BST_ATR,R,wins_by_trades,80%,103
+v622,F5_FIX08,W,wins_by_trades,50%,3
+v622,F5_FIX08,W,wins_by_trades,80%,7
+v622,F5_FIX08,R,wins_by_trades,50%,9
+v622,F5_FIX08,R,wins_by_trades,80%,21

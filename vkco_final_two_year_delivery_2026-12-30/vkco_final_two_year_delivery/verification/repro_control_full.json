@@ -1,0 +1,23 @@
+{
+ "generated_utc": "2026-12-30T14:09:18.834562+00:00",
+ "purpose": "npz-cache integrity proof via full V7.1 journal reproduction (all 509 days)",
+ "configs": {
+  "F4_BST": {
+   "days_compared": 509,
+   "trades_compared": 1805,
+   "result": "EXACT (diag + all trade fields)"
+  },
+  "F4_BST_ATR": {
+   "days_compared": 509,
+   "trades_compared": 1551,
+   "result": "EXACT (diag + all trade fields)"
+  },
+  "F5_FIX08": {
+   "days_compared": 509,
+   "trades_compared": 181,
+   "result": "EXACT (diag + all trade fields)"
+  }
+ },
+ "elapsed_seconds": 0.1,
+ "status": "PASS"
+}

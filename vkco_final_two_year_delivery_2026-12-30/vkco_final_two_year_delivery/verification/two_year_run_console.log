@@ -1,0 +1,60 @@
+[2y] data root: /home/z/my-project/idea_2_main
+[2y] trading days with data: 501 (2024-12-26..2026-12-25)
+[2y] tasks: 4509 total, 4509 to run
+[2y] progress 100/4509 (2.9 tasks/s, eta 25 min)
+[2y] progress 200/4509 (3.0 tasks/s, eta 24 min)
+[2y] progress 300/4509 (3.3 tasks/s, eta 21 min)
+[2y] progress 400/4509 (3.4 tasks/s, eta 20 min)
+[2y] progress 500/4509 (3.0 tasks/s, eta 22 min)
+[2y] progress 600/4509 (3.0 tasks/s, eta 21 min)
+[2y] progress 700/4509 (3.0 tasks/s, eta 21 min)
+[2y] progress 800/4509 (3.1 tasks/s, eta 19 min)
+[2y] progress 900/4509 (3.1 tasks/s, eta 19 min)
+[2y] progress 1000/4509 (3.0 tasks/s, eta 19 min)
+[2y] progress 1100/4509 (3.0 tasks/s, eta 18 min)
+[2y] progress 1200/4509 (3.1 tasks/s, eta 17 min)
+[2y] progress 1300/4509 (3.2 tasks/s, eta 16 min)
+[2y] progress 1400/4509 (3.3 tasks/s, eta 15 min)
+[2y] progress 1500/4509 (3.2 tasks/s, eta 15 min)
+[2y] progress 1600/4509 (3.2 tasks/s, eta 14 min)
+[2y] progress 1700/4509 (3.3 tasks/s, eta 14 min)
+[2y] progress 1800/4509 (3.4 tasks/s, eta 13 min)
+[2y] progress 1900/4509 (3.4 tasks/s, eta 12 min)
+[2y] progress 2000/4509 (3.3 tasks/s, eta 12 min)
+[2y] progress 2100/4509 (3.3 tasks/s, eta 12 min)
+[2y] progress 2200/4509 (3.4 tasks/s, eta 11 min)
+[2y] progress 2300/4509 (3.4 tasks/s, eta 10 min)
+[2y] progress 2400/4509 (3.5 tasks/s, eta 10 min)
+[2y] progress 2500/4509 (3.4 tasks/s, eta 9 min)
+[2y] progress 2600/4509 (3.4 tasks/s, eta 9 min)
+[2y] progress 2700/4509 (3.5 tasks/s, eta 8 min)
+[2y] progress 2800/4509 (3.6 tasks/s, eta 7 min)
+[2y] progress 2900/4509 (3.6 tasks/s, eta 7 min)
+[2y] progress 3000/4509 (3.6 tasks/s, eta 7 min)
+[2y] progress 3100/4509 (3.6 tasks/s, eta 6 min)
+[2y] progress 3200/4509 (3.6 tasks/s, eta 6 min)
+[2y] progress 3300/4509 (3.6 tasks/s, eta 5 min)
+[2y] progress 3400/4509 (3.6 tasks/s, eta 5 min)
+[2y] progress 3500/4509 (3.6 tasks/s, eta 4 min)
+[2y] progress 3600/4509 (3.5 tasks/s, eta 4 min)
+[2y] progress 3700/4509 (3.5 tasks/s, eta 3 min)
+[2y] progress 3800/4509 (3.5 tasks/s, eta 3 min)
+[2y] progress 3900/4509 (3.6 tasks/s, eta 2 min)
+[2y] progress 4000/4509 (3.5 tasks/s, eta 2 min)
+[2y] progress 4100/4509 (3.5 tasks/s, eta 1 min)
+[2y] progress 4200/4509 (3.5 tasks/s, eta 1 min)
+[2y] progress 4300/4509 (3.5 tasks/s, eta 0 min)
+[2y] progress 4400/4509 (3.6 tasks/s, eta 0 min)
+[2y] progress 4500/4509 (3.5 tasks/s, eta 0 min)
+[2y] all chunks done in 21.2 min
+[2y] summary:
+           v622 F4_n60_x1/BST/X1: trades=1886 net=-1117.9762 pf=0.530 dd=1187.882
+           v622 F4_n60_x1/BST_ATR/X1: trades=1616 net=-1006.2835 pf=0.561 dd=1067.1437
+           v622 F5_a_x1/FIX08/X1: trades=178 net=-37.9398 pf=0.842 dd=62.9601
+  v71_effective F4_n60_x1/BST/X1: trades=1776 net=-906.0155 pf=0.564 dd=982.4336
+  v71_effective F4_n60_x1/BST_ATR/X1: trades=1528 net=-799.7375 pf=0.600 dd=860.5977
+  v71_effective F5_a_x1/FIX08/X1: trades=179 net=-30.6922 pf=0.871 dd=53.9613
+           v622 F4_n60_x1/BST/X0: trades=3201 net=-1936.8154 pf=0.341 dd=1936.8154
+           v622 F4_n60_x1/BST_ATR/X0: trades=2882 net=-1796.8649 pf=0.361 dd=1796.8649
+           v622 F5_a_x1/FIX08/X0: trades=197 net=-84.0055 pf=0.583 dd=89.012
+[2y] DONE

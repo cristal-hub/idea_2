@@ -1,0 +1,164 @@
+{
+ "window": [
+  "2026-08-24",
+  "2026-12-25"
+ ],
+ "configs": {
+  "F4_BST": {
+   "A_legs_identical_window": {
+    "result": "EXACT (all fields, order)",
+    "trades_checked": 274
+   },
+   "E_window_trades": {
+    "n": 274,
+    "golden": 274
+   },
+   "B_new_v71_vs_repro_all_days": {
+    "days": 501,
+    "result": "EXACT at new-export precision",
+    "fields_checked_total": 35520
+   },
+   "C_new_v622_vs_AB_all_days": {
+    "days": 501,
+    "result": "EXACT at new-export precision",
+    "fields_checked_total": 37720
+   },
+   "D_window_vs_modeB": {
+    "n_new": 274,
+    "n_reference": 274,
+    "fields_checked": {
+     "signal_ts": 274,
+     "entry_ts": 274,
+     "exit_ts": 274,
+     "entry_decision_price": 274,
+     "entry_price": 274,
+     "initial_stop": 274,
+     "final_stop": 274,
+     "exit_raw_price": 274,
+     "exit_price": 274,
+     "exit_reason": 274,
+     "mfe_pct": 274,
+     "mae_pct": 274,
+     "duration_sec": 274,
+     "gross": 274,
+     "net": 274,
+     "commission": 274,
+     "entry_commission": 274,
+     "exit_commission": 274,
+     "entry_slip": 274,
+     "exit_slip": 274
+    },
+    "double_rounding_fallbacks": [],
+    "golden_ref_net": "21.7732",
+    "net_full_precision": "21.773229999999998",
+    "rounding_delta_vs_reference": "2.999999999886427e-05",
+    "rounding_bound_5dp": "0.0013700000000000001"
+   }
+  },
+  "F4_BST_ATR": {
+   "A_legs_identical_window": {
+    "result": "EXACT (all fields, order)",
+    "trades_checked": 237
+   },
+   "E_window_trades": {
+    "n": 237,
+    "golden": 237
+   },
+   "B_new_v71_vs_repro_all_days": {
+    "days": 501,
+    "result": "EXACT at new-export precision",
+    "fields_checked_total": 30560
+   },
+   "C_new_v622_vs_AB_all_days": {
+    "days": 501,
+    "result": "EXACT at new-export precision",
+    "fields_checked_total": 32320
+   },
+   "D_window_vs_modeB": {
+    "n_new": 237,
+    "n_reference": 237,
+    "fields_checked": {
+     "signal_ts": 237,
+     "entry_ts": 237,
+     "exit_ts": 237,
+     "entry_decision_price": 237,
+     "entry_price": 237,
+     "initial_stop": 237,
+     "final_stop": 237,
+     "exit_raw_price": 237,
+     "exit_price": 237,
+     "exit_reason": 237,
+     "mfe_pct": 237,
+     "mae_pct": 237,
+     "duration_sec": 237,
+     "gross": 237,
+     "net": 237,
+     "commission": 237,
+     "entry_commission": 237,
+     "exit_commission": 237,
+     "entry_slip": 237,
+     "exit_slip": 237
+    },
+    "double_rounding_fallbacks": [],
+    "golden_ref_net": "22.3869",
+    "net_full_precision": "22.38693",
+    "rounding_delta_vs_reference": "2.999999999886427e-05",
+    "rounding_bound_5dp": "0.001185"
+   }
+  },
+  "F5_FIX08": {
+   "A_legs_identical_window": {
+    "result": "EXACT (all fields, order)",
+    "trades_checked": 42
+   },
+   "E_window_trades": {
+    "n": 42,
+    "golden": 42
+   },
+   "B_new_v71_vs_repro_all_days": {
+    "days": 501,
+    "result": "EXACT at new-export precision",
+    "fields_checked_total": 3580
+   },
+   "C_new_v622_vs_AB_all_days": {
+    "days": 501,
+    "result": "EXACT at new-export precision",
+    "fields_checked_total": 3560
+   },
+   "D_window_vs_modeB": {
+    "n_new": 42,
+    "n_reference": 42,
+    "fields_checked": {
+     "signal_ts": 42,
+     "entry_ts": 42,
+     "exit_ts": 42,
+     "entry_decision_price": 42,
+     "entry_price": 42,
+     "initial_stop": 42,
+     "final_stop": 42,
+     "exit_raw_price": 42,
+     "exit_price": 42,
+     "exit_reason": 42,
+     "mfe_pct": 42,
+     "mae_pct": 42,
+     "duration_sec": 42,
+     "gross": 42,
+     "net": 42,
+     "commission": 42,
+     "entry_commission": 42,
+     "exit_commission": 42,
+     "entry_slip": 42,
+     "exit_slip": 42
+    },
+    "double_rounding_fallbacks": [],
+    "golden_ref_net": "12.7826",
+    "net_full_precision": "12.782640000000002",
+    "rounding_delta_vs_reference": "4.0000000002038405e-05",
+    "rounding_bound_5dp": "0.00021"
+   }
+  }
+ },
+ "expected_sim_days": 501,
+ "window_days": 81,
+ "status": "PASS"
+}
